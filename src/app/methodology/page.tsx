@@ -29,16 +29,16 @@ export const metadata: Metadata = {
 
 const principles = [
   {
-    heading: "We never invent data",
+    heading: "We label evidence and gaps",
     paragraphs: [
-      "Every specification shown on CompareForge comes from a manufacturer specification sheet or another named source. If we cannot verify a value, we do not publish one: missing fields appear as “unavailable” or “not documented”, never as an estimate dressed up as a fact.",
+      "Product data is tied to named sources where those sources are recorded. The source list shows the field group, access date and confidence: verified, estimated or unconfirmed. Estimated values come from the cited source and are not manufacturer-confirmed. Fields with no supported value should remain unavailable.",
       "This applies to specs, prices, ratings, benchmarks and review scores. We do not run lab tests, we do not fabricate benchmark numbers, and we do not assign star ratings to products.",
     ],
   },
   {
     heading: "Sources are attached to products",
     paragraphs: [
-      "Every product page lists its sources with links and a verification date — the last time we checked the record against the manufacturer’s own page. When a source changes (a spec sheet is revised, a price moves), the verification date is what tells you how stale the record might be.",
+      "Product pages list the source references attached to each record, together with access and verification dates. Source confidence is shown separately: an estimated or unconfirmed source is not the same as manufacturer confirmation.",
       "Comparison pages inherit the sources of both products compared, so you can trace any row in a side-by-side table back to where it came from.",
     ],
   },
@@ -74,7 +74,7 @@ const principles = [
     heading: "What first-hand experience means on this site",
     paragraphs: [
       "We do not claim hands-on testing we have not done. The first-hand experience here is the work of maintaining the database itself: entering records, re-checking them against sources, running every tool against the same records readers see, and discovering through the correction process where published specs disagree with each other.",
-      "That is why examples on tool pages use figures from our own tables, why median statements are scoped to “our database” rather than the market, and why every guide that mentions a number links back to a page where you can verify it. The experience is in the curation — and it is visible in the dates, sources and changelog on every page.",
+      "When a page uses data from our records, links lead back to those records; medians are explicitly scoped to our database rather than the market. The Site Updates page records changes and corrections, and product pages show when their records were last checked.",
     ],
   },
 ];
@@ -93,7 +93,7 @@ const faq = [
   {
     question: "What happens when a spec is missing?",
     answer:
-      "It shows as unavailable or not documented. We never fill a gap with an estimate — an honest blank beats a confident guess.",
+      "A missing value shows as unavailable or not documented. Values marked estimated or unconfirmed carry that confidence label and link to the source so readers can judge the evidence.",
   },
   {
     question: "Can a company pay to rank higher?",

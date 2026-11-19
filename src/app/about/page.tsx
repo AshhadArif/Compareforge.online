@@ -66,11 +66,7 @@ export default function AboutPage() {
             Site Updates page.
           </p>
           <p className="mt-2">
-            That ongoing work shows up in the content itself. Product pages compare each model
-            against medians of the phones we actually publish, so a “large battery” claim is
-            tested against our own table rather than repeated from a press release. Tool pages carry
-            worked examples built from those same records. Guides that mention numbers use figures
-            you can open and verify from a link on the same page.
+            Product pages compare each model against the phones in our published database; those medians describe our records, not the full market. Tool pages show how their formulas work. Guides use worked examples and link to related records where they help verify a specification.
           </p>
           <p className="mt-2">
             We also know the limits of that experience from the inside: spec sheets contain errors,
@@ -212,7 +208,7 @@ export default function AboutPage() {
             <li>
               <strong className="text-text">Tools and guides</strong> — calculators with
               published formulas, rule-based checkers with stated thresholds, and
-              explainer articles whose examples use numbers from our own database
+              explainer articles with worked examples and links to related tools and records
             </li>
           </ul>
           <p className="mt-2">

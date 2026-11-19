@@ -36,10 +36,9 @@ export default function TrustNote({
       <>
         <p>
           This guide was written and reviewed by Fahad, who edits every page on
-          CompareForge. Where it uses numbers, they come from records in our own
-          database — the same sourced specification pages you can open from the
-          related products and comparisons below — not from stock figures or
-          manufacturer marketing copy.
+          CompareForge. Worked examples explain the method being discussed;
+          follow links to product and comparison records when you need to check
+          sourced product specifications.
         </p>
         <p>
           We do not run lab tests or hands-on reviews. What we do is structure
@@ -56,25 +55,15 @@ export default function TrustNote({
     product: (
       <>
         <p>
-          Every field on this page comes from a named source with an access date
-          and a confidence flag, listed in the Sources section
-          {typeof sourceCount === "number" && sourceCount > 0
-            ? ` (${sourceCount} sources on this record)`
-            : ""}
-          . Where a manufacturer does not document a value, the cell stays empty
-          rather than being filled with an estimate.
+          The Sources section lists the references attached to this record, including the field group, access date and confidence level. Estimated or unconfirmed entries are not manufacturer-confirmed; follow the linked source before relying on them.
         </p>
         <p>
-          Median figures are computed only from the phones we publish in this
-          database — not a market survey. The editorial sections above are
-          assembled from this record&apos;s own fields at build time, so no two
-          product pages share body text.
+          Median figures are computed only from the phones we publish in this database — not a market survey. The editorial sections summarize this record's fields and its position against the published phones.
           {verified ? ` Last verified against sources: ${verified}.` : ""}
           {" "}Something wrong?{" "}
           <Link href="/report-an-error" className="text-primary hover:underline">
             Report it
-          </Link>{" "}
-          and we re-check the record before changing anything.
+          </Link>{" "}and we re-check the record before changing anything.
         </p>
       </>
     ),

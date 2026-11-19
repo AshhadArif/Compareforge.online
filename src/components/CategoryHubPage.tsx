@@ -212,7 +212,7 @@ export default function CategoryHubPage({ hub }: { hub: CategoryHubConfig }) {
         </p>
       </section>
 
-      <TrustNote variant="comparison" />
+      <TrustNote variant={dataset ? "comparison" : "page"} />
 
       <script
         type="application/ld+json"

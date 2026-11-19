@@ -27,10 +27,9 @@ function fmtPrice(n: number): string {
 }
 
 /**
- * Build unique, data-only editorial for a product page. Every sentence is
- * constructed from the product record and the rest of our database — nothing
- * is invented, no opinions, no ratings. Different field values produce
- * different prose, so no two product pages share body text.
+ * Build record-based editorial for a product page. Claims here are assembled
+ * from the product record and the published comparison set; source coverage
+ * and confidence are explained separately on the page.
  */
 export function getProductEditorial(product: Smartphone): ProductEditorial {
   const year = product.releaseDate ? product.releaseDate.slice(0, 4) : null;
@@ -53,7 +52,7 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
     ? `launch or listed price of ${fmtPrice(msrp)}`
     : "no confirmed price in our record yet";
   overview.push(
-    `The ${product.fullName} is a ${product.category.replace("-", " ")} record in the CompareForge database, ${statusPhrase}, ${releasePhrase}, and tracked at a ${pricePhrase}. ${product.summary}`
+    `Our record marks this ${product.category.replace("-", " ")} as ${statusPhrase}. It lists ${releasePhrase} and a ${pricePhrase}; use the source notes on this page to check the coverage and confidence of those fields.`
   );
 
   const brandPeers = products.filter(
@@ -159,7 +158,7 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
   // ---------- camera ----------
   const camera: string[] = [];
   const lensCount = [product.camera.main, product.camera.ultrawide, product.camera.telephoto].filter(
-    Boolean
+    (lens) => Boolean(lens?.mp)
   ).length;
   if (product.camera.main.mp) {
     camera.push(
@@ -185,7 +184,7 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
     );
   } else {
     camera.push(
-      "No telephoto lens is recorded for this model — zoom on this phone is digital only, according to our sources."
+      "No separate telephoto specification is recorded for this model. Check the linked source pages for the manufacturer's full camera and zoom details."
     );
   }
   if (product.camera.video) {
@@ -204,7 +203,7 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
     );
   }
   camera.push(
-    `That is a ${lensCount}-lens rear configuration as documented — the full specification table below repeats every value with its source.`
+    `The record documents ${lensCount} rear camera lens${lensCount === 1 ? "" : "es"} with a listed megapixel value. Check the source list below for the fields each source covers.`
   );
 
   // ---------- battery ----------
@@ -330,7 +329,7 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
   const limitations: string[] = [];
   if (!product.camera.telephoto)
     limitations.push(
-      "There is no telephoto lens in the record — if optical zoom matters to you, other phones in this database document one."
+      "A separate telephoto lens is not documented in this record. If optical zoom matters, confirm the manufacturer's camera specifications before comparing."
     );
   if (product.display.refreshRate !== null && product.display.refreshRate !== undefined && product.display.refreshRate <= 60)
     limitations.push(
