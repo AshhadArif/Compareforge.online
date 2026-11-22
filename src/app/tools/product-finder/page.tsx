@@ -50,7 +50,7 @@ const faq = [
   {
     question: "Are the recommendations based on hands-on testing?",
     answer:
-      "No. Scores are derived from verified specification data already documented on our product pages. We do not claim lab testing we have not conducted.",
+      "No. Scores are derived from values in our product records, using the published weights. Review each record's source notes and confidence labels; we do not claim lab testing we have not conducted.",
   },
   {
     question: "What can I do after getting a shortlist?",

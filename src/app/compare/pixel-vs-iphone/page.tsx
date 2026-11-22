@@ -109,7 +109,7 @@ const config = {
     {
       question: "Where do these numbers come from?",
       answer:
-        "Every figure comes from the product records in the database, each of which documents its sources and verification date on the product page. Ranges are computed from those records, not from estimates.",
+        "Figures and ranges are computed from the product records in the database. Product pages show source notes by field group, access dates, and confidence labels; review them before relying on a value.",
     },
   ],
 };

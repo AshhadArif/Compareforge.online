@@ -240,9 +240,9 @@ export default async function ComparePage({ params }: ComparePageProps) {
       <section className="mb-12 p-5 bg-bg-secondary rounded-xl">
         <h2 className="text-lg font-semibold text-text mb-2">Methodology and Sources</h2>
         <p className="text-sm text-text-secondary mb-2">
-          Specifications are sourced from manufacturers&apos; official product pages and
-          cross-referenced with independent sources. We document where specifications
-          come from and acknowledge limitations.
+          This comparison uses the values in its linked product records. Their source lists
+          identify the field groups covered, access dates, and confidence labels; coverage
+          varies by record. We do not treat estimated or unconfirmed values as verified.
         </p>
         <p className="text-sm text-text-secondary">
           Last updated: {comparison.lastUpdated}. Prices and availability may vary by

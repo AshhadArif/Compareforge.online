@@ -99,8 +99,7 @@ export default function ContactPage() {
               <dt className="font-semibold text-text">Can you add a product or a tool I need?</dt>
               <dd className="text-sm text-text-secondary mt-1">
                 Suggestions are welcome. Requests are only added when the specification data can be
-                sourced and verified — an added record always arrives with its sources and a last
-                verification date.
+                sourced — an added record arrives with its available source notes and access dates.
               </dd>
             </div>
           </dl>
@@ -117,7 +116,7 @@ export default function ContactPage() {
             </p>
             <p>
               If a report results in a correction, the affected record is updated, its
-              last-verified date is refreshed once the whole page has been re-checked, and the
+              source note and access date are updated for the field that was checked, and the
               change is logged publicly on the{" "}
               <a href="/site-updates" className="text-primary hover:underline">
                 Site Updates

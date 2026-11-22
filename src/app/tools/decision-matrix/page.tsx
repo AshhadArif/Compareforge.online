@@ -52,7 +52,7 @@ const methodology = [
   "Weighted score = Σ(score × weight) per option; normalized = weighted ÷ (Σweights × 5) × 100.",
   "Scores clamped to 1–5, weights clamped to 1–5; options 2–4, criteria 2–8.",
   "Ranking sorted by normalized score descending; margin = top score − second score.",
-  "Pure client-side computation — nothing is transmitted or stored.",
+  "Scores are calculated in your browser and are not saved to a CompareForge account. Avoid entering sensitive information; your browser and hosting provider may process standard page requests and logs.",
 ];
 
 const faq = [

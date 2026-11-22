@@ -1,13 +1,15 @@
-# AdSense Pre-Application Final Audit — CompareForge.online
+# Historical AdSense Pre-Application Audit — CompareForge.online
 
 **Audit date:** 4 October 2026
 **Property:** https://compareforge.online
 **Build verified:** `npm run lint` → 0 errors · `npx tsc --noEmit` → 0 errors · `npm run build` → success (139 prerendered routes) · `npm test` → 22/22 engine tests passing
 **Policy sources:** all requirements in this document are traced to `docs/ADSENSE-CURRENT-POLICY-SOURCES.md`
 
+> **Superseded on 22 November 2026:** Google subsequently reviewed the live site and reported **Low-value content**. The October snapshot below is historical, not a current readiness verdict or a prediction of approval. The November response audit found that several public claims overstated source coverage and confidence; these have been corrected in the site copy. The live site is reachable, its robots.txt allows crawling of public pages, and its sitemap responds successfully. User interest, crawler behaviour across all regions, and AdSense's final decision cannot be established from this repository.
+
 ---
 
-## Final status
+## Historical status as of 4 October 2026
 
 > # READY AFTER MINOR FIXES
 

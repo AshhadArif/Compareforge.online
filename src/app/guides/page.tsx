@@ -52,9 +52,9 @@ export default function GuidesPage() {
             Fahad
           </a>
           , CompareForge&apos;s founder and editor. Where a guide uses numbers, they come from
-          records in our own database with published sources — not manufacturer marketing copy.
-          We do not run lab tests; we structure and explain verified specifications, and we say
-          so. The sourcing rules are on the{" "}
+          records in our own database with source notes and confidence labels — not manufacturer
+          marketing copy. We do not run lab tests; we explain the limits of the information we
+          use. The sourcing rules are on the{" "}
           <a href="/methodology" className="text-primary hover:underline">
             Methodology page
           </a>

@@ -39,7 +39,7 @@ const sections = [
   {
     heading: "Important Considerations",
     paragraphs: [
-      "Prices are manufacturer suggested retail prices recorded in our database and verified on the dates shown on each product page — street prices fluctuate and may be lower.",
+      "Prices are listed reference prices in our records, with source notes and confidence labels on each product page. They are not live quotes; street prices vary.",
       "Only phones in our current database can appear. If the alternative you hoped for is not listed, compare manually with the Product Comparison Tool once you know its name.",
       "Similarity does not evaluate camera quality beyond hardware presence, software experience, or brand ecosystem fit.",
     ],
@@ -49,7 +49,7 @@ const sections = [
 const methodology = [
   "Anchor products are compared against all available/announced phones on: price delta, form factor (foldable vs bar), display size, weight, battery capacity and RAM.",
   "Similarity points are assigned per matching attribute; alternatives below a minimum similarity or far above the anchor’s price are filtered out.",
-  "Price differences use listed MSRP from our records (see each product page for source and verification date).",
+  "Price differences use the listed reference prices in our records; check each product page's source notes and confidence label.",
   "Gains and trade-offs are derived from direct attribute comparisons only — no review scores or opinions are involved.",
 ];
 
@@ -62,7 +62,7 @@ const faq = [
   {
     question: "How is the dollar saving calculated?",
     answer:
-      "Savings are the anchor phone's MSRP minus the alternative's MSRP, and the percentage is that gap divided by the anchor price. Both prices are manufacturer suggested retail prices from our records, each with a verification date on its product page — retail prices move, so treat MSRP as a reference and check live listings before buying.",
+      "Savings are the anchor phone's MSRP minus the alternative's MSRP, and the percentage is that gap divided by the anchor price. Both prices are manufacturer suggested retail prices from our records; product pages show source notes and access dates where recorded. Retail prices move, so treat MSRP as a reference and check live listings before buying.",
   },
   {
     question: "Why isn’t a specific phone in the results?",

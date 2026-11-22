@@ -60,10 +60,10 @@ export default function AboutPage() {
           <h2 className="text-xl font-semibold text-text mb-3">The Experience Behind the Data</h2>
           <p>
             CompareForge is not a copy of a spec aggregator: it is a database someone maintains by
-            hand. Every record on this site was entered, cross-checked against a manufacturer page
-            or a named independent source, and given a verification date — and when a later check
-            disagrees with an earlier one, the record is corrected and the change is logged on the
-            Site Updates page.
+            hand. Product records show the references attached to each field group, the date
+            those references were accessed, and a confidence label. Coverage varies by record;
+            estimated and unconfirmed values are labelled so readers can judge the evidence.
+            Substantive corrections are logged on the Site Updates page.
           </p>
           <p className="mt-2">
             Product pages compare each model against the phones in our published database; those medians describe our records, not the full market. Tool pages show how their formulas work. Guides use worked examples and link to related records where they help verify a specification.
@@ -133,8 +133,7 @@ export default function AboutPage() {
           </p>
           <ul className="list-disc list-inside mt-2 space-y-1">
             <li>
-              Specifications are sourced from manufacturer official pages and
-              cross-referenced with independent sources
+              Product records link references to field groups and show confidence labels; coverage varies by record
             </li>
             <li>
               We explain what specifications mean in practical terms
@@ -173,8 +172,7 @@ export default function AboutPage() {
             <a href="/report-an-error" className="text-primary hover:underline">
               Report an Error
             </a>{" "}
-            page. We review corrections promptly and update content when errors are
-            found.
+            page. We compare reports with the supporting source before changing a record.
           </p>
           <p className="mt-2">
             Confirmed corrections are logged publicly on the{" "}
@@ -183,21 +181,22 @@ export default function AboutPage() {
             </a>{" "}
             page, which records what changed and when. We do not silently edit published
             figures: when a specification, price or status moves, the record&apos;s
-            last-verified date is refreshed only after the whole page has been re-checked
-            against its sources — not because a single field changed.
+            source and access date are updated for the field that was checked. Other fields
+            retain their own source notes and dates; changing one value does not mean every
+            field on the record was re-checked.
           </p>
         </div>
 
         <div>
           <h2 className="text-xl font-semibold text-text mb-3">What Is on This Site</h2>
           <p>
-            CompareForge publishes three kinds of pages, all built on the same sourced
-            records:
+            CompareForge publishes three kinds of pages. Product comparisons use the
+            records linked from their source notes; coverage and confidence vary by field:
           </p>
           <ul className="list-disc list-inside mt-2 space-y-1">
             <li>
               <strong className="text-text">Product records</strong> — full specification
-              pages with sources, verification dates, pricing variants, and a median
+              pages with source notes and access dates where recorded, pricing variants, and a median
               table showing where the model sits among the phones we publish
             </li>
             <li>

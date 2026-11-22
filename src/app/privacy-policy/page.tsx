@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
       <h1 className="text-3xl font-bold text-text mb-6">Privacy Policy</h1>
 
       <div className="space-y-6 text-text-secondary text-sm">
-        <p><em>Last updated: October 2026</em></p>
+        <p><em>Last updated: November 2026</em></p>
 
         <div>
           <h2 className="text-lg font-semibold text-text mb-2">Information We Collect</h2>
@@ -31,10 +31,12 @@ export default function PrivacyPolicyPage() {
             typically your email address and message — and we use it only to reply.
           </p>
           <p className="mt-2">
-            Every tool on this site (calculators, comparisons, checkers and matrices) runs entirely
-            in your browser. The numbers you enter are not sent to our servers, are not stored, and
-            are cleared when you close or refresh the page. Some tools can encode your inputs into
-            the page URL so you can share a result; those values travel inside the link you share.
+            Tool calculations run in your browser. Some tools put selected inputs in the page URL
+            so a result can be shared or reopened. When that URL is opened or shared, its query
+            values are sent as part of the page request and may appear in browser history, the
+            recipient&apos;s address bar, or standard hosting logs. Do not put sensitive information
+            into a tool. CompareForge does not use these values to identify you or maintain a
+            server-side profile.
           </p>
         </div>
 
@@ -43,7 +45,8 @@ export default function PrivacyPolicyPage() {
           <p>
             CompareForge itself does not set first-party cookies and does not write to browser
             local storage or session storage. Your web host may record standard server logs
-            (IP address, requested URL, time, user agent) for security and reliability purposes.
+            (IP address, requested URL, time, user agent) for security and reliability purposes;
+            requested URLs can include query values from shareable tool results.
           </p>
           <p className="mt-2">
             Advertising cookies set by our advertising partner are separate from the above and are
@@ -132,8 +135,9 @@ export default function PrivacyPolicyPage() {
           <h2 className="text-lg font-semibold text-text mb-2">Data Retention</h2>
           <p>
             Emails you send us are kept only as long as needed to respond and to maintain a record
-            of the correspondence. Because the tools store nothing, there is no tool input data to
-            retain or delete.
+            of the correspondence. Tool calculations are not saved to a CompareForge account or
+            database. Values included in a shareable URL can remain in your browser history, in
+            links you share, and in standard hosting logs as described above.
           </p>
         </div>
 

@@ -50,12 +50,12 @@ const HOME_FAQ = [
   {
     question: "How does CompareForge get its information?",
     answer:
-      "Specifications are sourced from manufacturer official pages and cross-referenced with independent sources. All sources are documented on each product and comparison page.",
+      "Product records link to the references used for their listed field groups, with an access date and a confidence label. Coverage varies by record; check the source list before relying on a particular value. We do not conduct lab tests.",
   },
   {
     question: "Does CompareForge test products?",
     answer:
-      "We do not run lab tests and do not assign review scores. Comparisons are built from verified specifications, and calculators compute from numbers you enter — each with its formula published.",
+      "We do not run lab tests or assign review scores. Comparisons use the values and confidence labels shown in the linked product records; calculators compute from the numbers you enter and publish their formulas.",
   },
   {
     question: "How often is content updated?",
@@ -65,7 +65,7 @@ const HOME_FAQ = [
   {
     question: "Can I report an error?",
     answer:
-      "Yes. If you find an inaccuracy, please visit our Report an Error page. We review corrections promptly.",
+      "Yes. Send the page URL, the value in question, and a supporting source through Report an Error. We check submissions against the cited source before changing a record.",
   },
 ];
 
@@ -116,7 +116,7 @@ export default function HomePage() {
           <p className="mt-4 text-lg text-text-secondary max-w-2xl mx-auto">
             {builtTools.length} free comparison, calculator and decision tools. Compare
             products side by side, calculate real price and percentage differences, check
-            fit and compatibility — all backed by sourced data.
+            fit and compatibility — with source notes on published product records.
           </p>
 
           <div className="mt-8 grid sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
@@ -211,7 +211,7 @@ export default function HomePage() {
           <div className="text-center mb-10">
             <h2 className="text-2xl font-bold text-text">Popular Phones</h2>
             <p className="mt-2 text-text-secondary">
-              The phones people are comparing right now
+              Phones in the CompareForge database
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -315,9 +315,9 @@ export default function HomePage() {
             <div>
               <h3 className="font-semibold text-text">Sourced data, published formulas</h3>
               <p className="text-sm text-text-secondary mt-1">
-                Every specification carries a source and verification date; every calculator
-                shows its formula; every ranking shows its weights. No lab tests we did not
-                run, no ratings we did not measure.
+                Product records link sources to field groups and show access dates and
+                confidence labels. Calculators publish their formulas, and rankings show
+                their weights. We do not claim lab tests or ratings we did not perform.
               </p>
             </div>
             <Link
@@ -374,8 +374,8 @@ export default function HomePage() {
             <div>
               <h2 className="font-semibold text-text mb-2">Sources you can open</h2>
               <p className="text-sm text-text-secondary">
-                Product pages list the manufacturer or independent page each figure came from,
-                with an access date and a confidence flag.{" "}
+                Product pages list references by field group, with access dates and confidence
+                labels. Coverage varies by record.{" "}
                 <Link href="/methodology" className="text-primary hover:underline">
                   Our methodology
                 </Link>{" "}
@@ -385,9 +385,9 @@ export default function HomePage() {
             <div>
               <h2 className="font-semibold text-text mb-2">No invented numbers</h2>
               <p className="text-sm text-text-secondary">
-                We do not run lab tests, assign star ratings, or fill missing specs with
-                estimates. Unverified values show as “Not verified” — an honest blank beats a
-                confident guess.
+                We do not run lab tests or assign star ratings. Estimated and unconfirmed
+                values are labelled, and missing fields remain blank so readers can judge the
+                evidence.
               </p>
             </div>
             <div>
@@ -425,7 +425,8 @@ export default function HomePage() {
                       <Link href="/report-an-error" className="text-primary hover:underline">
                         Report an Error
                       </Link>{" "}
-                      page. We review corrections promptly.
+                      page. Include a supporting source so we can check the value before
+                      updating the record.
                     </>
                   ) : (
                     item.answer

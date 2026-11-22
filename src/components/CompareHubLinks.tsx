@@ -8,7 +8,7 @@ export const COMPARE_HUBS: {
   {
     href: "/compare/phones",
     label: "Phone Comparison",
-    blurb: "Compare any two phones from our verified database.",
+    blurb: "Compare any two phones in our product database.",
   },
   {
     href: "/compare/laptops",

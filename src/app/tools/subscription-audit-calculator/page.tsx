@@ -77,7 +77,7 @@ const faq = [
   {
     question: "Is my data stored anywhere?",
     answer:
-      "No. Everything runs in your browser tab and is cleared when you close or refresh the page. This tool does not write your entries into the URL, and nothing you type is stored or transmitted.",
+      "This tool does not write entries into the URL or save them to a CompareForge account. The calculations run in your browser tab and the entries clear when you close or refresh the page. Standard page requests may appear in hosting logs, but this tool does not include your entries in those requests. Do not enter sensitive information.",
   },
 ];
 

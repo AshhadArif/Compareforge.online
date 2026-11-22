@@ -52,9 +52,8 @@ export default function CategoriesPage() {
         calculator on this site. Category pages and product pages share one database:
         a figure corrected on a product record is corrected everywhere it appears.
         Non-phone hubs (laptops, monitors, cameras, headphones and the rest below)
-        run on published specification sources with a verification date beside each
-        table, and mark any value that could not be confirmed as “Not verified”
-        rather than estimating it.
+        link to the source notes recorded for their product data. Source coverage and
+        confidence vary by category and field; unsupported values may be unavailable.
       </p>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">

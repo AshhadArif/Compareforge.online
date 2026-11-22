@@ -47,7 +47,7 @@ const FAQ = [
   {
     question: "Do you test phones before ranking them?",
     answer:
-      "No. CompareForge does not run lab tests, does not take comparison photographs, and does not assign review scores. Everything on this page comes from manufacturer-sourced specifications with documented sources and verification dates.",
+      "No. CompareForge does not run lab tests, take comparison photographs, or assign review scores. Rankings use values from product records; review each record's source notes and confidence labels before relying on a figure.",
   },
   {
     question: "What is the best phone for most people?",
@@ -57,12 +57,12 @@ const FAQ = [
   {
     question: "How many phones do you cover?",
     answer:
-      "The database currently holds phones across Apple, Samsung, Google, OnePlus, Motorola, Nothing, Asus and Xiaomi, with specifications, sources and verification dates on every product page. The count is shown on the phone comparison hub.",
+      "The database holds records across Apple, Samsung, Google, OnePlus, Motorola, Nothing, Asus and Xiaomi. Each product page shows its source notes by field group, access dates, and confidence labels; check those notes before relying on a value.",
   },
   {
     question: "Are the prices current?",
     answer:
-      "Prices are manufacturer suggested retail prices recorded with a verification date. Street prices change faster than any database, so treat them as a launch reference and confirm with a retailer before buying.",
+      "Prices are manufacturer suggested retail prices recorded with a source access date where available. Street prices change faster than any database, so treat them as a launch reference and confirm with a retailer before buying.",
   },
   {
     question: "What if a specification is missing?",
@@ -169,8 +169,8 @@ export default function BestPhonesPage() {
         <h2 className="text-lg font-bold text-text mb-2">How these lists are produced</h2>
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5">
           <li>
-            Every figure is read from the product records in our database, which are sourced
-            from manufacturer specification pages and cross-referenced.
+            Figures are read from the product records. Source notes identify the field groups
+            covered and their confidence; this database is not a complete market survey.
           </li>
           <li>
             We do not run lab tests, do not take comparison photos, and do not assign review

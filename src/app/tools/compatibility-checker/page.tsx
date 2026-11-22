@@ -50,7 +50,7 @@ const methodology = [
   "Verdicts read directly from fields in our smartphone specification records: battery.wirelessCharging, battery.wiredCharging, connectivity.bluetooth/nfc/usb/fiveG/satellite/simType/wifi, storage.expandable.",
   "Each requirement maps to one field with a documented pass condition; the reason string quotes the field’s value.",
   "Missing fields return ‘not documented’ — we never infer absence from missing data.",
-  "Sources and verification dates appear on every product page; no compatibility claims are made beyond the published spec sheet.",
+  "Product pages show source notes by field group, access dates, and confidence labels. The checker reports only the recorded value and does not infer a result from a missing field.",
 ];
 
 const faq = [

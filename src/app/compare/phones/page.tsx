@@ -64,7 +64,7 @@ const FAQ = [
   {
     question: "How does the comparison tool work?",
     answer:
-      "Each specification is read from the product records in our database, which are sourced from manufacturer pages and cross-referenced with independent sources. Differences are classified as high, medium or low significance using published thresholds per attribute. Missing values appear as a dash rather than a guess.",
+      "The comparison reads values from product records. Each record links references to field groups and shows confidence labels; coverage varies, so check the product source notes. Differences are classified using the published thresholds, and missing values remain blank rather than being guessed.",
   },
   {
     question: "Is the phone comparison free?",
@@ -176,9 +176,9 @@ export default function PhoneComparisonPage() {
       <section id="phone-specifications" className="mb-12">
         <h2 className="text-xl font-bold text-text mb-3">Compare Phone Specifications</h2>
         <p className="text-text-secondary leading-relaxed mb-4 max-w-3xl">
-          The comparison table covers the specification groups below. Only attributes
-          present in our product records are shown — if a value has not been verified, the
-          cell reads “—” instead of an estimate.
+          The table covers the specification groups below. A dash means a field is missing
+          from the record; when a value is labelled estimated or unconfirmed, open the linked
+          product page and review its source notes before relying on it.
         </p>
         <div className="grid sm:grid-cols-2 gap-4">
           {SPEC_GROUPS.map((group) => (
@@ -189,7 +189,7 @@ export default function PhoneComparisonPage() {
           ))}
         </div>
         <p className="mt-4 text-sm text-text-secondary">
-          Every value carries a source and a verification date on the{" "}
+          Product records show source notes by field group, access dates, and confidence labels. Coverage varies by record; see the{" "}
           <Link href="/products" className="text-primary hover:underline">
             phone database
           </Link>
@@ -227,7 +227,7 @@ export default function PhoneComparisonPage() {
       <section className="mb-12">
         <h2 className="text-xl font-bold text-text mb-3">Phone Size Comparison</h2>
         <p className="text-text-secondary leading-relaxed mb-4 max-w-3xl">
-          Height, width, depth and weight are part of every product record, so the size
+          Height, width, depth and weight are included where recorded, so the size
           difference between two phones is a number rather than an impression. For a
           visual answer, the size comparison draws both handsets to the same scale and
           reports the percentage difference on each axis plus the front-face area.
@@ -286,11 +286,10 @@ export default function PhoneComparisonPage() {
           </li>
         </ul>
         <p className="text-sm text-text-secondary mt-4 max-w-3xl">
-          When you compare phone specifications in this table, every value comes from the
-          product record it sits on, and each record carries its own sources and verification
-          date. Where a manufacturer has not published a figure, the row shows a data gap
-          instead of an estimate — a specification comparison is only useful if the missing
-          entries are visible as missing. To compare phone features rather than numbers, add
+          When you compare phone specifications in this table, values come from the product
+          records. Their source notes identify covered field groups and confidence labels;
+          check them before relying on a value. Empty fields remain visible as data gaps.
+          To compare phone features rather than numbers, add
           them as text rows: identical values match, everything else is marked different.
         </p>
       </section>
@@ -381,7 +380,7 @@ export default function PhoneComparisonPage() {
         <p className="mt-4 text-sm text-text-secondary max-w-3xl">
           Price belongs in this list too, but only when you are looking at a current,
           verifiable figure. Our records store manufacturer suggested retail prices with a
-          verification date; street prices move faster than any database.
+          source access date where recorded; street prices move faster than any database.
         </p>
       </section>
 
@@ -495,9 +494,10 @@ export default function PhoneComparisonPage() {
       <section className="p-5 bg-bg-secondary rounded-xl max-w-3xl">
         <h2 className="text-lg font-semibold text-text mb-2">Methodology and Sources</h2>
         <p className="text-sm text-text-secondary mb-2">
-          Specifications are sourced from manufacturers&apos; official product pages and
-          cross-referenced with independent sources. We do not run lab tests, do not assign
-          scores, and show “—” where a value is unverified.
+          This comparison reads the values attached to each product record. Its source list
+          shows which field groups are covered and whether values are verified, estimated,
+          or unconfirmed. We do not run lab tests or assign review scores; check the linked
+          source notes before relying on a value.
         </p>
         <p className="text-sm text-text-secondary">
           Full method:{" "}

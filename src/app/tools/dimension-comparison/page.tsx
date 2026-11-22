@@ -39,7 +39,7 @@ const sections = [
   {
     heading: "Important Considerations",
     paragraphs: [
-      "Phone dimensions come from manufacturer specification records (sources and verification dates on each product page). Custom dimensions are yours — measure at the widest points.",
+      "Phone dimensions come from specification records; product pages show their source notes and access dates where recorded. Custom dimensions are yours — measure at the widest points.",
       "The drawing is 2D and proportional; it ignores weight, thickness perception beyond the depth number, bezels vs body, and curved edges.",
       "If you are checking whether something fits a space rather than comparing two objects, the Fit & Clearance Checker answers that directly.",
     ],

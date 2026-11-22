@@ -240,7 +240,7 @@ export default function PhoneSizeComparisonPage() {
         <h2 className="text-lg font-semibold text-text mb-2">Data Sources</h2>
         <p className="text-sm text-text-secondary">
           Dimensions and weight are taken from manufacturer specification pages and are
-          listed with their source and verification date on each{" "}
+          listed with their source note and access date where recorded on each{" "}
           <Link href="/products" className="text-primary hover:underline">
             product page
           </Link>

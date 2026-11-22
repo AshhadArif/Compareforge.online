@@ -9,14 +9,14 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Smartphone Database",
   description:
-    "Browse our database of smartphones with verified specifications. Compare features, prices, and details for the latest phones.",
+    "Browse smartphone records with linked source notes, confidence labels, and specification details. Compare models and see where published data is incomplete.",
   alternates: {
     canonical: "/products",
   },
   openGraph: {
     title: "Smartphone Database | CompareForge",
     description:
-      "Browse our database of smartphones with verified specifications.",
+      "Browse smartphone records with linked source notes, confidence labels, and specification details.",
     url: "https://compareforge.online/products",
     type: "website",
     siteName: "CompareForge",
@@ -41,10 +41,11 @@ export default function ProductsPage() {
         <h1 className="text-3xl font-bold text-text">Smartphone Database</h1>
         <p className="mt-2 text-text-secondary max-w-3xl">
           Browse {products.length} smartphone records across {brands.length} brands with
-          specifications sourced from manufacturer spec pages and cross-checked against independent
-          sources. Every record lists its sources and the date it was last verified, and every
-          product page links into the comparison and calculation tools so a spec turns into a
-          decision.
+          specifications collected from the references linked on each record. The source list
+          identifies the field groups it supports, when it was accessed, and whether the value is
+          verified, estimated, or unconfirmed. Coverage varies by record, so check those notes
+          before relying on a figure. Product pages link into comparison tools to help you inspect
+          the listed values side by side.
         </p>
         <div className="mt-4">
           <AuthorByline kind="Database index" />
@@ -107,9 +108,9 @@ export default function ProductsPage() {
       <div className="mt-12 p-6 bg-bg-secondary rounded-xl">
         <h2 className="font-semibold text-text mb-2">About Our Product Data</h2>
         <p className="text-sm text-text-secondary mb-3">
-          Specifications are sourced from manufacturer official pages and
-          cross-referenced with independent sources. Each product page documents its
-          sources and verification dates.
+          Each record links the references used for its field groups and shows access dates and
+          confidence labels. A label of estimated or unconfirmed means the value has not been
+          confirmed by the linked source; review the source list before using it in a decision.
         </p>
         <div className="flex flex-wrap gap-3">
           <Link

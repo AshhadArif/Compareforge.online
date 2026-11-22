@@ -38,7 +38,7 @@ const sections = [
 
 const methodology = [
   "Formula: |A − B| ÷ ((A + B) ÷ 2) × 100 — the standard symmetric percentage-difference definition used in statistics and science.",
-  "The calculator runs entirely in your browser; nothing you enter is transmitted or stored.",
+  "The calculation runs in your browser. If the result is represented in a shareable URL, the values in that URL are sent with the page request and may be recorded in browser history or standard hosting logs. Do not enter sensitive information.",
   "Inputs accept negative numbers and decimals. Both-zero and zero-average cases return an explicit error instead of NaN.",
   "No external data, prices, or benchmarks are involved — this is a pure calculation.",
 ];

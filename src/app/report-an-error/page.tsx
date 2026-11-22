@@ -77,12 +77,11 @@ export default function ReportErrorPage() {
               the source list attached to it.
             </p>
             <p>
-              When a value is wrong, we correct the record, re-check the remaining fields on the
-              same page against the linked source, and move the last-verified date forward only
-              when the whole record has been re-checked — not merely because one field changed.
-              If a source itself has changed (a manufacturer revised a spec sheet, a price moved),
-              the source entry and its access date are updated so the page shows what we actually
-              looked at.
+              When a value is confirmed as wrong, we correct that field against a source and
+              update its source note and access date. We do not imply that other fields on the
+              same record were re-checked unless they were. If a source itself has changed (for
+              example, a manufacturer revised a spec sheet or a price moved), the source entry
+              and its access date are updated to reflect what we reviewed.
             </p>
             <p>
               Confirmed corrections are listed on the{" "}
@@ -115,7 +114,7 @@ export default function ReportErrorPage() {
                 Prices in our tables are the last ones we verified against a named source — they
                 are not a live feed. If a model has been re-priced, discontinued, or re-listed,
                 tell us the page URL and what the current price or status is. We will re-verify
-                against the source before updating the record and its verification date.
+                against the source before updating that field&apos;s source note and access date.
               </dd>
             </div>
             <div>
@@ -172,7 +171,7 @@ export default function ReportErrorPage() {
             <li className="flex items-start gap-2">
               <span className="text-primary mt-0.5">•</span>
               Open the product page and scroll to the Sources section — if the field already
-              carries a source and a recent verification date, quote that source in your report
+              carries a source and access date, quote that source in your report
               so we can compare it with yours.
             </li>
             <li className="flex items-start gap-2">

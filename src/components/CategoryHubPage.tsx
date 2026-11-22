@@ -205,7 +205,7 @@ export default function CategoryHubPage({ hub }: { hub: CategoryHubConfig }) {
         <p className="text-sm text-text-secondary">
           {dataset
             ? `Every value in the table above was transcribed from the page linked under each column and carries that page's access date. Fields the source did not publish are left as "Not verified" rather than estimated. CompareForge runs no lab tests, publishes no benchmark scores, no prices and no rankings without a stated method.`
-            : `Specification values in the tool above are entered by you and are not stored. Where CompareForge publishes a product record, every field carries a source and a verification date, and unverified fields are left empty rather than estimated. We do not run lab tests, do not assign scores, and do not publish rankings without a stated method.`}{" "}
+            : `Specification values in the tool above are entered by you and are not stored. Product records link sources to field groups and show confidence labels; coverage varies by record. We do not run lab tests, do not assign scores, and do not publish rankings without a stated method.`}{" "}
           <Link href="/methodology" className="text-primary hover:underline">
             Read the full methodology →
           </Link>

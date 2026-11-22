@@ -60,12 +60,12 @@ const FAQ = [
   {
     question: "Can I compare phones from your database instead of typing them?",
     answer:
-      "Yes. For the smartphones we publish records for, the phone comparison tool reads our sourced specifications directly — no typing needed. Every value there carries a source and a verification date.",
+      "Yes. The phone comparison tool reads values from our product records. Open a product page to review its source notes by field group, access dates, and confidence labels; coverage varies by record.",
   },
   {
     question: "Do you publish reviews or ratings?",
     answer:
-      "No. CompareForge does not run lab tests and does not assign scores or awards. We compare documented specifications, state where each value came from, and leave unverified fields empty.",
+      "No. CompareForge does not run lab tests or assign review scores or awards. Product pages show the source notes and confidence labels attached to each record; missing fields are left blank.",
   },
 ];
 
@@ -314,7 +314,7 @@ export default function CompareHubPage() {
             ],
             [
               "Price — when the figure is current",
-              "Manufacturer suggested retail price with a verification date is worth comparing; a price you saw months ago is not. Street pricing moves faster than any database.",
+              "Manufacturer suggested retail price with a source access date where available is worth comparing; an older figure may no longer reflect the current market. Street pricing moves faster than any database.",
             ],
             [
               "Support and upgradeability",
@@ -341,8 +341,8 @@ export default function CompareHubPage() {
           </span>
         </div>
         <p className="text-text-secondary text-sm mb-4 max-w-3xl">
-          Every comparison below is built from product records in our database, with sources
-          and verification dates on each product page.
+          Comparisons below use product records. Each product page shows source notes by field
+          group, access dates, and confidence labels; coverage varies by record.
         </p>
         <div className="grid sm:grid-cols-2 gap-6">
           {comparisons.map((comparison) => (
@@ -359,7 +359,7 @@ export default function CompareHubPage() {
               Phone comparison tool
             </Link>{" "}
             <span className="text-text-secondary">
-              — reads our verified records, no typing required.
+              — reads our published records, no typing required.
             </span>
           </li>
           <li>

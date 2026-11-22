@@ -58,7 +58,7 @@ const updates: Update[] = [
     date: "2 October 2026",
     title: "Eight new category comparison pages",
     body:
-      "Published CPU, GPU, TV, smartwatch, projector, printer, gaming monitor and phone camera comparison pages. Each one runs on a reusable comparison engine that shows the source and verification date beside every specification, and marks values that could not be verified as “Not verified” rather than guessing. The phone camera page is built from the existing phone database rather than a second copy of the data.",
+      "Published CPU, GPU, TV, smartwatch, projector, printer, gaming monitor and phone camera comparison pages. The category tables link to source notes for their records and identify fields with no published value. The phone camera page uses the existing phone database rather than a second copy of the data.",
   },
   {
     date: "1 October 2026",
@@ -76,7 +76,7 @@ const updates: Update[] = [
     date: "25 September 2026",
     title: "CompareForge launched",
     body:
-      "First public version: 19 comparison, calculation and decision tools, a phone database with sources on every record, comparison guides, and the methodology page that explains how specification values are sourced and verified.",
+      "First public version: 19 comparison, calculation and decision tools, a phone database with linked source notes, comparison guides, and a methodology page explaining how specification values are sourced and labelled.",
   },
 ];
 
@@ -95,9 +95,9 @@ export default function SiteUpdatesPage() {
           routine refresh.
         </p>
         <p>
-          Data changes are a separate matter: every product record carries the date it was last
-          checked against its source, shown on the record itself, so you can see how current a
-          specification is without consulting this page. The full sourcing and verification rules
+          Data changes are a separate matter: product pages show source notes and access dates for
+          recorded information where available. A date describes the source review recorded for
+          that item; it does not mean every field was checked on that date. The full sourcing rules
           are on the{" "}
           <Link href="/methodology" className="text-primary hover:underline">
             Methodology page
@@ -162,8 +162,8 @@ export default function SiteUpdatesPage() {
           <Link href="/contact" className="text-primary hover:underline">
             contact@compareforge.online
           </Link>
-          . Corrections are checked against the original source and published with the record&apos;s
-          verification date updated.
+          . Corrections are checked against an available source and logged when published; the
+          relevant source note and access date are updated to reflect the review.
         </p>
 
         <h2 className="text-xl font-semibold text-text pt-2">Related</h2>

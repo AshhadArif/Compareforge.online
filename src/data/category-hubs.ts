@@ -39,7 +39,7 @@ export function hubPath(hub: CategoryHubConfig): string {
 }
 
 export const DATA_NOTE =
-  "CompareForge publishes a product record only when every field in it has a source we can cite. Records currently cover smartphones, plus a small set of processors, graphics cards, televisions, smartwatches, projectors and printers — which is why those categories read from records while the tool above reads from the values you enter. We would rather ask you to transcribe two numbers from the manufacturer's specification page than publish an estimate.";
+  "Record-backed categories link to the references used for their listed fields. Smartphone records also label source confidence as verified, estimated, or unconfirmed, and coverage varies by record. Categories without a record set use values you enter in the tool; check source notes before relying on a published figure.";
 
 export const categoryHubs: CategoryHubConfig[] = [
   {
@@ -209,7 +209,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have laptop records in its database?",
         answer:
-          "Not yet. Our verified product records cover smartphones today, plus processors, graphics cards, televisions, smartwatches, projectors and printers. Laptop records will be added only when every field has a citable source — until then, the comparison tool uses the values you enter.",
+          "Not yet. Our published product records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. For laptops, the comparison tool uses the values you enter.",
       },
       {
         question: "Which laptop should I buy?",
@@ -226,7 +226,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       { href: "/tools/percentage-difference-calculator", label: "Percentage Difference", blurb: "Quantify any two figures from the spec sheets." },
       { href: "/guides/how-to-compare-product-specifications", label: "How to compare specifications", blurb: "A method that works for any product." },
       { href: "/guides/specs-explained", label: "Specs explained", blurb: "What the common specification terms actually mean." },
-      { href: "/compare/phones", label: "Phone Comparison", blurb: "The same approach, running on our verified database." },
+      { href: "/compare/phones", label: "Phone Comparison", blurb: "The same approach, running on our published phone records." },
     ],
   },
   {
@@ -380,12 +380,12 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have tablet records in its database?",
         answer:
-          "Not yet — our verified product records currently cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. We add a category only once every field has a citable source, so for tablets the tool uses the specifications you enter.",
+          "Not yet — our published product records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. For tablets, the tool uses the specifications you enter.",
       },
     ],
     related: [
       { href: "/compare", label: "Product Comparison", blurb: "The hub that links every comparison category." },
-      { href: "/compare/phones", label: "Phone Comparison", blurb: "The same approach, running on our verified database." },
+      { href: "/compare/phones", label: "Phone Comparison", blurb: "The same approach, running on our published phone records." },
       { href: "/tools/spec-comparison", label: "Specification Comparison Tool", blurb: "The tablet comparison tool, for any category." },
       { href: "/compare/phone-size-comparison", label: "Phone Size Comparison", blurb: "The same to-scale size method, on our database." },
       { href: "/tools/dimension-comparison", label: "Dimension Comparison", blurb: "Draw any two objects to scale, including tablets." },
@@ -529,7 +529,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have monitor records in its database?",
         answer:
-          "Not yet. Our verified product records currently cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers; monitor records will be added when every field has a citable source. Until then this page uses the values you enter.",
+          "Not yet. Our published product records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. For monitors, this page uses the values you enter.",
       },
     ],
     related: [
@@ -676,7 +676,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have camera records in its database?",
         answer:
-          "Not yet. Our verified product records currently cover smartphones plus processors, graphics cards, televisions, smartwatches, projectors and printers. Camera records will be added once every field has a citable source; until then, this page uses the values you enter.",
+          "Not yet. Our published product records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. For cameras, this page uses the values you enter.",
       },
     ],
     related: [
@@ -827,7 +827,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have headphone records in its database?",
         answer:
-          "Not yet. Our verified product records currently cover smartphones plus processors, graphics cards, televisions, smartwatches, projectors and printers. Headphone records will be added when every field has a citable source — until then this page uses the values you enter.",
+          "Not yet. Our published product records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. For headphones, this page uses the values you enter.",
       },
     ],
     related: [
@@ -1806,7 +1806,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Does CompareForge have gaming monitor records?",
         answer:
-          "Not as a dataset. Our verified records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers — but a gaming monitor dataset would need a citable source for every field we list here. Until then this page uses the template you fill in.",
+          "Not as a dataset. Our published records cover smartphones, processors, graphics cards, televisions, smartwatches, projectors and printers. Until a gaming-monitor record set is available, this page uses the template you fill in.",
       },
     ],
     related: [
@@ -1832,7 +1832,7 @@ export const categoryHubs: CategoryHubConfig[] = [
     datasetId: "phone-cameras",
     toolHeading: "Compare Phone Cameras Side by Side",
     toolIntro:
-      "This table reads the camera fields out of CompareForge's verified phone records, so the values and their sources are the same ones published on each phone's page. Choose up to three phones, and remember that camera hardware describes the envelope — it does not predict how a photograph will look.",
+      "This table reads camera fields from CompareForge's published phone records. Open a product page to inspect its field-group source notes and confidence labels. Choose up to three phones, and remember that camera hardware describes the envelope — it does not predict how a photograph will look.",
     specificationsHeading: "What to Compare in a Phone Camera",
     specificationsIntro:
       "Camera specifications describe capability rather than quality. These are the fields worth comparing, each with what it does and does not tell you.",
@@ -1940,7 +1940,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       {
         question: "Where do the camera specifications come from?",
         answer:
-          "They are read directly from each phone's verified record in our database, which carries its own source list and verification date. The source under any column links to the page that record was transcribed from.",
+          "They are read from each phone's product record. Open its page to review the source notes by field group, access dates, and confidence labels.",
       },
       {
         question: "Which phone camera should I buy?",
@@ -1949,7 +1949,7 @@ export const categoryHubs: CategoryHubConfig[] = [
       },
     ],
     related: [
-      { href: "/compare/phones", label: "Phone Comparison", blurb: "The same records across every specification." },
+      { href: "/compare/phones", label: "Phone Comparison", blurb: "Compare values from our published phone records." },
       { href: "/compare/cameras", label: "Camera Comparison", blurb: "The dedicated-camera equivalent, for interchangeable lenses." },
       { href: "/tools/spec-comparison", label: "Specification Comparison Tool", blurb: "Compare a phone that is not in the records yet." },
       { href: "/tools/decision-matrix", label: "Weighted Decision Matrix", blurb: "Weight zoom, video and stabilization against each other." },

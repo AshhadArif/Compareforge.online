@@ -207,8 +207,10 @@ export interface Guide {
   relatedProductSlugs: string[];
   /** Tool routes (e.g. "/tools/unit-price-calculator") shown in the guide's Related Tools block. */
   relatedToolRoutes?: string[];
-  /** Original publication date (YYYY-MM-DD). Falls back to the site's first publish date. */
+  /** Original publication date (YYYY-MM-DD); omitted when the date is not known. */
   publishedDate?: string;
+  /** Primary references for claims that depend on current product or platform details. */
+  sources?: { label: string; url: string; accessed: string }[];
   lastUpdated: string;
 }
 

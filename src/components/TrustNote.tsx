@@ -71,9 +71,9 @@ export default function TrustNote({
       <>
         <p>
           This comparison aligns fields from the product records themselves —
-          the same sourced pages linked above — and marks each difference and
-          its significance. Values that no source confirms appear as
-          “Not verified”; we do not fill gaps to make a table look complete.
+          the values in the linked product records and marks each difference
+          and its significance. Check each record's field-group source notes
+          and confidence labels; we do not fill blank fields with guesses.
         </p>
         <p>
           There is no hand-placed winner: the quick verdict and any rankings
@@ -95,7 +95,9 @@ export default function TrustNote({
           Every calculator on this site publishes the exact formula it applies,
           so you can reproduce the result by hand. Rule-based checkers state
           their thresholds before you use them. Tool inputs stay in your
-          browser — nothing you type is sent to a server or stored.
+          browser. Some tools put selected values in a shareable URL; values in that URL
+          are sent with the page request and may appear in browser history or standard hosting
+          logs. Do not enter sensitive information.
         </p>
         <p>
           Rankings and similarity scores are weights applied to documented
@@ -112,8 +114,8 @@ export default function TrustNote({
       <>
         <p>
           This page is edited by Fahad, founder and publisher of CompareForge.
-          Corrections are verified against the original source before anything
-          is changed, and substantive edits are logged on the{" "}
+          Corrections are checked against an available source before a field is
+          changed, and substantive edits are logged on the{" "}
           <Link href="/site-updates" className="text-primary hover:underline">
             Site Updates
           </Link>{" "}

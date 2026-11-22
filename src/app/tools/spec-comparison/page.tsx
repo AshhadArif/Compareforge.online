@@ -20,9 +20,9 @@ const sections = [
   {
     heading: "Why You Enter the Values Yourself",
     paragraphs: [
-      "CompareForge publishes verified product records with sources for every specification we claim. For categories where we have not yet published a record, we would rather you transcribe two numbers from the manufacturer's own page than have us guess.",
+      "For categories where CompareForge has no product record, enter values from the sources you choose. Published records include field-group source notes and confidence labels, so check their coverage before relying on a value.",
       "Every value in this tool is user-entered. We do not prefill, estimate or infer specifications, and the tool never presents a value you did not type.",
-      "If you want a comparison built entirely from our sourced records instead, use the phone comparison tool or one of the record-backed category pages — they read verified values with a link to the page each one came from.",
+      "If you want a comparison from our records, use the phone comparison tool or a record-backed category page. Product records include field-group source notes and confidence labels; review them before relying on a value.",
     ],
   },
   {
@@ -81,7 +81,7 @@ const faq = [
   {
     question: "Can I compare two phones instead?",
     answer:
-      "Yes. For phones we have verified records for, use the phone comparison tool, which pulls sourced specifications directly and does not require you to type anything.",
+      "Yes. For phones listed in our database, use the phone comparison tool. It reads the product records directly; review their field-group source notes and confidence labels.",
   },
   {
     question: "How do I compare features that are not numbers?",
@@ -110,7 +110,7 @@ export default function SpecComparisonPage() {
           Already know the two phones?
         </h2>
         <p className="text-sm text-text-secondary mb-4">
-          For smartphones in our verified database you do not need to type anything — the
+          For smartphones in our database you do not need to type anything — the
           phone comparison tool reads our sourced records and builds the full table,
           including display, performance, camera, battery, design, storage, connectivity
           and software.

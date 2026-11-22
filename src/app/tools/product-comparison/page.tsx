@@ -31,7 +31,7 @@ const faq = [
   {
     question: "Where does the specification data come from?",
     answer:
-      "All specifications are sourced from manufacturers' official product pages and cross-referenced with independent sources. Sources and verification dates are documented on each product page. Missing values are shown as missing — we never invent data.",
+      "Product records link references to field groups and show access dates and confidence labels. Coverage varies by record; inspect those notes before relying on a value. Missing fields remain blank, and the tool does not run product tests.",
   },
   {
     question: "What if I don't know which phones to compare?",
@@ -41,11 +41,11 @@ const faq = [
 ];
 
 const methodology = [
-  "Specifications come from manufacturer official pages, cross-checked against independent sources where possible.",
+  "Each product record links references to field groups and labels values as verified, estimated, or unconfirmed; coverage varies by record.",
   "Differences-only highlighting uses published thresholds (percent, absolute, or categorical) — see the comparison table controls.",
   "Quick interpretations explain what a difference means in practice; they are not hands-on test claims.",
   "Prices shown are manufacturer suggested retail prices (MSRP) and may differ from street prices.",
-  "If a value is unverified, it appears as “—” rather than a guess.",
+  "Missing fields remain blank. Estimated and unconfirmed values retain their confidence labels on the product record.",
 ];
 
 const sections = [

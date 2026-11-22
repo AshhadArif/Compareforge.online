@@ -56,7 +56,7 @@ const faq = [
   {
     question: "Where does the data come from?",
     answer:
-      "Specifications and attributes are sourced from manufacturer pages and cross-checked against independent sources, with a verification date on every product page. Missing data is shown as missing — we never invent values, ratings, or test results.",
+      "Product records link references to field groups and show access dates and confidence labels. Coverage varies by record. Missing fields are identified in the records; we do not claim lab tests or review ratings.",
   },
   {
     question: "Which tool should I start with?",

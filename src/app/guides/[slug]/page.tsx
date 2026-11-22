@@ -86,7 +86,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
           <div className="mt-4">
             <AuthorByline
               kind="Guide"
-              published={guide.publishedDate ?? "2026-09-22"}
+              published={guide.publishedDate}
               modified={guide.lastUpdated}
             />
           </div>
@@ -187,6 +187,32 @@ export default async function GuidePage({ params }: GuidePageProps) {
           })}
         </div>
 
+        {guide.sources && guide.sources.length > 0 && (
+          <section className="mt-10 p-5 bg-bg-secondary border border-border-light rounded-xl" aria-labelledby="guide-sources">
+            <h2 id="guide-sources" className="text-lg font-semibold text-text mb-3">
+              Primary sources
+            </h2>
+            <ul className="space-y-2">
+              {guide.sources.map((source) => (
+                <li key={source.url} className="text-sm">
+                  <a
+                    href={source.url}
+                    className="text-primary hover:underline"
+                    rel="noopener noreferrer"
+                  >
+                    {source.label}
+                  </a>
+                  <span className="text-text-light"> — accessed {source.accessed}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-xs text-text-light">
+              Manufacturer and platform documentation describes supported features and claims;
+              availability can vary by model, software version, language, and region.
+            </p>
+          </section>
+        )}
+
         <TrustNote variant="guide" updated={guide.lastUpdated} />
       </article>
 
@@ -199,7 +225,7 @@ export default async function GuidePage({ params }: GuidePageProps) {
               title: guide.title,
               description: guide.description,
               url: `/guides/${guide.slug}`,
-              datePublished: guide.publishedDate ?? "2026-09-22",
+              datePublished: guide.publishedDate,
               dateModified: guide.lastUpdated,
             })
           ),

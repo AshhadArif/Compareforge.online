@@ -292,8 +292,8 @@ export default function BrandVsBrandPage({ config }: { config: BrandVsBrandConfi
         <h2 className="text-lg font-semibold text-text mb-2">Methodology and Sources</h2>
         <p className="text-sm text-text-secondary mb-2">
           Brand ranges are computed from the product records currently in the database — not
-          from a representative sample and not from estimates. Each record documents its own
-          sources and verification date on the product page. We do not run lab tests, do not
+          from a representative sample. Each record shows its source notes and confidence
+          labels on the product page. We do not run lab tests, do not
           compare image quality, and do not publish scores.
         </p>
         <p className="text-sm text-text-secondary">

@@ -38,7 +38,7 @@ const principles = [
   {
     heading: "Sources are attached to products",
     paragraphs: [
-      "Product pages list the source references attached to each record, together with access and verification dates. Source confidence is shown separately: an estimated or unconfirmed source is not the same as manufacturer confirmation.",
+      "Product pages list the source references attached to each record, together with access dates where recorded. Source confidence is shown separately: an estimated or unconfirmed source is not the same as manufacturer confirmation.",
       "Comparison pages inherit the sources of both products compared, so you can trace any row in a side-by-side table back to where it came from.",
     ],
   },
@@ -67,7 +67,7 @@ const principles = [
     heading: "Corrections are part of the process",
     paragraphs: [
       "Spec sheets contain errors and phones get revised quietly. If you spot a value that disagrees with the manufacturer’s page, use the report link on any product page — corrections are verified against the source before the record is updated.",
-      "Confirmed corrections are listed on the Site Updates page with the date they went live. We do not silently rewrite published figures: the changelog is the public trail, and a record’s verification date only moves forward when the whole page has been re-checked — not because a single cell changed.",
+      "Confirmed corrections are listed on the Site Updates page with the date they went live. We do not silently rewrite published figures: the changelog records substantive updates. A correction updates the source note and access date for the field reviewed; it does not imply that other fields on the same product record were re-checked.",
     ],
   },
   {
@@ -83,7 +83,7 @@ const faq = [
   {
     question: "Where does CompareForge get its specification data?",
     answer:
-      "Manufacturer specification pages, linked from each product page with a verification date. Where independent sources are used for cross-checking, they are listed alongside.",
+      "Product records link to the sources recorded for their fields, with access dates and confidence labels where available. Sources may include manufacturer pages and other published references. We do not claim that every field is independently cross-checked; check the source notes on the product page for the evidence behind a value.",
   },
   {
     question: "Do you test products yourselves?",
@@ -103,7 +103,7 @@ const faq = [
   {
     question: "How current are the prices?",
     answer:
-      "Prices carry the verification date of their source record. Prices change faster than almost anything else, so always confirm the current price on the retailer or manufacturer page before buying.",
+      "A price may be shown with the access date of its recorded source. Prices can change, and a source date is not a live price check. Confirm the current price with the retailer or manufacturer before buying.",
   },
 ];
 
@@ -125,9 +125,9 @@ export default function MethodologyPage() {
           <a href="/about" className="text-primary font-medium hover:underline">
             Fahad
           </a>
-          , who reviews each source and signs off on every record and tool page published on
-          this site. Every page carries his byline and a link back here, so you can check the
-          rules behind any number without leaving the content you are reading.
+          , who reviews the product records and tool pages published on this site. Guides,
+          comparisons, product records, and tool pages include a byline and a link back here,
+          so readers can check the rules behind the data and calculations.
         </p>
       </div>
 
@@ -149,7 +149,7 @@ export default function MethodologyPage() {
         <ul className="space-y-2 text-sm text-text-secondary list-disc pl-5">
           <li>
             <strong className="text-text">Sourced value</strong> — from a named source with a
-            verification date.
+            source access date where recorded.
           </li>
           <li>
             <strong className="text-text">Unavailable / not documented</strong> — the source
