@@ -8,11 +8,15 @@
   "status": "available",
   "releaseDate": "2024-07-24",
   "pricing": {
-    "msrp": 699,
+    "msrp": 620,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "8GB", "price": 699 }
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 620
+      }
     ]
   },
   "display": {
@@ -63,7 +67,10 @@
       "maxFps": 30,
       "features": []
     },
-    "features": ["Night Vision", "Photo Booth"]
+    "features": [
+      "Night Vision",
+      "Photo Booth"
+    ]
   },
   "battery": {
     "capacity": 4200,
@@ -73,15 +80,25 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 171.3, "width": 74.0, "depth": 7.3 },
+    "dimensions": {
+      "height": 171.3,
+      "width": 74,
+      "depth": 7.3
+    },
     "weight": 188,
     "frameMaterial": "Aluminum",
     "backMaterial": "Vegan leather",
     "waterResistance": "IPX8",
-    "colors": ["Koala Grey", "Beach Sand", "Spritz Orange"]
+    "colors": [
+      "Koala Grey",
+      "Beach Sand",
+      "Spritz Orange"
+    ]
   },
   "storage": {
-    "options": ["256GB"],
+    "options": [
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 2.2"
   },
@@ -99,16 +116,50 @@
     "osSkin": null,
     "updateCommitment": 3,
     "securityCommitment": 4,
-    "aiFeatures": ["Gemini", "Magic Canvas", "Style Sync"]
+    "aiFeatures": [
+      "Gemini",
+      "Magic Canvas",
+      "Style Sync"
+    ]
   },
   "sources": [
-    { "field": "performance", "url": "https://www.gsmarena.com/compare.php3?idPhone1=13214", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://www.androidheadlines.com/motorola-razr-2024-specifications", "siteName": "Android Headlines", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.digitaltrends.com/phones/does-the-motorola-razr-2024-have-wireless-charging", "siteName": "Digital Trends", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/181495", "siteName": "Motorola Support", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.t-mobile.com/dialed-in/devices/motorola-razr-2025-vs-2024", "siteName": "T-Mobile", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "performance",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=13214",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://www.androidheadlines.com/motorola-razr-2024-specifications",
+      "siteName": "Android Headlines",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.digitaltrends.com/phones/does-the-motorola-razr-2024-have-wireless-charging",
+      "siteName": "Digital Trends",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/181495",
+      "siteName": "Motorola Support",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.t-mobile.com/dialed-in/devices/motorola-razr-2025-vs-2024",
+      "siteName": "T-Mobile",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Motorola's affordable clamshell foldable with a 6.9-inch 120Hz pOLED display, 4200mAh battery, and 15W wireless charging."
 }

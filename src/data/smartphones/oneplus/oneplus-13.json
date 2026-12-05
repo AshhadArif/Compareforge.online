@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2025-01-07",
   "pricing": {
-    "msrp": 899,
+    "msrp": 790,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 899 },
-      { "storage": "512GB", "ram": "16GB", "price": 999 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 790
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 880
+      }
     ]
   },
   "display": {
@@ -69,9 +77,14 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["Dolby Vision"]
+      "features": [
+        "Dolby Vision"
+      ]
     },
-    "features": ["Hasselblad Mode", "Pro Mode"]
+    "features": [
+      "Hasselblad Mode",
+      "Pro Mode"
+    ]
   },
   "battery": {
     "capacity": 6000,
@@ -81,15 +94,26 @@
     "reverseWireless": null
   },
   "design": {
-    "dimensions": { "height": 162.9, "width": 76.5, "depth": 8.5 },
+    "dimensions": {
+      "height": 162.9,
+      "width": 76.5,
+      "depth": 8.5
+    },
     "weight": 213,
     "frameMaterial": "Aluminum",
     "backMaterial": null,
     "waterResistance": "IP68 / IP69",
-    "colors": ["Midnight Ocean", "Arctic Dawn", "Black Eclipse"]
+    "colors": [
+      "Midnight Ocean",
+      "Arctic Dawn",
+      "Black Eclipse"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -107,17 +131,64 @@
     "osSkin": "OxygenOS 15",
     "updateCommitment": 4,
     "securityCommitment": 6,
-    "aiFeatures": ["Google Gemini", "AI Detail Boost", "AI Unblur"]
+    "aiFeatures": [
+      "Google Gemini",
+      "AI Detail Boost",
+      "AI Unblur"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.oneplus.com/us/13/specs", "siteName": "OnePlus", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.oneplus.com/us/13/specs", "siteName": "OnePlus", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.oneplus.com/us/oneplus-13", "siteName": "OnePlus", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.techradar.com/reviews/oneplus-13", "siteName": "TechRadar", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.pcmag.com/reviews/oneplus-13", "siteName": "PCMag", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "status", "url": "https://techcrunch.com/2026/07/16/phone-maker-oneplus-reportedly-plans-to-wind-down-us-and-europe-operations/", "siteName": "TechCrunch", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.oneplus.com/us/13/specs",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.oneplus.com/us/13/specs",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.oneplus.com/us/oneplus-13",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.techradar.com/reviews/oneplus-13",
+      "siteName": "TechRadar",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.pcmag.com/reviews/oneplus-13",
+      "siteName": "PCMag",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "status",
+      "url": "https://techcrunch.com/2026/07/16/phone-maker-oneplus-reportedly-plans-to-wind-down-us-and-europe-operations/",
+      "siteName": "TechCrunch",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/oneplus_13-38536.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "OnePlus flagship with 6000mAh silicon-carbon battery, 4500-nit 120Hz display, and 80W SUPERVOOC charging."
 }

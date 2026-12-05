@@ -1,0 +1,122 @@
+{
+  "id": "google-pixel-11",
+  "brand": "Google",
+  "model": "Pixel 11",
+  "fullName": "Google Pixel 11",
+  "slug": "google-pixel-11",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-10-08",
+  "pricing": {
+    "msrp": 799,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "256GB", "ram": "12GB", "price": 799 },
+      { "storage": "512GB", "ram": "12GB", "price": 899 }
+    ]
+  },
+  "display": {
+    "size": 6.3,
+    "resolution": "1280 x 2856",
+    "panelType": "OLED",
+    "refreshRate": 120,
+    "peakBrightness": 3200,
+    "hdr": true,
+    "protection": "Gorilla Glass Victus 3"
+  },
+  "performance": {
+    "chipset": "Google Tensor G6",
+    "fabrication": "3nm",
+    "cpuCores": 7,
+    "gpuModel": "Mali-G715",
+    "ram": 12,
+    "ramType": "LPDDR5X"
+  },
+  "camera": {
+    "main": {
+      "mp": 50,
+      "aperture": "f/1.68",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 20,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 48,
+      "aperture": "f/1.9",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": []
+    },
+    "telephoto": {
+      "mp": 48,
+      "aperture": "f/2.8",
+      "ois": true,
+      "opticalZoom": 3,
+      "maxZoom": 30,
+      "features": []
+    },
+    "front": {
+      "mp": 18,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["autofocus"]
+    },
+    "video": {
+      "maxResolution": "4K",
+      "maxFps": 60,
+      "features": ["Night Sight Video", "Cinematic Blur"]
+    },
+    "features": ["Magic Eraser", "Magic Editor", "Best Take", "Photo Unblur"]
+  },
+  "battery": {
+    "capacity": 5100,
+    "type": "Li-Po",
+    "wiredCharging": 45,
+    "wirelessCharging": 25,
+    "reverseWireless": true
+  },
+  "design": {
+    "dimensions": { "height": 152.4, "width": 71.8, "depth": 8.2 },
+    "weight": 187,
+    "frameMaterial": "Aluminum",
+    "backMaterial": "Glass",
+    "waterResistance": "IP68",
+    "colors": ["Obsidian", "Porcelain", "Canyon", "Olive"]
+  },
+  "storage": {
+    "options": ["256GB", "512GB"],
+    "expandable": false,
+    "type": "UFS 4.0"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 7",
+    "bluetooth": "6.0",
+    "nfc": true,
+    "usb": "USB-C 3.2",
+    "simType": "Nano-SIM + eSIM",
+    "satellite": true
+  },
+  "software": {
+    "osAtLaunch": "Android 17",
+    "osSkin": "Pixel UI",
+    "updateCommitment": 7,
+    "securityCommitment": 7,
+    "aiFeatures": ["Gemini", "Magic Eraser", "Magic Editor", "Best Take", "Call Screen", "Live Translate"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://store.google.com/product/pixel_11", "siteName": "Google", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://store.google.com/product/pixel_11", "siteName": "Google", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://store.google.com/product/pixel_11", "siteName": "Google", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://store.google.com/product/pixel_11", "siteName": "Google", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://store.google.com/product/pixel_11", "siteName": "Google", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Google's 2026 Pixel with Tensor G6, a 3x telephoto on the base model for the first time, and 7 years of updates."
+}

@@ -12,10 +12,26 @@
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "8GB", "price": 1299 },
-      { "storage": "512GB", "ram": "8GB", "price": 1499 },
-      { "storage": "1TB", "ram": "8GB", "price": 1699 },
-      { "storage": "2TB", "ram": "8GB", "price": 1999 }
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 1299
+      },
+      {
+        "storage": "512GB",
+        "ram": "8GB",
+        "price": 1499
+      },
+      {
+        "storage": "1TB",
+        "ram": "8GB",
+        "price": 1699
+      },
+      {
+        "storage": "2TB",
+        "ram": "8GB",
+        "price": 1999
+      }
     ]
   },
   "display": {
@@ -42,7 +58,9 @@
       "ois": true,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["variable aperture"]
+      "features": [
+        "variable aperture"
+      ]
     },
     "ultrawide": {
       "mp": 48,
@@ -66,14 +84,24 @@
       "ois": false,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["autofocus"]
+      "features": [
+        "autofocus"
+      ]
     },
     "video": {
       "maxResolution": "4K",
       "maxFps": 120,
-      "features": ["Cinematic Mode", "ProRes", "Action Mode"]
+      "features": [
+        "Cinematic Mode",
+        "ProRes",
+        "Action Mode"
+      ]
     },
-    "features": ["Photonic Engine", "Night Mode", "Deep Fusion"]
+    "features": [
+      "Photonic Engine",
+      "Night Mode",
+      "Deep Fusion"
+    ]
   },
   "battery": {
     "capacity": 4685,
@@ -83,15 +111,29 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 163.0, "width": 77.6, "depth": 8.3 },
+    "dimensions": {
+      "height": 163,
+      "width": 77.6,
+      "depth": 8.3
+    },
     "weight": 227,
     "frameMaterial": "Titanium",
     "backMaterial": "Textured Matte Glass",
     "waterResistance": "IP68",
-    "colors": ["Black", "Burgundy", "Silver", "Glacier"]
+    "colors": [
+      "Black",
+      "Burgundy",
+      "Silver",
+      "Glacier"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB", "2TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB",
+      "2TB"
+    ],
     "expandable": false,
     "type": "NVMe"
   },
@@ -109,16 +151,52 @@
     "osSkin": null,
     "updateCommitment": 6,
     "securityCommitment": 6,
-    "aiFeatures": ["Apple Intelligence", "Siri AI", "Visual Intelligence", "Writing Tools", "Clean Up"]
+    "aiFeatures": [
+      "Apple Intelligence",
+      "Siri AI",
+      "Visual Intelligence",
+      "Writing Tools",
+      "Clean Up"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.apple.com/shop/buy-iphone", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.apple.com/iphone-18-pro/specs/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.apple.com/iphone-18-pro/specs/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.apple.com/iphone-18-pro/specs/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.apple.com/iphone-18-pro/specs/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.apple.com/shop/buy-iphone",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Apple's 2026 flagship with A20 Pro chip, variable aperture camera, and Apple Intelligence."
 }

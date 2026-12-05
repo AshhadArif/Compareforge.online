@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2024-01-17",
   "pricing": {
-    "msrp": 299,
+    "msrp": 265,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "6GB", "price": 299.99 },
-      { "storage": "256GB", "ram": "8GB", "price": null }
+      {
+        "storage": "128GB",
+        "ram": "6GB",
+        "price": 264.99
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -74,15 +82,27 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 161, "width": 76.5, "depth": 8.3 },
+    "dimensions": {
+      "height": 161,
+      "width": 76.5,
+      "depth": 8.3
+    },
     "weight": 197,
     "frameMaterial": "Plastic",
     "backMaterial": "Plastic",
     "waterResistance": null,
-    "colors": ["Brave Black", "Personality Yellow", "Fantasy Blue", "Optimistic Blue"]
+    "colors": [
+      "Brave Black",
+      "Personality Yellow",
+      "Fantasy Blue",
+      "Optimistic Blue"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": true,
     "type": "UFS 2.2"
   },
@@ -103,14 +123,50 @@
     "aiFeatures": []
   },
   "sources": [
-    { "field": "display", "url": "https://www.gsmarena.com/samsung_galaxy_a25-12555.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/samsung_galaxy_a25-12555.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.phonearena.com/news/samsung-galaxy-a25-5g-us-release-price-launch-deals-amazon-best-buy_id154460", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a25-5g-yellow-256gb-sm-a256ezyhmea/", "siteName": "Samsung", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "storage", "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "releaseDate", "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a25-12555.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a25-12555.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.phonearena.com/news/samsung-galaxy-a25-5g-us-release-price-launch-deals-amazon-best-buy_id154460",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a25-5g-yellow-256gb-sm-a256ezyhmea/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "storage",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "releaseDate",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's 2024 budget 5G phone with a 6.5-inch 120Hz AMOLED display, an OIS camera, and 25W charging for under $300."
 }

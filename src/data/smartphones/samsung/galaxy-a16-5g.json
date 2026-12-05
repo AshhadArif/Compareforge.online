@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2025-01-09",
   "pricing": {
-    "msrp": 199,
+    "msrp": 175,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "4GB", "price": 199.99 },
-      { "storage": "256GB", "ram": "8GB", "price": null }
+      {
+        "storage": "128GB",
+        "ram": "4GB",
+        "price": 176.99
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -74,15 +82,25 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 164.4, "width": 77.9, "depth": 7.9 },
+    "dimensions": {
+      "height": 164.4,
+      "width": 77.9,
+      "depth": 7.9
+    },
     "weight": 200,
     "frameMaterial": "Plastic",
     "backMaterial": "Plastic",
     "waterResistance": "IP54",
-    "colors": ["Blue Black", "Light Gray"]
+    "colors": [
+      "Blue Black",
+      "Light Gray"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": true,
     "type": "UFS 2.2"
   },
@@ -103,14 +121,50 @@
     "aiFeatures": []
   },
   "sources": [
-    { "field": "design", "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A16", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://news.samsung.com/us/samsung-galaxy-a16-5g-galaxy-fit3-now-available-in-us", "siteName": "Samsung Newsroom", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "releaseDate", "url": "https://news.samsung.com/us/samsung-galaxy-a16-5g-galaxy-fit3-now-available-in-us", "siteName": "Samsung Newsroom", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "design",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A16",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://news.samsung.com/us/samsung-galaxy-a16-5g-galaxy-fit3-now-available-in-us",
+      "siteName": "Samsung Newsroom",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "releaseDate",
+      "url": "https://news.samsung.com/us/samsung-galaxy-a16-5g-galaxy-fit3-now-available-in-us",
+      "siteName": "Samsung Newsroom",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's cheapest US 5G phone with a 6.7-inch 90Hz AMOLED display, 5000mAh battery, 25W charging, and six years of updates."
 }

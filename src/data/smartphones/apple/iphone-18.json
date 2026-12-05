@@ -1,0 +1,116 @@
+{
+  "id": "apple-iphone-18",
+  "brand": "Apple",
+  "model": "iPhone 18",
+  "fullName": "Apple iPhone 18",
+  "slug": "apple-iphone-18",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-09-18",
+  "pricing": {
+    "msrp": 899,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "256GB", "ram": "8GB", "price": 899 },
+      { "storage": "512GB", "ram": "8GB", "price": 1069 },
+      { "storage": "1TB", "ram": "8GB", "price": 1239 }
+    ]
+  },
+  "display": {
+    "size": 6.3,
+    "resolution": "2622 x 1206",
+    "panelType": "OLED",
+    "refreshRate": 120,
+    "peakBrightness": 3200,
+    "hdr": true,
+    "protection": "Ceramic Shield 2"
+  },
+  "performance": {
+    "chipset": "Apple A20 Pro",
+    "fabrication": "2nm",
+    "cpuCores": 6,
+    "gpuModel": "Apple 6-core GPU",
+    "ram": 8,
+    "ramType": null
+  },
+  "camera": {
+    "main": {
+      "mp": 48,
+      "aperture": "f/1.6",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 10,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 48,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["macro"]
+    },
+    "telephoto": null,
+    "front": {
+      "mp": 18,
+      "aperture": "f/1.9",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["autofocus"]
+    },
+    "video": {
+      "maxResolution": "4K",
+      "maxFps": 120,
+      "features": ["Dolby Vision", "Cinematic Mode", "Action mode"]
+    },
+    "features": ["Photonic Engine", "Smart HDR 7", "Genmoji"]
+  },
+  "battery": {
+    "capacity": 3800,
+    "type": "Li-Ion",
+    "wiredCharging": 35,
+    "wirelessCharging": 25,
+    "reverseWireless": true
+  },
+  "design": {
+    "dimensions": { "height": 148.2, "width": 71.4, "depth": 7.6 },
+    "weight": 172,
+    "frameMaterial": "Aluminum",
+    "backMaterial": "Glass",
+    "waterResistance": "IP68",
+    "colors": ["Black", "White", "Blue", "Pink", "Green"]
+  },
+  "storage": {
+    "options": ["256GB", "512GB", "1TB"],
+    "expandable": false,
+    "type": "NVMe"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 7",
+    "bluetooth": "6.0",
+    "nfc": true,
+    "usb": "USB-C 3.2",
+    "simType": "eSIM only (US)",
+    "satellite": true
+  },
+  "software": {
+    "osAtLaunch": "iOS 27",
+    "osSkin": null,
+    "updateCommitment": 6,
+    "securityCommitment": 6,
+    "aiFeatures": ["Apple Intelligence", "Visual Intelligence", "Siri 2"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://www.apple.com/iphone-18/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://www.apple.com/iphone-18/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://www.apple.com/iphone-18/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://www.apple.com/iphone-18/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://www.apple.com/iphone-18/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Apple's 2026 mainstream iPhone with A20 Pro chip, 120Hz display, and dual 48MP cameras."
+}

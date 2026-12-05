@@ -8,12 +8,20 @@
   "status": "available",
   "releaseDate": "2026-02-10",
   "pricing": {
-    "msrp": 299,
+    "msrp": 280,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 299 },
-      { "storage": "256GB", "ram": "8GB", "price": 349 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 280
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 330
+      }
     ]
   },
   "display": {
@@ -67,15 +75,25 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 167.0, "width": 76.5, "depth": 9.4 },
+    "dimensions": {
+      "height": 167,
+      "width": 76.5,
+      "depth": 9.4
+    },
     "weight": 205,
     "frameMaterial": "Plastic",
     "backMaterial": "Plastic",
     "waterResistance": "IP52",
-    "colors": ["Black", "Blue"]
+    "colors": [
+      "Black",
+      "Blue"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": true,
     "type": "eMMC 5.1"
   },
@@ -96,11 +114,36 @@
     "aiFeatures": []
   },
   "sources": [
-    { "field": "display", "url": "https://www.motorola.com/us/smartphones-moto-g-power/p", "siteName": "Motorola", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.motorola.com/us/smartphones-moto-g-power/p", "siteName": "Motorola", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.motorola.com/us/smartphones-moto-g-power/p", "siteName": "Motorola", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.motorola.com/us/smartphones-moto-g-power/p",
+      "siteName": "Motorola",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.motorola.com/us/smartphones-moto-g-power/p",
+      "siteName": "Motorola",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.motorola.com/us/smartphones-moto-g-power/p",
+      "siteName": "Motorola",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/motorola_moto_g_power_2026-31565.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Budget phone with massive 6000mAh battery, wireless charging, and 5G at under $300."
 }

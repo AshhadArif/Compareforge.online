@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2023-10-12",
   "pricing": {
-    "msrp": 699,
+    "msrp": 620,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 699 },
-      { "storage": "256GB", "ram": "8GB", "price": 759 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 620
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 670
+      }
     ]
   },
   "display": {
@@ -62,9 +70,15 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Night Sight Video"]
+      "features": [
+        "Night Sight Video"
+      ]
     },
-    "features": ["Best Take", "Magic Editor", "Audio Magic Eraser"]
+    "features": [
+      "Best Take",
+      "Magic Editor",
+      "Audio Magic Eraser"
+    ]
   },
   "battery": {
     "capacity": 4575,
@@ -74,15 +88,27 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 150.5, "width": 70.8, "depth": 8.9 },
+    "dimensions": {
+      "height": 150.5,
+      "width": 70.8,
+      "depth": 8.9
+    },
     "weight": 187,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Obsidian", "Rose", "Hazel", "Mint"]
+    "colors": [
+      "Obsidian",
+      "Rose",
+      "Hazel",
+      "Mint"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -100,16 +126,57 @@
     "osSkin": null,
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini Nano", "Magic Editor", "Best Take"]
+    "aiFeatures": [
+      "Gemini Nano",
+      "Magic Editor",
+      "Best Take"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.phonearena.com/phones/Google-Pixel-8_id12143", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.phonearena.com/phones/Google-Pixel-8_id12143", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "estimated" },
-    { "field": "battery", "url": "https://www.phonearena.com/google-pixel-8-guide", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://en.wikipedia.org/wiki/Google_Pixel_8", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.xda-developers.com/google-pixel-8-series-launched", "siteName": "XDA Developers", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.phonearena.com/phones/Google-Pixel-8_id12143",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.phonearena.com/phones/Google-Pixel-8_id12143",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.phonearena.com/google-pixel-8-guide",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://en.wikipedia.org/wiki/Google_Pixel_8",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.xda-developers.com/google-pixel-8-series-launched",
+      "siteName": "XDA Developers",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/google_pixel_8-18880.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's compact flagship with Tensor G3, a 120Hz OLED display, and seven years of OS updates."
 }

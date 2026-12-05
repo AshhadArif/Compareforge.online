@@ -12,8 +12,16 @@
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "16GB", "price": 1199 },
-      { "storage": "512GB", "ram": "16GB", "price": 1399 }
+      {
+        "storage": "256GB",
+        "ram": "16GB",
+        "price": 1199
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 1399
+      }
     ]
   },
   "display": {
@@ -56,7 +64,9 @@
       "ois": true,
       "opticalZoom": 5,
       "maxZoom": 120,
-      "features": ["periscope"]
+      "features": [
+        "periscope"
+      ]
     },
     "front": {
       "mp": 42,
@@ -64,14 +74,24 @@
       "ois": false,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["autofocus"]
+      "features": [
+        "autofocus"
+      ]
     },
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["Night Sight Video", "Cinematic Blur"]
+      "features": [
+        "Night Sight Video",
+        "Cinematic Blur"
+      ]
     },
-    "features": ["Magic Eraser", "Magic Editor", "Best Take", "Photo Unblur"]
+    "features": [
+      "Magic Eraser",
+      "Magic Editor",
+      "Best Take",
+      "Photo Unblur"
+    ]
   },
   "battery": {
     "capacity": 5115,
@@ -81,15 +101,27 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 162.7, "width": 76.5, "depth": 8.5 },
+    "dimensions": {
+      "height": 162.7,
+      "width": 76.5,
+      "depth": 8.5
+    },
     "weight": 225,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Obsidian", "Porcelain", "Canyon", "Olive"]
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Canyon",
+      "Olive"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -107,16 +139,53 @@
     "osSkin": "Pixel UI",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini", "Magic Eraser", "Magic Editor", "Best Take", "Call Screen", "Live Translate"]
+    "aiFeatures": [
+      "Gemini",
+      "Magic Eraser",
+      "Magic Editor",
+      "Best Take",
+      "Call Screen",
+      "Live Translate"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://store.google.com/product/pixel_11_pro_xl", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "performance", "url": "https://store.google.com/product/pixel_11_pro_xl", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "camera", "url": "https://store.google.com/product/pixel_11_pro_xl", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://store.google.com/product/pixel_11_pro_xl", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://store.google.com/product/pixel_11_pro_xl", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://store.google.com/product/pixel_11_pro_xl",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://store.google.com/product/pixel_11_pro_xl",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://store.google.com/product/pixel_11_pro_xl",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://store.google.com/product/pixel_11_pro_xl",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://store.google.com/product/pixel_11_pro_xl",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's 2026 flagship with Tensor G6, Gemini AI, 3600 nits display, and 7 years of updates."
 }

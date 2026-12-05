@@ -8,12 +8,20 @@
   "status": "available",
   "releaseDate": "2025-11-01",
   "pricing": {
-    "msrp": 899,
+    "msrp": 810,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 899 },
-      { "storage": "512GB", "ram": "16GB", "price": 999 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 810
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 900
+      }
     ]
   },
   "display": {
@@ -69,9 +77,14 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["Dolby Vision"]
+      "features": [
+        "Dolby Vision"
+      ]
     },
-    "features": ["Hasselblad Mode", "Pro Mode"]
+    "features": [
+      "Hasselblad Mode",
+      "Pro Mode"
+    ]
   },
   "battery": {
     "capacity": 7300,
@@ -81,15 +94,26 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 163.0, "width": 76.5, "depth": 8.1 },
+    "dimensions": {
+      "height": 163,
+      "width": 76.5,
+      "depth": 8.1
+    },
     "weight": 211,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP69",
-    "colors": ["Black", "White", "Green"]
+    "colors": [
+      "Black",
+      "White",
+      "Green"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -107,14 +131,42 @@
     "osSkin": "OxygenOS 15",
     "updateCommitment": 4,
     "securityCommitment": 5,
-    "aiFeatures": ["AI Eraser", "AI Writer"]
+    "aiFeatures": [
+      "AI Eraser",
+      "AI Writer"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.oneplus.com/15", "siteName": "OnePlus", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.oneplus.com/15", "siteName": "OnePlus", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.oneplus.com/15", "siteName": "OnePlus", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.oneplus.com/15",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.oneplus.com/15",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.oneplus.com/15",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/oneplus_15-38538.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "OnePlus flagship with 7300mAh silicon-carbon battery, 165Hz display, and 120W charging."
 }

@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2024-07-24",
   "pricing": {
-    "msrp": 1899,
+    "msrp": 1670,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 1899 },
-      { "storage": "512GB", "ram": "12GB", "price": 2019 },
-      { "storage": "1TB", "ram": "12GB", "price": 2259 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 1670
+      },
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 1780
+      },
+      {
+        "storage": "1TB",
+        "ram": "12GB",
+        "price": 1990
+      }
     ]
   },
   "display": {
@@ -70,9 +82,13 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["HDR10+"]
+      "features": [
+        "HDR10+"
+      ]
     },
-    "features": ["Nightography"]
+    "features": [
+      "Nightography"
+    ]
   },
   "battery": {
     "capacity": 4400,
@@ -82,15 +98,27 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 153.5, "width": 68.1, "depth": 12.1 },
+    "dimensions": {
+      "height": 153.5,
+      "width": 68.1,
+      "depth": 12.1
+    },
     "weight": 239,
     "frameMaterial": "Armor Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP48",
-    "colors": ["Navy", "Silver Shadow", "Pink"]
+    "colors": [
+      "Navy",
+      "Silver Shadow",
+      "Pink"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -108,53 +136,60 @@
     "osSkin": "One UI 6.1.1",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Galaxy AI", "Circle to Search", "Interpreter", "Note Assist", "Sketch to Image", "Live Translate"]
+    "aiFeatures": [
+      "Galaxy AI",
+      "Circle to Search",
+      "Interpreter",
+      "Note Assist",
+      "Sketch to Image",
+      "Live Translate"
+    ]
   },
   "sources": [
     {
       "field": "display",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_fold6-13147.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_fold6-13147.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_fold6-13147.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "pricing",
       "url": "https://www.smartprix.com/bytes/breaking-samsung-galaxy-z-fold6-us-pricing-variants-revealed/",
       "siteName": "Smartprix",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "estimated"
     },
     {
       "field": "pricing",
       "url": "https://www.cellcom.com/shop/devices/phones/samsung/galaxy-z-fold6-512gb-silver-shadow",
       "siteName": "Cellcom",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "design",
       "url": "https://news.samsung.com/global/samsung-galaxy-z-fold6-sets-a-new-standard-for-productivity-with-ai-powered-performance-and-portability",
       "siteName": "Samsung Newsroom",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's book-style foldable with a 7.6-inch inner display, S Pen support, and Galaxy AI."
 }

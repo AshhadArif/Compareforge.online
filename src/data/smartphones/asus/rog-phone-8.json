@@ -8,12 +8,20 @@
   "status": "available",
   "releaseDate": "2024-01-18",
   "pricing": {
-    "msrp": 1099.99,
+    "msrp": 968.99,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "16GB", "price": 1099.99 },
-      { "storage": "256GB", "ram": "12GB", "price": null }
+      {
+        "storage": "256GB",
+        "ram": "16GB",
+        "price": 968.99
+      },
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -40,7 +48,9 @@
       "ois": true,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["6-axis Hybrid Gimbal Stabilizer 3.0"]
+      "features": [
+        "6-axis Hybrid Gimbal Stabilizer 3.0"
+      ]
     },
     "ultrawide": {
       "mp": 13,
@@ -48,7 +58,9 @@
       "ois": false,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["Free-form lens"]
+      "features": [
+        "Free-form lens"
+      ]
     },
     "telephoto": {
       "mp": 32,
@@ -69,9 +81,14 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 24,
-      "features": ["Slow Motion", "HDR10+ video"]
+      "features": [
+        "Slow Motion",
+        "HDR10+ video"
+      ]
     },
-    "features": ["10x Hyper Clarity Zoom"]
+    "features": [
+      "10x Hyper Clarity Zoom"
+    ]
   },
   "battery": {
     "capacity": 5500,
@@ -81,15 +98,24 @@
     "reverseWireless": null
   },
   "design": {
-    "dimensions": { "height": 163.8, "width": 76.8, "depth": 8.9 },
+    "dimensions": {
+      "height": 163.8,
+      "width": 76.8,
+      "depth": 8.9
+    },
     "weight": 225,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Phantom Black", "Rebel Grey"]
+    "colors": [
+      "Phantom Black",
+      "Rebel Grey"
+    ]
   },
   "storage": {
-    "options": ["256GB"],
+    "options": [
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -107,17 +133,59 @@
     "osSkin": "ROG UI",
     "updateCommitment": 2,
     "securityCommitment": 4,
-    "aiFeatures": ["AI Grabber", "X Sense 2.0", "AI Noise Cancellation", "Semantic Search", "AI Wallpaper"]
+    "aiFeatures": [
+      "AI Grabber",
+      "X Sense 2.0",
+      "AI Noise Cancellation",
+      "Semantic Search",
+      "AI Wallpaper"
+    ]
   },
   "sources": [
-    { "field": "pricing", "url": "https://www.asus.com/us/news/u7umgllofhc4btsc/", "siteName": "ASUS USA", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://rog.asus.com/phones/rog-phone-8/spec/", "siteName": "ROG", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.asus.com/us/news/u7umgllofhc4btsc/", "siteName": "ASUS USA", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://rog.asus.com/phones/rog-phone-8/spec/", "siteName": "ROG", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.androidauthority.com/asus-rog-phone-8-review-3399464/", "siteName": "Android Authority", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "design", "url": "https://www.gsmarena.com/asus_rog_phone_8-12780.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "pricing",
+      "url": "https://www.asus.com/us/news/u7umgllofhc4btsc/",
+      "siteName": "ASUS USA",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://rog.asus.com/phones/rog-phone-8/spec/",
+      "siteName": "ROG",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.asus.com/us/news/u7umgllofhc4btsc/",
+      "siteName": "ASUS USA",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://rog.asus.com/phones/rog-phone-8/spec/",
+      "siteName": "ROG",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.androidauthority.com/asus-rog-phone-8-review-3399464/",
+      "siteName": "Android Authority",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "design",
+      "url": "https://www.gsmarena.com/asus_rog_phone_8-12780.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Asus's gaming phone pairs a Snapdragon 8 Gen 3 and 165Hz display with a 5,500mAh battery and IP68."
 }

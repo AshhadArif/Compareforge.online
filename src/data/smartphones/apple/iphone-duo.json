@@ -12,12 +12,20 @@
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "512GB", "ram": "12GB", "price": 1999 },
-      { "storage": "1TB", "ram": "12GB", "price": 2199 }
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 1999
+      },
+      {
+        "storage": "1TB",
+        "ram": "12GB",
+        "price": 2199
+      }
     ]
   },
   "display": {
-    "size": 8.0,
+    "size": 8,
     "resolution": "2064 x 2752",
     "panelType": "OLED",
     "refreshRate": 120,
@@ -62,9 +70,13 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Cinematic Mode"]
+      "features": [
+        "Cinematic Mode"
+      ]
     },
-    "features": ["Night Mode"]
+    "features": [
+      "Night Mode"
+    ]
   },
   "battery": {
     "capacity": 5000,
@@ -74,15 +86,26 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 155.0, "width": 75.0, "depth": 9.5 },
+    "dimensions": {
+      "height": 155,
+      "width": 75,
+      "depth": 9.5
+    },
     "weight": 255,
     "frameMaterial": "Titanium",
     "backMaterial": "Glass",
     "waterResistance": "IPX8",
-    "colors": ["Black", "Silver", "Gold"]
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ]
   },
   "storage": {
-    "options": ["512GB", "1TB"],
+    "options": [
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "NVMe"
   },
@@ -100,13 +123,29 @@
     "osSkin": null,
     "updateCommitment": 6,
     "securityCommitment": 6,
-    "aiFeatures": ["Apple Intelligence", "Siri AI", "Visual Intelligence"]
+    "aiFeatures": [
+      "Apple Intelligence",
+      "Siri AI",
+      "Visual Intelligence"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.apple.com/iphone-duo/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "estimated" },
-    { "field": "pricing", "url": "https://www.apple.com/iphone-duo/", "siteName": "Apple", "dateAccessed": "2026-09-20", "confidence": "estimated" }
+    {
+      "field": "display",
+      "url": "https://www.apple.com/iphone-duo/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.apple.com/iphone-duo/",
+      "siteName": "Apple",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Apple's first foldable phone with book-style design and 8-inch inner display."
 }

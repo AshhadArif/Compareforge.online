@@ -8,12 +8,20 @@
   "status": "available",
   "releaseDate": "2026-03-15",
   "pricing": {
-    "msrp": 499,
+    "msrp": 470,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 499 },
-      { "storage": "256GB", "ram": "8GB", "price": 559 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 470
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 530
+      }
     ]
   },
   "display": {
@@ -62,9 +70,15 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Night Sight Video"]
+      "features": [
+        "Night Sight Video"
+      ]
     },
-    "features": ["Magic Eraser", "Photo Unblur", "Best Take"]
+    "features": [
+      "Magic Eraser",
+      "Photo Unblur",
+      "Best Take"
+    ]
   },
   "battery": {
     "capacity": 5100,
@@ -74,15 +88,27 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 152.0, "width": 72.0, "depth": 8.6 },
+    "dimensions": {
+      "height": 152,
+      "width": 72,
+      "depth": 8.6
+    },
     "weight": 186,
     "frameMaterial": "Aluminum",
     "backMaterial": "Composite",
     "waterResistance": "IP68",
-    "colors": ["Obsidian", "Porcelain", "Aloe", "Peony"]
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Aloe",
+      "Peony"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -100,16 +126,58 @@
     "osSkin": "Pixel UI",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini Nano", "Magic Eraser", "Photo Unblur", "Call Screen"]
+    "aiFeatures": [
+      "Gemini Nano",
+      "Magic Eraser",
+      "Photo Unblur",
+      "Call Screen"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://store.google.com/product/pixel_10a", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "performance", "url": "https://store.google.com/product/pixel_10a", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "camera", "url": "https://store.google.com/product/pixel_10a", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://store.google.com/product/pixel_10a", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://store.google.com/product/pixel_10a", "siteName": "Google", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://store.google.com/product/pixel_10a",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://store.google.com/product/pixel_10a",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://store.google.com/product/pixel_10a",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://store.google.com/product/pixel_10a",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://store.google.com/product/pixel_10a",
+      "siteName": "Google",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/google_pixel_10a-16977.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's best budget phone with Tensor G4, excellent cameras, and 7 years of updates."
 }

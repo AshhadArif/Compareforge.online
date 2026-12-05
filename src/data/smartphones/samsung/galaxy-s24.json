@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2024-01-31",
   "pricing": {
-    "msrp": 799,
+    "msrp": 700,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 799 },
-      { "storage": "256GB", "ram": "8GB", "price": 859 },
-      { "storage": "512GB", "ram": "8GB", "price": null }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 700
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 760
+      },
+      {
+        "storage": "512GB",
+        "ram": "8GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -70,9 +82,13 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["HDR10+"]
+      "features": [
+        "HDR10+"
+      ]
     },
-    "features": ["Nightography"]
+    "features": [
+      "Nightography"
+    ]
   },
   "battery": {
     "capacity": 4000,
@@ -82,15 +98,28 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 147, "width": 70.6, "depth": 7.6 },
+    "dimensions": {
+      "height": 147,
+      "width": 70.6,
+      "depth": 7.6
+    },
     "weight": 167,
     "frameMaterial": "Armor Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Onyx Black", "Marble Grey", "Cobalt Violet", "Amber Yellow"]
+    "colors": [
+      "Onyx Black",
+      "Marble Grey",
+      "Cobalt Violet",
+      "Amber Yellow"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB", "512GB"],
+    "options": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -108,53 +137,59 @@
     "osSkin": "One UI 6.1",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Galaxy AI", "Circle to Search", "Live Translate", "Note Assist", "Chat Assist"]
+    "aiFeatures": [
+      "Galaxy AI",
+      "Circle to Search",
+      "Live Translate",
+      "Note Assist",
+      "Chat Assist"
+    ]
   },
   "sources": [
     {
       "field": "display",
       "url": "https://www.gsmarena.com/samsung_galaxy_s24-12773.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://www.gsmarena.com/samsung_galaxy_s24-12773.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://www.gsmarena.com/samsung_galaxy_s24-12773.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "battery",
       "url": "https://www.gsmarena.com/samsung_galaxy_s24-12773.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "pricing",
       "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
       "siteName": "Wikipedia",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "software",
       "url": "https://www.samsung.com/global/galaxy/galaxy-s24/",
       "siteName": "Samsung",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's 2024 flagship with a 120Hz AMOLED, Snapdragon 8 Gen 3, and seven years of updates."
 }

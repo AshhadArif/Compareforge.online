@@ -8,13 +8,25 @@
   "status": "available",
   "releaseDate": "2024-03-12",
   "pricing": {
-    "msrp": 349,
+    "msrp": 310,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": null },
-      { "storage": "256GB", "ram": "8GB", "price": null },
-      { "storage": "256GB", "ram": "12GB", "price": 349 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 0
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 0
+      },
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 310
+      }
     ]
   },
   "display": {
@@ -65,7 +77,11 @@
       "maxFps": 30,
       "features": []
     },
-    "features": ["TrueLens Engine", "Ultra XDR", "Night Mode"]
+    "features": [
+      "TrueLens Engine",
+      "Ultra XDR",
+      "Night Mode"
+    ]
   },
   "battery": {
     "capacity": 5000,
@@ -75,15 +91,27 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 161.74, "width": 76.32, "depth": 8.55 },
+    "dimensions": {
+      "height": 161.74,
+      "width": 76.32,
+      "depth": 8.55
+    },
     "weight": 190,
     "frameMaterial": "Plastic",
     "backMaterial": "Plastic",
     "waterResistance": "IP54",
-    "colors": ["Black", "White", "Milk", "Blue"]
+    "colors": [
+      "Black",
+      "White",
+      "Milk",
+      "Blue"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 2.2"
   },
@@ -101,17 +129,55 @@
     "osSkin": "Nothing OS 2.5",
     "updateCommitment": 3,
     "securityCommitment": 4,
-    "aiFeatures": ["ChatGPT integration"]
+    "aiFeatures": [
+      "ChatGPT integration"
+    ]
   },
   "sources": [
-    { "field": "pricing", "url": "https://www.prnewswire.com/news-releases/nothing-introduces-phone-2a-302079844.html", "siteName": "PR Newswire", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://checkout-eu.nothing.tech/pages/phone-2a", "siteName": "Nothing Europe", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/nothing_phone_(2a)-12760.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://checkout-eu.nothing.tech/pages/phone-2a", "siteName": "Nothing Europe", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://checkout-eu.nothing.tech/pages/phone-2a", "siteName": "Nothing Europe", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "storage", "url": "https://www.devicespecifications.com/en/news/a9371641", "siteName": "DeviceSpecifications", "dateAccessed": "2026-09-25", "confidence": "estimated" }
+    {
+      "field": "pricing",
+      "url": "https://www.prnewswire.com/news-releases/nothing-introduces-phone-2a-302079844.html",
+      "siteName": "PR Newswire",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://checkout-eu.nothing.tech/pages/phone-2a",
+      "siteName": "Nothing Europe",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/nothing_phone_(2a)-12760.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://checkout-eu.nothing.tech/pages/phone-2a",
+      "siteName": "Nothing Europe",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://checkout-eu.nothing.tech/pages/phone-2a",
+      "siteName": "Nothing Europe",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "storage",
+      "url": "https://www.devicespecifications.com/en/news/a9371641",
+      "siteName": "DeviceSpecifications",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Nothing's first budget phone — a Dimensity 7200 Pro handset with dual 50MP cameras and Glyph lights."
 }

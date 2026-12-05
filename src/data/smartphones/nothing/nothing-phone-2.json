@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2023-07-17",
   "pricing": {
-    "msrp": 599,
+    "msrp": 530,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 599 },
-      { "storage": "256GB", "ram": "12GB", "price": 699 },
-      { "storage": "512GB", "ram": "12GB", "price": 799 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 530
+      },
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 620
+      },
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 700
+      }
     ]
   },
   "display": {
@@ -65,7 +77,10 @@
       "maxFps": 60,
       "features": []
     },
-    "features": ["Advanced HDR", "Night Mode"]
+    "features": [
+      "Advanced HDR",
+      "Night Mode"
+    ]
   },
   "battery": {
     "capacity": 4700,
@@ -75,15 +90,26 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 162.1, "width": 76.4, "depth": 8.6 },
+    "dimensions": {
+      "height": 162.1,
+      "width": 76.4,
+      "depth": 8.6
+    },
     "weight": 201.2,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP54",
-    "colors": ["White", "Dark Grey"]
+    "colors": [
+      "White",
+      "Dark Grey"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB", "512GB"],
+    "options": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -101,17 +127,55 @@
     "osSkin": "Nothing OS 2.0",
     "updateCommitment": 3,
     "securityCommitment": 4,
-    "aiFeatures": ["ChatGPT integration"]
+    "aiFeatures": [
+      "ChatGPT integration"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://checkout-eu.nothing.tech/pages/phone-2", "siteName": "Nothing Europe", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.prnewswire.com/news-releases/nothing-introduces-phone-2-301874211.html", "siteName": "PR Newswire", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/nothing_phone_(2)-12386.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://checkout-eu.nothing.tech/pages/phone-2", "siteName": "Nothing Europe", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.theverge.com/2023/7/11/23789850/nothing-phone-2-price-release-date-specs-features-camera-glyph-interface", "siteName": "The Verge", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "design", "url": "https://www.techradar.com/news/nothing-phone-2", "siteName": "TechRadar", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://checkout-eu.nothing.tech/pages/phone-2",
+      "siteName": "Nothing Europe",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.prnewswire.com/news-releases/nothing-introduces-phone-2-301874211.html",
+      "siteName": "PR Newswire",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/nothing_phone_(2)-12386.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://checkout-eu.nothing.tech/pages/phone-2",
+      "siteName": "Nothing Europe",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.theverge.com/2023/7/11/23789850/nothing-phone-2-price-release-date-specs-features-camera-glyph-interface",
+      "siteName": "The Verge",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "design",
+      "url": "https://www.techradar.com/news/nothing-phone-2",
+      "siteName": "TechRadar",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Nothing's second phone pairs a Snapdragon 8+ Gen 1 with a Glyph-lit glass back — plus three Android updates."
 }

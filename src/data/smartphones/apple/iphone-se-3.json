@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2022-03-18",
   "pricing": {
-    "msrp": 429,
+    "msrp": 380,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "64GB", "ram": "4GB", "price": 429 },
-      { "storage": "128GB", "ram": "4GB", "price": 479 },
-      { "storage": "256GB", "ram": "4GB", "price": 579 }
+      {
+        "storage": "64GB",
+        "ram": "4GB",
+        "price": 380
+      },
+      {
+        "storage": "128GB",
+        "ram": "4GB",
+        "price": 420
+      },
+      {
+        "storage": "256GB",
+        "ram": "4GB",
+        "price": 510
+      }
     ]
   },
   "display": {
@@ -56,9 +68,15 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Extended Dynamic Range", "Slo-mo"]
+      "features": [
+        "Extended Dynamic Range",
+        "Slo-mo"
+      ]
     },
-    "features": ["Deep Fusion", "Smart HDR 4"]
+    "features": [
+      "Deep Fusion",
+      "Smart HDR 4"
+    ]
   },
   "battery": {
     "capacity": 2018,
@@ -68,15 +86,27 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 138.4, "width": 67.3, "depth": 7.3 },
+    "dimensions": {
+      "height": 138.4,
+      "width": 67.3,
+      "depth": 7.3
+    },
     "weight": 144,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP67",
-    "colors": ["Midnight", "Starlight", "(PRODUCT)RED"]
+    "colors": [
+      "Midnight",
+      "Starlight",
+      "(PRODUCT)RED"
+    ]
   },
   "storage": {
-    "options": ["64GB", "128GB", "256GB"],
+    "options": [
+      "64GB",
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "NVMe"
   },
@@ -101,46 +131,53 @@
       "field": "display",
       "url": "https://support.apple.com/en-us/111866",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://support.apple.com/en-us/111866",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://support.apple.com/en-us/111866",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "battery",
       "url": "https://support.apple.com/en-us/111866",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "batteryCapacity",
       "url": "https://9to5mac.com/2025/02/27/iphone-16e-battery-comparison/",
       "siteName": "9to5Mac",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "estimated"
     },
     {
       "field": "pricing",
       "url": "https://en.wikipedia.org/wiki/IPhone_SE_(3rd_generation)",
       "siteName": "Wikipedia",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/apple_iphone_se_3-33741.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
-  "summary": "Apple's compact home-button iPhone with 5G, A15 Bionic, and a $429 entry price."
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Apple's compact home-button iPhone with 5G, A15 Bionic, and a $380 entry price."
 }

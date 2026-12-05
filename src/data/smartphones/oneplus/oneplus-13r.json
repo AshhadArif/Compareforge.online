@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2025-01-14",
   "pricing": {
-    "msrp": 599,
+    "msrp": 530,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 599 },
-      { "storage": "512GB", "ram": "16GB", "price": null }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 530
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -81,15 +89,25 @@
     "reverseWireless": null
   },
   "design": {
-    "dimensions": { "height": 161.7, "width": 75.8, "depth": 8.0 },
+    "dimensions": {
+      "height": 161.7,
+      "width": 75.8,
+      "depth": 8
+    },
     "weight": 206,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP65",
-    "colors": ["Astral Trail", "Nebula Noir"]
+    "colors": [
+      "Astral Trail",
+      "Nebula Noir"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -110,13 +128,43 @@
     "aiFeatures": []
   },
   "sources": [
-    { "field": "display", "url": "https://www.oneplus.com/us/13r/specs", "siteName": "OnePlus", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.gsmarena.com/oneplus_13r-13548.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.gsmarena.com/oneplus_13r-13548.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.pcmag.com/reviews/oneplus-13r", "siteName": "PCMag", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "status", "url": "https://techcrunch.com/2026/07/16/phone-maker-oneplus-reportedly-plans-to-wind-down-us-and-europe-operations/", "siteName": "TechCrunch", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.oneplus.com/us/13r/specs",
+      "siteName": "OnePlus",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.gsmarena.com/oneplus_13r-13548.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.gsmarena.com/oneplus_13r-13548.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.pcmag.com/reviews/oneplus-13r",
+      "siteName": "PCMag",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "status",
+      "url": "https://techcrunch.com/2026/07/16/phone-maker-oneplus-reportedly-plans-to-wind-down-us-and-europe-operations/",
+      "siteName": "TechCrunch",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "OnePlus's value flagship with a 6000mAh battery, 4500-nit 120Hz display, and 55W wired charging."
 }

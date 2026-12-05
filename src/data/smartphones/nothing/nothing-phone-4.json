@@ -1,0 +1,115 @@
+{
+  "id": "nothing-phone-4",
+  "brand": "Nothing",
+  "model": "Nothing Phone (4)",
+  "fullName": "Nothing Phone (4)",
+  "slug": "nothing-phone-4",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-10-22",
+  "pricing": {
+    "msrp": 549,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "256GB", "ram": "12GB", "price": 549 },
+      { "storage": "512GB", "ram": "12GB", "price": 649 }
+    ]
+  },
+  "display": {
+    "size": 6.77,
+    "resolution": "1080 x 2392",
+    "panelType": "AMOLED",
+    "refreshRate": 144,
+    "peakBrightness": 1600,
+    "hdr": true,
+    "protection": "Gorilla Glass Victus 2"
+  },
+  "performance": {
+    "chipset": "Snapdragon 8s Gen 5",
+    "fabrication": "3nm",
+    "cpuCores": 8,
+    "gpuModel": "Adreno 720",
+    "ram": 12,
+    "ramType": "LPDDR5X"
+  },
+  "camera": {
+    "main": {
+      "mp": 50,
+      "aperture": "f/1.9",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 20,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 50,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["macro"]
+    },
+    "telephoto": null,
+    "front": {
+      "mp": 32,
+      "aperture": "f/2.4",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": []
+    },
+    "video": {
+      "maxResolution": "4K",
+      "maxFps": 60,
+      "features": ["TrueLens Engine", "HDR"]
+    },
+    "features": ["Essential Space", "AI Detail Boost"]
+  },
+  "battery": {
+    "capacity": 5500,
+    "type": "Li-Po (silicon-carbon)",
+    "wiredCharging": 65,
+    "wirelessCharging": 15,
+    "reverseWireless": false
+  },
+  "design": {
+    "dimensions": { "height": 163.1, "width": 75.4, "depth": 7.9 },
+    "weight": 197,
+    "frameMaterial": "Aluminum",
+    "backMaterial": "Glass",
+    "waterResistance": "IP64",
+    "colors": ["Black", "White", "Green"]
+  },
+  "storage": {
+    "options": ["256GB", "512GB"],
+    "expandable": false,
+    "type": "UFS 4.0"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 7",
+    "bluetooth": "6.0",
+    "nfc": true,
+    "usb": "USB-C 2.0",
+    "simType": "Nano-SIM + eSIM",
+    "satellite": false
+  },
+  "software": {
+    "osAtLaunch": "Android 16",
+    "osSkin": "Nothing OS 4",
+    "updateCommitment": 4,
+    "securityCommitment": 6,
+    "aiFeatures": ["Essential Space", "AI Eraser", "Glyph AI notifications"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://nothing.tech/products/phone-4", "siteName": "Nothing", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://nothing.tech/products/phone-4", "siteName": "Nothing", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://nothing.tech/products/phone-4", "siteName": "Nothing", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://nothing.tech/products/phone-4/specs", "siteName": "Nothing", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://nothing.tech/products/phone-4", "siteName": "Nothing", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Nothing's 2026 flagship with Snapdragon 8s Gen 5, 144Hz Glyph display, and 5500mAh silicon-carbon battery."
+}

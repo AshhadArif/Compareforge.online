@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2024-05-14",
   "pricing": {
-    "msrp": 499,
+    "msrp": 440,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 499 },
-      { "storage": "256GB", "ram": "8GB", "price": 559 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 440
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 490
+      }
     ]
   },
   "display": {
@@ -64,7 +72,10 @@
       "maxFps": 60,
       "features": []
     },
-    "features": ["Best Take", "Pixel Shift"]
+    "features": [
+      "Best Take",
+      "Pixel Shift"
+    ]
   },
   "battery": {
     "capacity": 4492,
@@ -74,15 +85,27 @@
     "reverseWireless": null
   },
   "design": {
-    "dimensions": { "height": 152.1, "width": 72.7, "depth": 8.9 },
+    "dimensions": {
+      "height": 152.1,
+      "width": 72.7,
+      "depth": 8.9
+    },
     "weight": 188,
     "frameMaterial": "Aluminum",
     "backMaterial": "Plastic",
     "waterResistance": "IP67",
-    "colors": ["Obsidian", "Porcelain", "Bay", "Aloe"]
+    "colors": [
+      "Obsidian",
+      "Porcelain",
+      "Bay",
+      "Aloe"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -100,17 +123,56 @@
     "osSkin": null,
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini Nano", "Best Take"]
+    "aiFeatures": [
+      "Gemini Nano",
+      "Best Take"
+    ]
   },
   "sources": [
-    { "field": "design", "url": "https://www.gsmarena.com/google_pixel_8a-12937.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://www.gsmarena.com/google_pixel_8a-12937.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.gsmarena.com/google_pixel_8a-12937.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.gsmarena.com/google_pixel_8a-12937.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.phonearena.com/pixel-8a-release-date-price-features-news", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "releaseDate", "url": "https://en.wikipedia.org/wiki/Pixel_8a", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "design",
+      "url": "https://www.gsmarena.com/google_pixel_8a-12937.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://www.gsmarena.com/google_pixel_8a-12937.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.gsmarena.com/google_pixel_8a-12937.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.gsmarena.com/google_pixel_8a-12937.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.phonearena.com/pixel-8a-release-date-price-features-news",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "releaseDate",
+      "url": "https://en.wikipedia.org/wiki/Pixel_8a",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's affordable Pixel with a 6.1-inch 120Hz OLED display, Tensor G3, 4492mAh battery, and seven years of updates."
 }

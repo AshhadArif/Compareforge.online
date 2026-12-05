@@ -1,0 +1,122 @@
+{
+  "id": "oneplus-15r",
+  "brand": "OnePlus",
+  "model": "OnePlus 15R",
+  "fullName": "OnePlus 15R",
+  "slug": "oneplus-15r",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-11-10",
+  "pricing": {
+    "msrp": 649,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "256GB", "ram": "12GB", "price": 649 },
+      { "storage": "512GB", "ram": "12GB", "price": 749 }
+    ]
+  },
+  "display": {
+    "size": 6.83,
+    "resolution": "1424 x 3200",
+    "panelType": "AMOLED",
+    "refreshRate": 120,
+    "peakBrightness": 1800,
+    "hdr": true,
+    "protection": "Gorilla Glass Victus 2"
+  },
+  "performance": {
+    "chipset": "Snapdragon 8s Elite",
+    "fabrication": "3nm",
+    "cpuCores": 8,
+    "gpuModel": "Adreno 810",
+    "ram": 12,
+    "ramType": "LPDDR5X"
+  },
+  "camera": {
+    "main": {
+      "mp": 50,
+      "aperture": "f/1.8",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 20,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 8,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["macro"]
+    },
+    "telephoto": {
+      "mp": 50,
+      "aperture": "f/2.0",
+      "ois": true,
+      "opticalZoom": 3,
+      "maxZoom": 30,
+      "features": []
+    },
+    "front": {
+      "mp": 16,
+      "aperture": "f/2.4",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": []
+    },
+    "video": {
+      "maxResolution": "4K",
+      "maxFps": 60,
+      "features": ["HDR", "Dolby Vision"]
+    },
+    "features": ["AI Detail Boost", "Dual-View Video"]
+  },
+  "battery": {
+    "capacity": 7000,
+    "type": "Li-Po (silicon-carbon)",
+    "wiredCharging": 80,
+    "wirelessCharging": 15,
+    "reverseWireless": false
+  },
+  "design": {
+    "dimensions": { "height": 163.4, "width": 76.2, "depth": 8.1 },
+    "weight": 208,
+    "frameMaterial": "Plastic (composite frame)",
+    "backMaterial": "Glass",
+    "waterResistance": "IP68",
+    "colors": ["Nebula Black", "Storm Grey", "Glacier Blue"]
+  },
+  "storage": {
+    "options": ["256GB", "512GB"],
+    "expandable": false,
+    "type": "UFS 3.1"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 6E",
+    "bluetooth": "5.4",
+    "nfc": true,
+    "usb": "USB-C 2.0",
+    "simType": "Dual Nano-SIM",
+    "satellite": false
+  },
+  "software": {
+    "osAtLaunch": "Android 16",
+    "osSkin": "OxygenOS 16",
+    "updateCommitment": 4,
+    "securityCommitment": 6,
+    "aiFeatures": ["AI Eraser", "AI Clear Face", "Circle to Search"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://www.oneplus.com/us/15r", "siteName": "OnePlus", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://www.oneplus.com/us/15r", "siteName": "OnePlus", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://www.oneplus.com/us/15r", "siteName": "OnePlus", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://www.oneplus.com/us/15r/specs", "siteName": "OnePlus", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://www.oneplus.com/us/15r/buy", "siteName": "OnePlus", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "OnePlus' 2026 mid-flagship with Snapdragon 8s Elite, 7000mAh silicon-carbon battery, and 80W charging."
+}

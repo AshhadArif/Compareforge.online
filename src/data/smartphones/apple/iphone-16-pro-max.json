@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2024-09-20",
   "pricing": {
-    "msrp": 1199,
+    "msrp": 1060,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "8GB", "price": 1199 },
-      { "storage": "512GB", "ram": "8GB", "price": 1399 },
-      { "storage": "1TB", "ram": "8GB", "price": 1599 }
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 1060
+      },
+      {
+        "storage": "512GB",
+        "ram": "8GB",
+        "price": 1230
+      },
+      {
+        "storage": "1TB",
+        "ram": "8GB",
+        "price": 1410
+      }
     ]
   },
   "display": {
@@ -57,7 +69,9 @@
       "ois": true,
       "opticalZoom": 5,
       "maxZoom": 25,
-      "features": ["tetraprism"]
+      "features": [
+        "tetraprism"
+      ]
     },
     "front": {
       "mp": 12,
@@ -70,9 +84,19 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 120,
-      "features": ["Dolby Vision", "ProRes", "Log video", "Cinematic Mode"]
+      "features": [
+        "Dolby Vision",
+        "ProRes",
+        "Log video",
+        "Cinematic Mode"
+      ]
     },
-    "features": ["Photonic Engine", "Deep Fusion", "Smart HDR 5", "Camera Control"]
+    "features": [
+      "Photonic Engine",
+      "Deep Fusion",
+      "Smart HDR 5",
+      "Camera Control"
+    ]
   },
   "battery": {
     "capacity": 4685,
@@ -82,15 +106,28 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 163, "width": 77.6, "depth": 8.25 },
+    "dimensions": {
+      "height": 163,
+      "width": 77.6,
+      "depth": 8.25
+    },
     "weight": 227,
     "frameMaterial": "Titanium",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Black Titanium", "White Titanium", "Natural Titanium", "Desert Titanium"]
+    "colors": [
+      "Black Titanium",
+      "White Titanium",
+      "Natural Titanium",
+      "Desert Titanium"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "NVMe"
   },
@@ -121,46 +158,53 @@
       "field": "display",
       "url": "https://support.apple.com/en-us/121032",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://support.apple.com/en-us/121032",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://support.apple.com/en-us/121032",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "battery",
       "url": "https://support.apple.com/en-us/121032",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "batteryCapacity",
       "url": "https://9to5mac.com/2025/02/27/iphone-16e-battery-comparison/",
       "siteName": "9to5Mac",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "estimated"
     },
     {
       "field": "pricing",
       "url": "https://en.wikipedia.org/wiki/IPhone_16_Pro",
       "siteName": "Wikipedia",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/apple_iphone_16_pro_max-53784.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Apple's 2024 flagship with a 6.9-inch display, 5x tetraprism camera, A18 Pro, and Apple Intelligence."
 }

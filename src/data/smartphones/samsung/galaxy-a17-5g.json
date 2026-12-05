@@ -8,12 +8,20 @@
   "status": "available",
   "releaseDate": "2026-01-20",
   "pricing": {
-    "msrp": 199,
+    "msrp": 185,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "64GB", "ram": "4GB", "price": 199 },
-      { "storage": "128GB", "ram": "4GB", "price": 229 }
+      {
+        "storage": "64GB",
+        "ram": "4GB",
+        "price": 185
+      },
+      {
+        "storage": "128GB",
+        "ram": "4GB",
+        "price": 215
+      }
     ]
   },
   "display": {
@@ -74,15 +82,26 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 167.1, "width": 77.6, "depth": 7.9 },
+    "dimensions": {
+      "height": 167.1,
+      "width": 77.6,
+      "depth": 7.9
+    },
     "weight": 192,
     "frameMaterial": "Plastic",
     "backMaterial": "Plastic",
     "waterResistance": null,
-    "colors": ["Black", "Blue", "White"]
+    "colors": [
+      "Black",
+      "Blue",
+      "White"
+    ]
   },
   "storage": {
-    "options": ["64GB", "128GB"],
+    "options": [
+      "64GB",
+      "128GB"
+    ],
     "expandable": true,
     "type": "eMMC 5.1"
   },
@@ -103,10 +122,29 @@
     "aiFeatures": []
   },
   "sources": [
-    { "field": "display", "url": "https://www.samsung.com/us/smartphones/galaxy-a/galaxy-a17-5g/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.samsung.com/us/smartphones/galaxy-a/galaxy-a17-5g/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-a/galaxy-a17-5g/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-a/galaxy-a17-5g/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a17_5g-24637.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's most affordable 5G phone with AMOLED display and 6 years of security updates."
 }

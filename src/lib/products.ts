@@ -12,6 +12,12 @@ import oneplus15 from "@/data/smartphones/oneplus/oneplus-15.json";
 import razrFold from "@/data/smartphones/motorola/razr-fold.json";
 import motoGPower from "@/data/smartphones/motorola/moto-g-power-2026.json";
 import xiaomi17ProMax from "@/data/smartphones/xiaomi/xiaomi-17-pro-max.json";
+import iphone18 from "@/data/smartphones/apple/iphone-18.json";
+import iphone18Pro from "@/data/smartphones/apple/iphone-18-pro.json";
+import galaxyS26 from "@/data/smartphones/samsung/galaxy-s26.json";
+import pixel11 from "@/data/smartphones/google/pixel-11.json";
+import oneplus15r from "@/data/smartphones/oneplus/oneplus-15r.json";
+import nothingPhone4 from "@/data/smartphones/nothing/nothing-phone-4.json";
 
 import appleIphone15 from "@/data/smartphones/apple/iphone-15.json";
 import appleIphone16ProMax from "@/data/smartphones/apple/iphone-16-pro-max.json";
@@ -100,6 +106,12 @@ export const products: Smartphone[] = [
   nothingNothingPhone3a as Smartphone,
   asusRogPhone8 as Smartphone,
   asusZenfone11Ultra as Smartphone,
+  iphone18 as Smartphone,
+  iphone18Pro as Smartphone,
+  galaxyS26 as Smartphone,
+  pixel11 as Smartphone,
+  oneplus15r as Smartphone,
+  nothingPhone4 as Smartphone,
 ];
 
 export const brands: Brand[] = brandsData as Brand[];

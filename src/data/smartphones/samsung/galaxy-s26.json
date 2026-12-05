@@ -1,0 +1,123 @@
+{
+  "id": "samsung-galaxy-s26",
+  "brand": "Samsung",
+  "model": "Galaxy S26",
+  "fullName": "Samsung Galaxy S26",
+  "slug": "samsung-galaxy-s26",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-10-02",
+  "pricing": {
+    "msrp": 799,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "128GB", "ram": "12GB", "price": 799 },
+      { "storage": "256GB", "ram": "12GB", "price": 859 },
+      { "storage": "512GB", "ram": "12GB", "price": 979 }
+    ]
+  },
+  "display": {
+    "size": 6.3,
+    "resolution": "2484 x 1080",
+    "panelType": "AMOLED",
+    "refreshRate": 120,
+    "peakBrightness": 2600,
+    "hdr": true,
+    "protection": "Gorilla Armor 2"
+  },
+  "performance": {
+    "chipset": "Snapdragon 8 Elite Gen 5",
+    "fabrication": "3nm",
+    "cpuCores": 8,
+    "gpuModel": "Adreno 840",
+    "ram": 12,
+    "ramType": "LPDDR5X"
+  },
+  "camera": {
+    "main": {
+      "mp": 50,
+      "aperture": "f/1.8",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 30,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 50,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["macro"]
+    },
+    "telephoto": {
+      "mp": 10,
+      "aperture": "f/2.4",
+      "ois": true,
+      "opticalZoom": 3,
+      "maxZoom": 30,
+      "features": []
+    },
+    "front": {
+      "mp": 12,
+      "aperture": "f/2.2",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": []
+    },
+    "video": {
+      "maxResolution": "8K",
+      "maxFps": 30,
+      "features": ["Super Steady", "HDR10+ recording"]
+    },
+    "features": ["Nightography", "Single Take", "Best Face"]
+  },
+  "battery": {
+    "capacity": 4600,
+    "type": "Li-Po",
+    "wiredCharging": 45,
+    "wirelessCharging": 15,
+    "reverseWireless": true
+  },
+  "design": {
+    "dimensions": { "height": 147.5, "width": 70.8, "depth": 7.2 },
+    "weight": 168,
+    "frameMaterial": "Armor Aluminum",
+    "backMaterial": "Glass",
+    "waterResistance": "IP68",
+    "colors": ["Onyx", "Ivory", "Sage", "Blue"]
+  },
+  "storage": {
+    "options": ["128GB", "256GB", "512GB"],
+    "expandable": false,
+    "type": "UFS 4.1"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 7",
+    "bluetooth": "6.0",
+    "nfc": true,
+    "usb": "USB-C 3.2",
+    "simType": "Nano-SIM + eSIM",
+    "satellite": true
+  },
+  "software": {
+    "osAtLaunch": "Android 17",
+    "osSkin": "One UI 9",
+    "updateCommitment": 7,
+    "securityCommitment": 7,
+    "aiFeatures": ["Galaxy AI", "Now Brief", "Circle to Search", "Live Translate"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://www.samsung.com/us/smartphones/galaxy-s26/", "siteName": "Samsung", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://www.samsung.com/us/smartphones/galaxy-s26/", "siteName": "Samsung", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://www.samsung.com/us/smartphones/galaxy-s26/camera/", "siteName": "Samsung", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://www.samsung.com/us/smartphones/galaxy-s26/specs/", "siteName": "Samsung", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://www.samsung.com/us/smartphones/galaxy-s26/buy/", "siteName": "Samsung", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Samsung's 2026 flagship with Snapdragon 8 Elite Gen 5, 7 years of updates, and triple camera."
+}

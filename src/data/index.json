@@ -6,6 +6,8 @@
       "apple-iphone-16",
       "apple-iphone-16e",
       "apple-iphone-17e",
+      "apple-iphone-18",
+      "apple-iphone-18-pro",
       "apple-iphone-18-pro-max",
       "apple-iphone-duo",
       "apple-iphone-se-3"
@@ -16,6 +18,7 @@
     ],
     "google": [
       "google-pixel-10a",
+      "google-pixel-11",
       "google-pixel-11-pro-xl",
       "google-pixel-8-pro",
       "google-pixel-8",
@@ -36,13 +39,15 @@
       "nothing-phone-2",
       "nothing-phone-2a",
       "nothing-phone-3",
-      "nothing-phone-3a"
+      "nothing-phone-3a",
+      "nothing-phone-4"
     ],
     "oneplus": [
       "oneplus-12",
       "oneplus-13",
       "oneplus-13r",
       "oneplus-15",
+      "oneplus-15r",
       "oneplus-open"
     ],
     "samsung": [
@@ -55,6 +60,7 @@
       "samsung-galaxy-s24",
       "samsung-galaxy-s25-ultra",
       "samsung-galaxy-s25",
+      "samsung-galaxy-s26",
       "samsung-galaxy-s26-ultra",
       "samsung-galaxy-z-flip-6",
       "samsung-galaxy-z-fold-6",
@@ -100,5 +106,5 @@
     "understanding-product-dimensions",
     "unit-pricing-guide"
   ],
-  "lastUpdated": "2026-09-25"
+  "lastUpdated": "2026-12-05"
 }

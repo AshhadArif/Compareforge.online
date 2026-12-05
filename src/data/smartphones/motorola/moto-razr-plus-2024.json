@@ -8,11 +8,15 @@
   "status": "available",
   "releaseDate": "2024-07-24",
   "pricing": {
-    "msrp": 999,
+    "msrp": 880,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 999 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 880
+      }
     ]
   },
   "display": {
@@ -61,9 +65,15 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Adaptive Stabilization"]
+      "features": [
+        "Adaptive Stabilization"
+      ]
     },
-    "features": ["Photo Enhancement Engine", "Super Zoom", "Action Shot"]
+    "features": [
+      "Photo Enhancement Engine",
+      "Super Zoom",
+      "Action Shot"
+    ]
   },
   "battery": {
     "capacity": 4000,
@@ -73,15 +83,26 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 171.42, "width": 73.99, "depth": 7.09 },
+    "dimensions": {
+      "height": 171.42,
+      "width": 73.99,
+      "depth": 7.09
+    },
     "weight": 189,
     "frameMaterial": "Aluminum",
     "backMaterial": "Vegan leather",
     "waterResistance": "IPX8",
-    "colors": ["Midnight Blue", "Peach Fuzz", "Hot Pink", "Spring Green"]
+    "colors": [
+      "Midnight Blue",
+      "Peach Fuzz",
+      "Hot Pink",
+      "Spring Green"
+    ]
   },
   "storage": {
-    "options": ["256GB"],
+    "options": [
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -99,17 +120,57 @@
     "osSkin": null,
     "updateCommitment": 3,
     "securityCommitment": 4,
-    "aiFeatures": ["Gemini", "Magic Canvas", "Style Sync"]
+    "aiFeatures": [
+      "Gemini",
+      "Magic Canvas",
+      "Style Sync"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/181473", "siteName": "Motorola Support", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.motorola.com/us/en/p/phones/razr/razr-plus-gen-2/pmipmgs38mh", "siteName": "Motorola", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.motorola.com/us/en/p/phones/razr/razr-plus-gen-2/pmipmgs38mh", "siteName": "Motorola", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/motorola_razr_50_ultra-review-2715.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "estimated" },
-    { "field": "software", "url": "https://www.t-mobile.com/dialed-in/devices/motorola-razr-2025-vs-2024", "siteName": "T-Mobile", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "connectivity", "url": "https://www.phonescoop.com/phones/phone.php?p=7140", "siteName": "Phone Scoop", "dateAccessed": "2026-09-25", "confidence": "estimated" }
+    {
+      "field": "display",
+      "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/181473",
+      "siteName": "Motorola Support",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.motorola.com/us/en/p/phones/razr/razr-plus-gen-2/pmipmgs38mh",
+      "siteName": "Motorola",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.motorola.com/us/en/p/phones/razr/razr-plus-gen-2/pmipmgs38mh",
+      "siteName": "Motorola",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/motorola_razr_50_ultra-review-2715.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    },
+    {
+      "field": "software",
+      "url": "https://www.t-mobile.com/dialed-in/devices/motorola-razr-2025-vs-2024",
+      "siteName": "T-Mobile",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "connectivity",
+      "url": "https://www.phonescoop.com/phones/phone.php?p=7140",
+      "siteName": "Phone Scoop",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Motorola's flagship foldable with a 165Hz pOLED display, Snapdragon 8s Gen 3 chip, and 15W wireless charging."
 }

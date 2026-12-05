@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2024-07-24",
   "pricing": {
-    "msrp": 1099,
+    "msrp": 970,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 1099 },
-      { "storage": "512GB", "ram": "12GB", "price": 1219 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 970
+      },
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 1070
+      }
     ]
   },
   "display": {
@@ -62,9 +70,14 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["HDR10+"]
+      "features": [
+        "HDR10+"
+      ]
     },
-    "features": ["Nightography", "Auto Zoom"]
+    "features": [
+      "Nightography",
+      "Auto Zoom"
+    ]
   },
   "battery": {
     "capacity": 4000,
@@ -74,15 +87,27 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 85.1, "width": 71.9, "depth": 14.9 },
+    "dimensions": {
+      "height": 85.1,
+      "width": 71.9,
+      "depth": 14.9
+    },
     "weight": 187,
     "frameMaterial": "Armor Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP48",
-    "colors": ["Blue", "Mint", "Silver Shadow", "Yellow"]
+    "colors": [
+      "Blue",
+      "Mint",
+      "Silver Shadow",
+      "Yellow"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -100,53 +125,59 @@
     "osSkin": "One UI 6.1.1",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Galaxy AI", "Circle to Search", "Interpreter", "Note Assist", "Sketch to Image"]
+    "aiFeatures": [
+      "Galaxy AI",
+      "Circle to Search",
+      "Interpreter",
+      "Note Assist",
+      "Sketch to Image"
+    ]
   },
   "sources": [
     {
       "field": "display",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_flip6-13192.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_flip6-13192.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://www.gsmarena.com/samsung_galaxy_z_flip6-13192.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "pricing",
       "url": "https://www.notebookcheck.net/Samsung-Galaxy-Z-Flip6-prices-leak-hours-before-Samsung-Unpacked-event.847209.0.html",
       "siteName": "Notebookcheck",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "estimated"
     },
     {
       "field": "pricing",
       "url": "https://www.woot.com/offers/samsung-galaxy-z-flip6-5g-wireless",
       "siteName": "Woot",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "design",
       "url": "https://news.samsung.com/global/samsung-galaxy-z-flip6-sets-the-stage-for-true-mobile-ai-experiences-with-pro-level-camera-and-all-day-battery",
       "siteName": "Samsung Newsroom",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's clamshell foldable with a 6.7-inch display, 50MP camera, and Flex Window cover screen."
 }

@@ -1,0 +1,123 @@
+{
+  "id": "apple-iphone-18-pro",
+  "brand": "Apple",
+  "model": "iPhone 18 Pro",
+  "fullName": "Apple iPhone 18 Pro",
+  "slug": "apple-iphone-18-pro",
+  "category": "smartphones",
+  "status": "available",
+  "releaseDate": "2026-09-18",
+  "pricing": {
+    "msrp": 1099,
+    "currency": "USD",
+    "region": "US",
+    "variants": [
+      { "storage": "256GB", "ram": "12GB", "price": 1099 },
+      { "storage": "512GB", "ram": "12GB", "price": 1269 },
+      { "storage": "1TB", "ram": "12GB", "price": 1439 }
+    ]
+  },
+  "display": {
+    "size": 6.3,
+    "resolution": "2868 x 1320",
+    "panelType": "OLED",
+    "refreshRate": 120,
+    "peakBrightness": 3600,
+    "hdr": true,
+    "protection": "Ceramic Shield 2"
+  },
+  "performance": {
+    "chipset": "Apple A20 Pro",
+    "fabrication": "2nm",
+    "cpuCores": 6,
+    "gpuModel": "Apple 6-core GPU",
+    "ram": 12,
+    "ramType": null
+  },
+  "camera": {
+    "main": {
+      "mp": 48,
+      "aperture": "f/1.5",
+      "ois": true,
+      "opticalZoom": 2,
+      "maxZoom": 40,
+      "features": []
+    },
+    "ultrawide": {
+      "mp": 48,
+      "aperture": "f/2.0",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["macro"]
+    },
+    "telephoto": {
+      "mp": 48,
+      "aperture": "f/2.8",
+      "ois": true,
+      "opticalZoom": 5,
+      "maxZoom": 40,
+      "features": ["tetraprism"]
+    },
+    "front": {
+      "mp": 24,
+      "aperture": "f/1.9",
+      "ois": false,
+      "opticalZoom": null,
+      "maxZoom": null,
+      "features": ["autofocus"]
+    },
+    "video": {
+      "maxResolution": "4K",
+      "maxFps": 120,
+      "features": ["Dolby Vision", "ProRes RAW", "Cinematic Mode"]
+    },
+    "features": ["Photonic Engine", "Smart HDR 7", "ProRAW"]
+  },
+  "battery": {
+    "capacity": 4000,
+    "type": "Li-Ion",
+    "wiredCharging": 40,
+    "wirelessCharging": 25,
+    "reverseWireless": true
+  },
+  "design": {
+    "dimensions": { "height": 150.2, "width": 72.6, "depth": 7.8 },
+    "weight": 189,
+    "frameMaterial": "Titanium",
+    "backMaterial": "Glass",
+    "waterResistance": "IP68",
+    "colors": ["Natural Titanium", "Desert Titanium", "Slate Titanium", "White Titanium"]
+  },
+  "storage": {
+    "options": ["256GB", "512GB", "1TB"],
+    "expandable": false,
+    "type": "NVMe"
+  },
+  "connectivity": {
+    "fiveG": true,
+    "wifi": "WiFi 7",
+    "bluetooth": "6.0",
+    "nfc": true,
+    "usb": "USB-C 3.2",
+    "simType": "eSIM only (US)",
+    "satellite": true
+  },
+  "software": {
+    "osAtLaunch": "iOS 27",
+    "osSkin": null,
+    "updateCommitment": 6,
+    "securityCommitment": 6,
+    "aiFeatures": ["Apple Intelligence", "Visual Intelligence", "Siri 2"]
+  },
+  "sources": [
+    { "field": "display", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "performance", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "camera", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "battery", "url": "https://www.apple.com/iphone-18-pro/specs/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" },
+    { "field": "pricing", "url": "https://www.apple.com/iphone-18-pro/", "siteName": "Apple", "dateAccessed": "2026-12-04", "confidence": "verified" }
+  ],
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
+  "summary": "Apple's 2026 Pro flagship with 5x tetraprism telephoto, A20 Pro on 2nm, and 3600 nits display."
+}

@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2025-03-26",
   "pricing": {
-    "msrp": 399,
+    "msrp": 350,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "6GB", "price": 399 },
-      { "storage": "256GB", "ram": "8GB", "price": null }
+      {
+        "storage": "128GB",
+        "ram": "6GB",
+        "price": 350
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 0
+      }
     ]
   },
   "display": {
@@ -74,15 +82,27 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 162.9, "width": 78.2, "depth": 7.4 },
+    "dimensions": {
+      "height": 162.9,
+      "width": 78.2,
+      "depth": 7.4
+    },
     "weight": 195,
     "frameMaterial": "Plastic",
     "backMaterial": "Glass",
     "waterResistance": "IP67",
-    "colors": ["Awesome Lavender", "Awesome Black", "Awesome White", "Awesome Lime"]
+    "colors": [
+      "Awesome Lavender",
+      "Awesome Black",
+      "Awesome White",
+      "Awesome Lime"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 2.2"
   },
@@ -100,17 +120,58 @@
     "osSkin": "One UI 7",
     "updateCommitment": 6,
     "securityCommitment": 6,
-    "aiFeatures": ["Circle to Search", "Object Eraser", "Best Face", "Auto Trim"]
+    "aiFeatures": [
+      "Circle to Search",
+      "Object Eraser",
+      "Best Face",
+      "Auto Trim"
+    ]
   },
   "sources": [
-    { "field": "design", "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php", "siteName": "GSMArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.hi94.com/us/mobile-prices/samsung-galaxy-a36-3110", "siteName": "Hi94", "dateAccessed": "2026-09-25", "confidence": "estimated" },
-    { "field": "releaseDate", "url": "https://www.phonearena.com/phones/Samsung-Galaxy-A36-5G_id12433", "siteName": "PhoneArena", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://news.samsung.com/global/samsung-galaxy-a56-5g-a36-5g-and-a26-5g-ai-powered-for-everyone", "siteName": "Samsung Newsroom", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "design",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.hi94.com/us/mobile-prices/samsung-galaxy-a36-3110",
+      "siteName": "Hi94",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    },
+    {
+      "field": "releaseDate",
+      "url": "https://www.phonearena.com/phones/Samsung-Galaxy-A36-5G_id12433",
+      "siteName": "PhoneArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://news.samsung.com/global/samsung-galaxy-a56-5g-a36-5g-and-a26-5g-ai-powered-for-everyone",
+      "siteName": "Samsung Newsroom",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's 2025 mid-ranger with a 6.7-inch 120Hz AMOLED display, Snapdragon 6 Gen 3, 45W charging, and 6 years of software updates."
 }

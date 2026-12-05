@@ -8,13 +8,25 @@
   "status": "available",
   "releaseDate": "2026-02-25",
   "pricing": {
-    "msrp": 1299,
+    "msrp": 1220,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 1299 },
-      { "storage": "512GB", "ram": "12GB", "price": 1419 },
-      { "storage": "1TB", "ram": "16GB", "price": 1659 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 1220
+      },
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 1330
+      },
+      {
+        "storage": "1TB",
+        "ram": "16GB",
+        "price": 1560
+      }
     ]
   },
   "display": {
@@ -57,7 +69,9 @@
       "ois": true,
       "opticalZoom": 5,
       "maxZoom": 100,
-      "features": ["periscope"]
+      "features": [
+        "periscope"
+      ]
     },
     "front": {
       "mp": 12,
@@ -70,9 +84,16 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["Night Mode Video", "AI Video Enhancer"]
+      "features": [
+        "Night Mode Video",
+        "AI Video Enhancer"
+      ]
     },
-    "features": ["Nightography", "AI Photo Enhancer", "Expert RAW"]
+    "features": [
+      "Nightography",
+      "AI Photo Enhancer",
+      "Expert RAW"
+    ]
   },
   "battery": {
     "capacity": 5000,
@@ -82,15 +103,28 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 162.8, "width": 77.6, "depth": 8.2 },
+    "dimensions": {
+      "height": 162.8,
+      "width": 77.6,
+      "depth": 8.2
+    },
     "weight": 232,
     "frameMaterial": "Titanium",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Titanium Black", "Titanium Blue", "Titanium Purple", "Titanium White"]
+    "colors": [
+      "Titanium Black",
+      "Titanium Blue",
+      "Titanium Purple",
+      "Titanium White"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -108,16 +142,59 @@
     "osSkin": "One UI 8.5",
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Galaxy AI", "Gemini", "Circle to Search", "Live Translate", "Generative Edit"]
+    "aiFeatures": [
+      "Galaxy AI",
+      "Gemini",
+      "Circle to Search",
+      "Live Translate",
+      "Generative Edit"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "performance", "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/", "siteName": "Samsung", "dateAccessed": "2026-09-20", "confidence": "verified" }
+    {
+      "field": "display",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/",
+      "siteName": "Samsung",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/samsung_galaxy_s26_ultra-10276.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's 2026 flagship with 200MP camera, S Pen, Snapdragon 8 Elite Gen 5, and Galaxy AI."
 }

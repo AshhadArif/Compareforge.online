@@ -8,12 +8,20 @@
   "status": "discontinued",
   "releaseDate": "2025-04-10",
   "pricing": {
-    "msrp": 499,
+    "msrp": 440,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "8GB", "price": 499 },
-      { "storage": "256GB", "ram": "8GB", "price": 599 }
+      {
+        "storage": "128GB",
+        "ram": "8GB",
+        "price": 440
+      },
+      {
+        "storage": "256GB",
+        "ram": "8GB",
+        "price": 530
+      }
     ]
   },
   "display": {
@@ -62,9 +70,14 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Audio Magic Eraser"]
+      "features": [
+        "Audio Magic Eraser"
+      ]
     },
-    "features": ["Night Sight", "Add Me"]
+    "features": [
+      "Night Sight",
+      "Add Me"
+    ]
   },
   "battery": {
     "capacity": 5100,
@@ -74,15 +87,27 @@
     "reverseWireless": null
   },
   "design": {
-    "dimensions": { "height": 154.7, "width": 73.3, "depth": 8.9 },
+    "dimensions": {
+      "height": 154.7,
+      "width": 73.3,
+      "depth": 8.9
+    },
     "weight": 186,
     "frameMaterial": "Aluminum",
     "backMaterial": "Plastic",
     "waterResistance": "IP68",
-    "colors": ["Iris", "Peony", "Porcelain", "Obsidian"]
+    "colors": [
+      "Iris",
+      "Peony",
+      "Porcelain",
+      "Obsidian"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB"],
+    "options": [
+      "128GB",
+      "256GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -100,17 +125,64 @@
     "osSkin": null,
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini Nano", "Circle to Search", "Best Take"]
+    "aiFeatures": [
+      "Gemini Nano",
+      "Circle to Search",
+      "Best Take"
+    ]
   },
   "sources": [
-    { "field": "design", "url": "https://en.wikipedia.org/wiki/Pixel_9a", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "releaseDate", "url": "https://en.wikipedia.org/wiki/Pixel_9a", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://store.google.com/us/product/pixel_9a_specs", "siteName": "Google Store", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://store.google.com/us/product/pixel_9a_specs", "siteName": "Google Store", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "pricing", "url": "https://store.google.com/us/config/pixel_9a", "siteName": "Google Store", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "performance", "url": "https://swappa.com/guide/google-pixel-9a", "siteName": "Swappa", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "design",
+      "url": "https://en.wikipedia.org/wiki/Pixel_9a",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "releaseDate",
+      "url": "https://en.wikipedia.org/wiki/Pixel_9a",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://store.google.com/us/product/pixel_9a_specs",
+      "siteName": "Google Store",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://store.google.com/us/product/pixel_9a_specs",
+      "siteName": "Google Store",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://store.google.com/us/config/pixel_9a",
+      "siteName": "Google Store",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "performance",
+      "url": "https://swappa.com/guide/google-pixel-9a",
+      "siteName": "Swappa",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/google_pixel_9a-14087.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's mid-range Pixel with a 6.3-inch OLED display, 5100mAh battery, Tensor G4, and seven years of software support."
 }

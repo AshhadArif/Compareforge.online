@@ -8,13 +8,25 @@
   "status": "available",
   "releaseDate": "2026-03-20",
   "pricing": {
-    "msrp": 899,
+    "msrp": 850,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 899 },
-      { "storage": "512GB", "ram": "16GB", "price": 999 },
-      { "storage": "1TB", "ram": "16GB", "price": 1199 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 850
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 940
+      },
+      {
+        "storage": "1TB",
+        "ram": "16GB",
+        "price": 1130
+      }
     ]
   },
   "display": {
@@ -41,7 +53,9 @@
       "ois": true,
       "opticalZoom": null,
       "maxZoom": null,
-      "features": ["variable aperture"]
+      "features": [
+        "variable aperture"
+      ]
     },
     "ultrawide": {
       "mp": 50,
@@ -57,7 +71,9 @@
       "ois": true,
       "opticalZoom": 5,
       "maxZoom": 100,
-      "features": ["periscope"]
+      "features": [
+        "periscope"
+      ]
     },
     "front": {
       "mp": 32,
@@ -70,9 +86,15 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["Dolby Vision", "HDR10+"]
+      "features": [
+        "Dolby Vision",
+        "HDR10+"
+      ]
     },
-    "features": ["Leica Authentic", "Leica Vibrant"]
+    "features": [
+      "Leica Authentic",
+      "Leica Vibrant"
+    ]
   },
   "battery": {
     "capacity": 7500,
@@ -82,15 +104,27 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 161.0, "width": 75.0, "depth": 8.4 },
+    "dimensions": {
+      "height": 161,
+      "width": 75,
+      "depth": 8.4
+    },
     "weight": 218,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Black", "White", "Blue"]
+    "colors": [
+      "Black",
+      "White",
+      "Blue"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "UFS 4.1"
   },
@@ -108,15 +142,50 @@
     "osSkin": "HyperOS 3",
     "updateCommitment": 4,
     "securityCommitment": 5,
-    "aiFeatures": ["Mi AI", "AI Eraser", "AI Translation"]
+    "aiFeatures": [
+      "Mi AI",
+      "AI Eraser",
+      "AI Translation"
+    ]
   },
   "sources": [
-    { "field": "display", "url": "https://www.mi.com/global/xiaomi-17-pro-max", "siteName": "Xiaomi", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "battery", "url": "https://www.mi.com/global/xiaomi-17-pro-max", "siteName": "Xiaomi", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "camera", "url": "https://www.mi.com/global/xiaomi-17-pro-max", "siteName": "Xiaomi", "dateAccessed": "2026-09-20", "confidence": "verified" },
-    { "field": "pricing", "url": "https://www.mi.com/global/xiaomi-17-pro-max", "siteName": "Xiaomi", "dateAccessed": "2026-09-20", "confidence": "estimated" }
+    {
+      "field": "display",
+      "url": "https://www.mi.com/global/xiaomi-17-pro-max",
+      "siteName": "Xiaomi",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://www.mi.com/global/xiaomi-17-pro-max",
+      "siteName": "Xiaomi",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://www.mi.com/global/xiaomi-17-pro-max",
+      "siteName": "Xiaomi",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.mi.com/global/xiaomi-17-pro-max",
+      "siteName": "Xiaomi",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/xiaomi_17_pro_max-51480.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-23",
-  "lastVerified": "2026-09-20",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Xiaomi flagship with Leica cameras, 7500mAh battery, variable aperture, and Snapdragon 8 Elite Gen 5."
 }

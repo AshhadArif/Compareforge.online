@@ -8,16 +8,24 @@
   "status": "discontinued",
   "releaseDate": "2024-09-04",
   "pricing": {
-    "msrp": 1799,
+    "msrp": 1580,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "16GB", "price": 1799 },
-      { "storage": "512GB", "ram": "16GB", "price": 1919 }
+      {
+        "storage": "256GB",
+        "ram": "16GB",
+        "price": 1580
+      },
+      {
+        "storage": "512GB",
+        "ram": "16GB",
+        "price": 1690
+      }
     ]
   },
   "display": {
-    "size": 8.0,
+    "size": 8,
     "resolution": "2076 x 2152",
     "panelType": "LTPO OLED",
     "refreshRate": 120,
@@ -69,9 +77,15 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Night Sight Video"]
+      "features": [
+        "Night Sight Video"
+      ]
     },
-    "features": ["Add Me", "Made You Look", "Zoom Enhance"]
+    "features": [
+      "Add Me",
+      "Made You Look",
+      "Zoom Enhance"
+    ]
   },
   "battery": {
     "capacity": 4650,
@@ -86,10 +100,16 @@
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IPX8",
-    "colors": ["Porcelain", "Obsidian"]
+    "colors": [
+      "Porcelain",
+      "Obsidian"
+    ]
   },
   "storage": {
-    "options": ["256GB", "512GB"],
+    "options": [
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "UFS 3.1"
   },
@@ -107,17 +127,65 @@
     "osSkin": null,
     "updateCommitment": 7,
     "securityCommitment": 7,
-    "aiFeatures": ["Gemini", "Gemini Live", "Pixel Studio", "Pixel Screenshots"]
+    "aiFeatures": [
+      "Gemini",
+      "Gemini Live",
+      "Pixel Studio",
+      "Pixel Screenshots"
+    ]
   },
   "sources": [
-    { "field": "pricing", "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold", "siteName": "PCMag", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "display", "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold", "siteName": "PCMag", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "battery", "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold", "siteName": "PCMag", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "camera", "url": "https://en.wikipedia.org/wiki/Google_Pixel_9_Pro_Fold", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "status", "url": "https://en.wikipedia.org/wiki/Google_Pixel_9_Pro_Fold", "siteName": "Wikipedia", "dateAccessed": "2026-09-25", "confidence": "verified" },
-    { "field": "software", "url": "https://www.techradar.com/phones/google-pixel-phones/google-pixel-9-pro-fold-review", "siteName": "TechRadar", "dateAccessed": "2026-09-25", "confidence": "verified" }
+    {
+      "field": "pricing",
+      "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold",
+      "siteName": "PCMag",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "display",
+      "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold",
+      "siteName": "PCMag",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "battery",
+      "url": "https://me.pcmag.com/en/mobile-phones/25623/google-pixel-9-pro-fold",
+      "siteName": "PCMag",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "camera",
+      "url": "https://en.wikipedia.org/wiki/Google_Pixel_9_Pro_Fold",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "status",
+      "url": "https://en.wikipedia.org/wiki/Google_Pixel_9_Pro_Fold",
+      "siteName": "Wikipedia",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "software",
+      "url": "https://www.techradar.com/phones/google-pixel-phones/google-pixel-9-pro-fold-review",
+      "siteName": "TechRadar",
+      "dateAccessed": "2026-12-04",
+      "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/google_pixel_9_pro_fold-13693.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
+    }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Google's book-style foldable with an 8-inch 120Hz OLED, 5x telephoto, satellite SOS, and seven years of updates."
 }

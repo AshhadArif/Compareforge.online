@@ -8,13 +8,25 @@
   "status": "available",
   "releaseDate": "2025-02-07",
   "pricing": {
-    "msrp": 1299,
+    "msrp": 1170,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "256GB", "ram": "12GB", "price": 1299 },
-      { "storage": "512GB", "ram": "12GB", "price": 1419 },
-      { "storage": "1TB", "ram": "12GB", "price": 1659 }
+      {
+        "storage": "256GB",
+        "ram": "12GB",
+        "price": 1170
+      },
+      {
+        "storage": "512GB",
+        "ram": "12GB",
+        "price": 1280
+      },
+      {
+        "storage": "1TB",
+        "ram": "12GB",
+        "price": 1490
+      }
     ]
   },
   "display": {
@@ -57,7 +69,9 @@
       "ois": true,
       "opticalZoom": 5,
       "maxZoom": 100,
-      "features": ["periscope"]
+      "features": [
+        "periscope"
+      ]
     },
     "front": {
       "mp": 12,
@@ -70,9 +84,16 @@
     "video": {
       "maxResolution": "8K",
       "maxFps": 30,
-      "features": ["10-bit HDR", "HDR10+"]
+      "features": [
+        "10-bit HDR",
+        "HDR10+"
+      ]
     },
-    "features": ["Nightography", "Space Zoom", "Laser AF"]
+    "features": [
+      "Nightography",
+      "Space Zoom",
+      "Laser AF"
+    ]
   },
   "battery": {
     "capacity": 5000,
@@ -82,7 +103,11 @@
     "reverseWireless": true
   },
   "design": {
-    "dimensions": { "height": 162.8, "width": 77.6, "depth": 8.2 },
+    "dimensions": {
+      "height": 162.8,
+      "width": 77.6,
+      "depth": 8.2
+    },
     "weight": 218,
     "frameMaterial": "Titanium",
     "backMaterial": "Glass",
@@ -95,7 +120,11 @@
     ]
   },
   "storage": {
-    "options": ["256GB", "512GB", "1TB"],
+    "options": [
+      "256GB",
+      "512GB",
+      "1TB"
+    ],
     "expandable": false,
     "type": "UFS 4.0"
   },
@@ -127,46 +156,46 @@
       "field": "display",
       "url": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
       "siteName": "GSMArena",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "pricing",
       "url": "https://www.samsung.com/us/smartphones/galaxy-s25-ultra/buy/",
       "siteName": "Samsung",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "connectivity",
       "url": "https://www.skylo.tech/newsroom/skylo-certifies-the-samsung-galaxy-s25-series-on-verizon",
       "siteName": "Skylo",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "software",
       "url": "https://en.wikipedia.org/wiki/One_UI",
       "siteName": "Wikipedia",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Samsung's 2025 Ultra flagship with a 200MP camera, S Pen, Snapdragon 8 Elite, and Galaxy AI."
 }

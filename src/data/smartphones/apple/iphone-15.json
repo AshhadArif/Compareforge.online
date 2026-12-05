@@ -8,13 +8,25 @@
   "status": "discontinued",
   "releaseDate": "2023-09-22",
   "pricing": {
-    "msrp": 799,
+    "msrp": 700,
     "currency": "USD",
     "region": "US",
     "variants": [
-      { "storage": "128GB", "ram": "6GB", "price": 799 },
-      { "storage": "256GB", "ram": "6GB", "price": 899 },
-      { "storage": "512GB", "ram": "6GB", "price": 1099 }
+      {
+        "storage": "128GB",
+        "ram": "6GB",
+        "price": 700
+      },
+      {
+        "storage": "256GB",
+        "ram": "6GB",
+        "price": 790
+      },
+      {
+        "storage": "512GB",
+        "ram": "6GB",
+        "price": 970
+      }
     ]
   },
   "display": {
@@ -63,9 +75,17 @@
     "video": {
       "maxResolution": "4K",
       "maxFps": 60,
-      "features": ["Dolby Vision", "Cinematic Mode", "Action mode"]
+      "features": [
+        "Dolby Vision",
+        "Cinematic Mode",
+        "Action mode"
+      ]
     },
-    "features": ["Photonic Engine", "Deep Fusion", "Smart HDR 5"]
+    "features": [
+      "Photonic Engine",
+      "Deep Fusion",
+      "Smart HDR 5"
+    ]
   },
   "battery": {
     "capacity": 3349,
@@ -75,15 +95,29 @@
     "reverseWireless": false
   },
   "design": {
-    "dimensions": { "height": 147.6, "width": 71.6, "depth": 7.8 },
+    "dimensions": {
+      "height": 147.6,
+      "width": 71.6,
+      "depth": 7.8
+    },
     "weight": 171,
     "frameMaterial": "Aluminum",
     "backMaterial": "Glass",
     "waterResistance": "IP68",
-    "colors": ["Pink", "Yellow", "Green", "Blue", "Black"]
+    "colors": [
+      "Pink",
+      "Yellow",
+      "Green",
+      "Blue",
+      "Black"
+    ]
   },
   "storage": {
-    "options": ["128GB", "256GB", "512GB"],
+    "options": [
+      "128GB",
+      "256GB",
+      "512GB"
+    ],
     "expandable": false,
     "type": "NVMe"
   },
@@ -108,46 +142,53 @@
       "field": "display",
       "url": "https://support.apple.com/en-us/111831",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "performance",
       "url": "https://support.apple.com/en-us/111831",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "camera",
       "url": "https://support.apple.com/en-us/111831",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "battery",
       "url": "https://support.apple.com/en-us/111831",
       "siteName": "Apple",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
     },
     {
       "field": "batteryCapacity",
       "url": "https://9to5mac.com/2025/02/27/iphone-16e-battery-comparison/",
       "siteName": "9to5Mac",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "estimated"
     },
     {
       "field": "pricing",
       "url": "https://en.wikipedia.org/wiki/IPhone_15",
       "siteName": "Wikipedia",
-      "dateAccessed": "2026-09-25",
+      "dateAccessed": "2026-12-04",
       "confidence": "verified"
+    },
+    {
+      "field": "pricing",
+      "url": "https://www.gsmarena.com/apple_iphone_15-28765.php",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04",
+      "confidence": "estimated"
     }
   ],
-  "lastUpdated": "2026-09-25",
-  "lastVerified": "2026-09-25",
+  "lastUpdated": "2026-12-05",
+  "lastVerified": "2026-12-04",
   "summary": "Apple's 2023 iPhone with a 48MP camera, USB-C, and Dynamic Island — without Apple Intelligence."
 }
