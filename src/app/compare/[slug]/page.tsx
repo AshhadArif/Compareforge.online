@@ -8,7 +8,8 @@ import ComparisonCard from "@/components/ComparisonCard";
 import AuthorByline from "@/components/AuthorByline";
 import TrustNote from "@/components/TrustNote";
 import { comparisons, getComparisonBySlug, getRelatedComparisons } from "@/lib/comparisons";
-import { getProductById } from "@/lib/products";
+import { getProductById, products } from "@/lib/products";
+import CompareViz from "@/components/viz/CompareViz";
 import { getGuideBySlug } from "@/lib/guides";
 import { Smartphone } from "@/data/types";
 import {
@@ -118,6 +119,11 @@ export default async function ComparePage({ params }: ComparePageProps) {
         <h2 className="text-lg font-bold text-text mb-2">Quick Verdict</h2>
         <p className="text-text-secondary">{comparison.quickVerdict}</p>
       </section>
+
+      {/* Data visualizations for the pair */}
+      {productA && productB && !comparison.isRoundup && (
+        <CompareViz productA={productA} productB={productB} products={products} />
+      )}
 
       {/* Interactive comparison table */}
       {productA && productB && !comparison.isRoundup && (

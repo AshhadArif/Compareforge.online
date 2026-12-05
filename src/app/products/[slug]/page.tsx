@@ -8,6 +8,7 @@ import TrustNote from "@/components/TrustNote";
 import { products, getProductBySlug } from "@/lib/products";
 import { getProductContext } from "@/lib/product-stats";
 import { getProductEditorial } from "@/lib/product-editorial";
+import ProductViz from "@/components/viz/ProductViz";
 import { comparisons } from "@/lib/comparisons";
 import { generateProductSEO, formatReleaseDate } from "@/lib/seo";
 import { generateProductSchema } from "@/lib/schema";
@@ -120,7 +121,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             </span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-bold text-text">{product.fullName}</h1>
-          <p className="mt-2 text-text-secondary">{product.summary}</p>
+          <p className="mt-2 text-text-secondary">{editorial.lede ?? product.summary}</p>
           <div className="mt-3">
             <AuthorByline
               kind="Specification record"
@@ -138,10 +139,20 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </div>
       </div>
 
-      {/* Editorial overview — unique prose built from this record only */}
+      {/* Data visualizations computed from this database */}
+      <ProductViz product={product} products={products} />
+
+      {/* Editorial overview — hand-written for flagship records, generated from fields otherwise */}
       <section className="mb-10 space-y-6">
         <div>
-          <h2 className="text-xl font-bold text-text mb-3">Overview</h2>
+          <h2 className="text-xl font-bold text-text mb-3">
+            Overview
+            {editorial.handWritten && (
+              <span className="ml-3 align-middle text-[10px] font-semibold uppercase tracking-wide text-accent bg-accent-light px-2 py-0.5 rounded-full">
+                Hand-written review
+              </span>
+            )}
+          </h2>
           <div className="space-y-3">
             {editorial.overview.map((p, i) => (
               <p key={i} className="text-text-secondary leading-relaxed">
@@ -168,6 +179,17 @@ export default async function ProductPage({ params }: ProductPageProps) {
             <EditorialBlock title="Trade-offs to weigh" paragraphs={editorial.limitations} />
           </div>
         </div>
+
+        {editorial.notes && editorial.notes.length > 0 && (
+          <div>
+            <h3 className="font-semibold text-text mb-2">Notes on this model</h3>
+            {editorial.notes.map((p, i) => (
+              <p key={i} className="text-sm text-text-secondary leading-relaxed mb-2 last:mb-0">
+                {p}
+              </p>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* Storage variants */}
