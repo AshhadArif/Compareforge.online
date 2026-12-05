@@ -17,5 +17,17 @@
     "samsung-galaxy-s26-ultra",
     "xiaomi-17-pro-max"
   ],
-  "lastUpdated": "2026-11-14"
+  "sources": [
+    {
+      "url": "https://www.gsmarena.com/glossary.php3",
+      "siteName": "GSMArena",
+      "dateAccessed": "2026-12-04"
+    },
+    {
+      "url": "https://www.android.com/specifications/",
+      "siteName": "Android",
+      "dateAccessed": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-05"
 }

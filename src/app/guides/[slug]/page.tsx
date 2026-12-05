@@ -200,9 +200,9 @@ export default async function GuidePage({ params }: GuidePageProps) {
                     className="text-primary hover:underline"
                     rel="noopener noreferrer"
                   >
-                    {source.label}
+                    {source.siteName}
                   </a>
-                  <span className="text-text-light"> — accessed {source.accessed}</span>
+                  <span className="text-text-light"> — accessed {source.dateAccessed}</span>
                 </li>
               ))}
             </ul>

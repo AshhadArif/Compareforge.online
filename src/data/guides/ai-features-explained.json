@@ -27,24 +27,24 @@
   ],
   "sources": [
     {
-      "label": "Apple Intelligence and privacy",
       "url": "https://www.apple.com/legal/privacy/data/en/intelligence-engine/",
-      "accessed": "2026-11-22"
+      "siteName": "Apple",
+      "dateAccessed": "2026-11-22"
     },
     {
-      "label": "Gemini Apps Privacy Hub",
       "url": "https://support.google.com/gemini/answer/13594961?hl=en",
-      "accessed": "2026-11-22"
+      "siteName": "Google Gemini Support",
+      "dateAccessed": "2026-11-22"
     },
     {
-      "label": "Use features with Galaxy AI",
       "url": "https://www.samsung.com/us/support/answer/ANS10000753/",
-      "accessed": "2026-11-22"
+      "siteName": "Samsung Support",
+      "dateAccessed": "2026-11-22"
     },
     {
-      "label": "Gemini mobile app availability and setup",
       "url": "https://support.google.com/gemini/answer/14554984?hl=en",
-      "accessed": "2026-11-22"
+      "siteName": "Google Gemini Support",
+      "dateAccessed": "2026-11-22"
     }
   ]
 }

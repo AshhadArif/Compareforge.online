@@ -12,7 +12,14 @@
   ],
   "relatedComparisonSlugs": [],
   "relatedProductSlugs": [],
-  "lastUpdated": "2026-11-14",
+  "sources": [
+    {
+      "url": "https://www.ifixit.com/Right-to-Repair",
+      "siteName": "iFixit",
+      "dateAccessed": "2026-12-04"
+    }
+  ],
+  "lastUpdated": "2026-12-05",
   "relatedToolRoutes": [
     "/tools/repair-vs-replace-calculator",
     "/tools/upgrade-vs-keep-calculator"

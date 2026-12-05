@@ -12,7 +12,14 @@
   ],
   "relatedComparisonSlugs": [],
   "relatedProductSlugs": [],
-  "lastUpdated": "2026-11-14",
+  "lastUpdated": "2026-12-05",
+  "sources": [
+    {
+      "url": "https://www.consumerreports.org/shopping/how-to-use-unit-pricing/",
+      "siteName": "Consumer Reports",
+      "dateAccessed": "2026-12-04"
+    }
+  ],
   "relatedToolRoutes": [
     "/tools/unit-price-calculator",
     "/tools/cost-per-use-calculator"

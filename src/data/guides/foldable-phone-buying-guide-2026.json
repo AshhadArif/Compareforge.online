@@ -28,19 +28,19 @@
   ],
   "sources": [
     {
-      "label": "Apple iPhone Duo technical specifications",
       "url": "https://www.apple.com/iphone-duo/specs/",
-      "accessed": "2026-11-22"
+      "siteName": "Apple",
+      "dateAccessed": "2026-11-22"
     },
     {
-      "label": "Samsung Galaxy Z Fold8 product information",
       "url": "https://www.samsung.com/us/smartphones/galaxy-z-fold8/",
-      "accessed": "2026-11-22"
+      "siteName": "Samsung",
+      "dateAccessed": "2026-11-22"
     },
     {
-      "label": "Motorola Razr Fold specifications",
       "url": "https://en-emea.support.motorola.com/app/answers/detail/a_id/192857/~/specifications---motorola-razr-fold",
-      "accessed": "2026-11-22"
+      "siteName": "Motorola Support",
+      "dateAccessed": "2026-11-22"
     }
   ]
 }

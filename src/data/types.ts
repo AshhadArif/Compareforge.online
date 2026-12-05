@@ -210,7 +210,7 @@ export interface Guide {
   /** Original publication date (YYYY-MM-DD); omitted when the date is not known. */
   publishedDate?: string;
   /** Primary references for claims that depend on current product or platform details. */
-  sources?: { label: string; url: string; accessed: string }[];
+  sources?: { url: string; siteName: string; dateAccessed: string }[];
   lastUpdated: string;
 }
 
