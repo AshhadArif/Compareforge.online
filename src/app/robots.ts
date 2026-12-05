@@ -17,6 +17,14 @@ export default function robots(): MetadataRoute.Robots {
           "/admin/",
         ],
       },
+      {
+        // AdSense/ad crawlers must not inherit the query-string or admin disallows above.
+        // Mediapartners-Google uses query parameters to match page content to ads, so an
+        // explicit full-access group keeps ad targeting crawlable while the general "*"
+        // group still keeps parameterised variants out of the search index.
+        userAgent: ["Mediapartners-Google", "AdsBot-Google"],
+        allow: "/",
+      },
     ],
     sitemap: "https://compareforge.online/sitemap.xml",
   };

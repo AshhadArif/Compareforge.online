@@ -27,7 +27,6 @@ const HEADINGS: Record<TrustVariant, string> = {
  */
 export default function TrustNote({
   variant,
-  sourceCount,
   verified,
   updated,
 }: TrustNoteProps) {
@@ -58,7 +57,7 @@ export default function TrustNote({
           The Sources section lists the references attached to this record, including the field group, access date and confidence level. Estimated or unconfirmed entries are not manufacturer-confirmed; follow the linked source before relying on them.
         </p>
         <p>
-          Median figures are computed only from the phones we publish in this database — not a market survey. The editorial sections summarize this record's fields and its position against the published phones.
+          Median figures are computed only from the phones we publish in this database — not a market survey. The editorial sections summarize this record&apos;s fields and its position against the published phones.
           {verified ? ` Last verified against sources: ${verified}.` : ""}
           {" "}Something wrong?{" "}
           <Link href="/report-an-error" className="text-primary hover:underline">
@@ -72,7 +71,7 @@ export default function TrustNote({
         <p>
           This comparison aligns fields from the product records themselves —
           the values in the linked product records and marks each difference
-          and its significance. Check each record's field-group source notes
+          and its significance. Check each record&apos;s field-group source notes
           and confidence labels; we do not fill blank fields with guesses.
         </p>
         <p>

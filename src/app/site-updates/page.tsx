@@ -26,9 +26,9 @@ const updates: Update[] = [
   },
   {
     date: "14 November 2026",
-    title: "Full low-value-content pass: product editorial, utility pages and guide depth",
+    title: "Editorial expansion: record-based sections, structured sourcing and depth pass",
     body:
-      "After a second policy review, audited every generated page for thin and near-duplicate content. Each of the 47 product pages gained a unique Overview plus Display, Performance, Camera, Battery, Software, Design, Storage and Trade-offs sections built only from that record's own fields and medians of our database, a price-ladder commentary, a category position note, and a Closest phones section linking three neighbouring records with real deltas. Product pages now average about 1,250 words (previously about 500) with no page under 800. Expanded Report an Error, Disclaimer, Contact, Terms and Cookie Policy with process detail and scope statements, and added new data-anchored sections to six guides (spec glossary, unit pricing, compatibility checks, repair-or-replace, use-case selection and spec comparison method).",
+      "Audited every generated page for depth and overlap, then rebuilt the editorial layer. Each of the 47 product pages gained a unique Overview plus Display, Performance, Camera, Battery, Software, Design, Storage and Trade-offs sections built only from that record's own fields and medians of our database, a price-ladder commentary, a category position note, and a Closest phones section linking three neighbouring records with real deltas. Expanded Report an Error, Disclaimer, Contact, Terms and Cookie Policy with process detail, and added data-anchored sections to six guides (spec glossary, unit pricing, compatibility checks, repair-or-replace, use-case selection and spec comparison method).",
   },
   {
     date: "4 November 2026",
