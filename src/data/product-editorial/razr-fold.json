@@ -1,0 +1,41 @@
+{
+  "lede": "Motorola's Razr Fold is the hardware-first foldable: an 8.09-inch 165Hz screen, three 50MP cameras, a 6000mAh silicon-carbon cell and 80W charging — everything the Z Fold 8 declined to include, for $100 less.",
+  "overview": [
+    "Reading the spec sheet side by side with Samsung's Z Fold 8 is almost unfair. The Razr Fold, released June 2026 at $1,790, carries a bigger inner display (8.09 vs 7.6 inches), a faster refresh (165 vs 120Hz), a brighter panel (4500 vs 2600 nits), a telephoto where Samsung ships none, 16GB of RAM where the base Fold has 12, and a 6000mAh silicon-carbon battery charged at 80W against Samsung's 4800mAh at 45W. It wins nine spec rows out of ten.",
+    "The row it loses is the one that matters to a lot of people: support. Motorola commits to five years of OS and security updates against Samsung's seven, and Hello UI is no One UI in polish. That, plus the resale and service-network gap between the two brands, is the reason the Razr Fold is the enthusiast's choice rather than the default one.",
+    "Of the roughly fifty phones we track, this is the most aggressively specified foldable on the market, and among the heaviest at 243g. It is a phone built for people who read spec sheets and are honest about that."
+  ],
+  "display": [
+    "8.09 inches of POLED at 2142 x 1912, 165Hz, 4500 nits peak, HDR, Gorilla Glass Victus 3. That refresh rate and brightness combination does not exist on any other folding device in our data — the Z Fold 8 runs 120Hz at 2600 nits, the iPhone Duo 120Hz at 2500. The extra half-inch of diagonal over the Fold 8 is visible in split-screen use, where three columns are comfortable rather than cramped."
+  ],
+  "performance": [
+    "Snapdragon 8 Gen 5, 3nm, eight cores, Adreno 820, 16GB of LPDDR5X in every variant. The full 16GB standard is the headline: no other foldable ships that much memory at every tier, and unfolded multitasking is exactly the workload that consumes it. The 8 Gen 5 is a half-step behind the 8 Elite Gen 5 in Samsung's foldables on paper, but with this much RAM and a 165Hz panel, the practical gap for productivity use is small."
+  ],
+  "camera": [
+    "Three 50MP sensors: an f/1.8 main with OIS, an f/2.2 ultrawide, and an f/2.6 telephoto with 3x optical zoom and OIS. The telephoto alone settles the comparison with the Z Fold 8, which has none, and the ultrawide at 50MP doubles Samsung's 12MP part. Video records 4K at 60fps with Dolby Vision.",
+    "The 32MP f/2.2 front camera handles cover-screen use adequately. The record lists no computational features — no Nightography equivalent, no Magic Eraser — which is either honesty in data entry or a thin software layer; the listed features array is empty, so we assert only the hardware.",
+    "Foldable-specific shooting — using the main camera for selfies via the outer display, flexing the hinge for tabletop angles — is where the hardware earns its keep, and the hinge supports that per the form factor, though the record lists no explicit flex-mode feature."
+  ],
+  "battery": [
+    "6000mAh silicon-carbon, 80W wired, 50W wireless, reverse wireless. In a category where the Z Fold 8 ships 4800mAh at 45W and the iPhone Duo 5000mAh at 60W, Motorola's figures are the best in every row. Silicon-carbon density is what makes 6000mAh possible inside a 12.5mm folded body, and the 50W wireless rate matches the best slab phones on the site, something no other foldable manages."
+  ],
+  "software": [
+    "Android 16, Hello UI, five years of OS and security updates. Gemini Nano and Magic Composer are the listed AI features — a sparse set next to Samsung's Galaxy AI suite, though Gemini Nano at least covers the on-device assistant baseline. No satellite connectivity. Five years is respectable and three fewer than Samsung; on a device this expensive, that gap is the purchase decision's tiebreaker."
+  ],
+  "design": [
+    "Aluminum frame with a vegan leather back, 160 x 73 x 12.5mm, 243g, IP48, in Black, Sand, or Green. The leather back is the only one in our foldable set — both rivals use glass — and it disguises fingerprints and wear better than any glossy panel. The cost is mass: at 243g it is the heaviest phone of any kind in our fifty-phone dataset, and one-handed closed use feels like a small brick in a way the 201g Z Fold 8 avoids. IP48, like the Fold 8, means splash resistance only."
+  ],
+  "storage": [
+    "256GB at $1,790 or 512GB at $1,880, UFS 4.0, not expandable, both with the full 16GB of RAM. The $90 storage step is the cheapest doubling among foldables on the site. No 1TB tier, which Samsung offers and this doesn't — a gap only for heavy video users."
+  ],
+  "limitations": [
+    "243g makes it the heaviest phone in our dataset, full stop.",
+    "Five years of updates against the Z Fold 8's seven, with a thinner AI feature set.",
+    "Snapdragon 8 Gen 5 is a half-step behind the 8 Elite Gen 5 in the Samsung and Xiaomi flagships.",
+    "IP48 splash resistance, same as the Z Fold 8 and well short of slab-flagship IP68."
+  ],
+  "notes": [
+    "It is the only foldable in our records with a 165Hz inner display and the only one with vegan leather — both unique rows in the fifty-phone comparison table.",
+    "Every variant ships 16GB of RAM; no other foldable, and few slabs, match that memory policy at any storage tier."
+  ]
+}

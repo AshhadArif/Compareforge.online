@@ -1,0 +1,41 @@
+{
+  "lede": "The Pixel 11 Pro XL is the phone for people who care more about what the software does with a photo than how many megapixels it started with — and in 2026 that trade comes with the brightest screen and longest zoom we track.",
+  "overview": [
+    "Buy a Pixel for the wrong reason and you will be disappointed; buy it for the right one and little else competes. The wrong reason is raw speed. The Tensor G6 is a 3nm, 7-core chip with a Mali-G715 GPU, and while it is fine for everything most people do, it does not benchmark against the Snapdragon 8 Elite Gen 5 or Apple's 2nm A20 Pro. The right reason is the camera-and-software stack: a 5x periscope reaching 120x zoom, a 42MP autofocus selfie camera, and the editing tools — Magic Eraser, Magic Editor, Best Take, Photo Unblur — that Google has spent years making genuinely useful rather than demo-ready.",
+    "At $1,199 for 256GB/16GB, shipped August 2026 with 16GB of LPDDR5X RAM standard, it undercuts the Galaxy S26 Ultra by $21 and the iPhone 18 Pro Max by $100 while offering the longest software commitment in the industry: seven years of OS and security updates, matching Samsung.",
+    "Across the roughly fifty phones we compare, the Pixel 11 Pro XL holds three specific records: 3600 nits peak brightness, 120x maximum zoom, and 42 megapixels on the front camera. None of those is a spec anyone needs. All of them are specs that, once used, are hard to give up."
+  ],
+  "display": [
+    "The 6.8-inch OLED at 1344 x 2992, 120Hz, HDR, Gorilla Glass Victus 3 is a good panel made exceptional by one number: 3600 nits peak, a full 1000 nits over the S26 Ultra's 2600 and 800 over the iPhone 18 Pro Max. Outdoor HDR viewing is where it shows. If brightness is your top display criterion, nothing else in our dataset is close."
+  ],
+  "performance": [
+    "Tensor G6, 3nm, 7 CPU cores, Mali-G715, 16GB LPDDR5X. The RAM allocation is the standout: every variant gets 16GB, which is the most generous memory policy of any non-Ultra flagship we track and is clearly there to feed on-device AI. Gaming is not this phone's pitch. Sustained heavy workloads are where the Tensor's thermal envelope shows, but the record's numbers speak for themselves: capable, not class-leading."
+  ],
+  "camera": [
+    "A 50MP f/1.68 main with OIS, a 48MP f/1.9 ultrawide, and a 48MP f/2.8 periscope with 5x optical and 120x maximum zoom. That 120x is the longest in our records, one step past the S26 Ultra's 100x. The main sensor's f/1.68 aperture is tighter than both Samsung's f/1.4 and Xiaomi's f/1.44, so the Pixel leans on computational processing where rivals lean on optics.",
+    "The 42MP front camera with autofocus is the other headline. Nobody else in the fifty-phone set ships anything close; the next best is Apple's 18MP. If you take more selfies than rear photos, this is the deciding spec.",
+    "Video runs to 8K at 30fps with Night Sight Video and Cinematic Blur. The editing suite — Magic Eraser, Magic Editor, Best Take, Photo Unblur — remains the most practical AI toolset on any phone, and it works on photos taken years ago, not just ones from this device."
+  ],
+  "battery": [
+    "5115mAh with 45W wired and 25W wireless, reverse wireless included. The capacity edges out both the S26 Ultra (5000mAh) and the iPhone 18 Pro Max (4685mAh). The 45W wired rate is the weak point: the OnePlus 15 nearly triples it, and even the $850 Xiaomi 17 Pro Max doubles it. A large battery that refills slowly is an odd combination to still be shipping at $1,199."
+  ],
+  "software": [
+    "Android 17 at launch — the only phone in our data shipping 17 — with Pixel UI, seven years of OS and security updates. Gemini, Magic Eraser, Magic Editor, Best Take, Call Screen, and Live Translate are the listed features. Call Screen alone is worth the platform switch if robocalls are a daily event. Satellite connectivity is supported."
+  ],
+  "design": [
+    "Aluminum frame, glass back, 162.7 x 76.5 x 8.5mm, 225g, IP68. Four colors: Obsidian, Porcelain, Canyon, Olive. The 8.5mm depth makes it the thickest of the big flagships this year, and the aluminum frame, next to Samsung's and Apple's titanium, is the one clear cost concession at this price."
+  ],
+  "storage": [
+    "Just two tiers: 256GB at $1,199 and 512GB at $1,399, UFS 4.0, not expandable. There is no 1TB option, which is unusual at this price and matters if you shoot 8K video. Both tiers include the full 16GB of RAM."
+  ],
+  "limitations": [
+    "45W charging is slow for a $1,199 phone in 2026.",
+    "The Tensor G6 trails Snapdragon and Apple silicon in raw and sustained performance.",
+    "No 1TB storage tier, and no expandable storage, caps the media-heavy buyer.",
+    "The f/1.68 main aperture is the narrowest among current $1,000-plus flagships."
+  ],
+  "notes": [
+    "This is the only device in our records shipping Android 17 at launch — every other 2026 flagship in the data launched on 16 or earlier.",
+    "The 42MP autofocus selfie camera has no equivalent anywhere else in the fifty-phone set; the runner-up front sensor is less than half that resolution."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "lede": "Apple's first foldable arrives late, at $1,999, with an 8-inch OLED and the A20 Pro inside — and with the thinnest spec sheet of any foldable we track, which is either restraint or a rushed first attempt depending on how charitable you feel.",
+  "overview": [
+    "Announced October 2026 for $1,999 at 512GB, the iPhone Duo is Apple's answer to a category Samsung has defined since 2019 and Motorola has recently out-specced. Being last has one advantage: the Duo's 2nm A20 Pro is the most advanced processor in any foldable, full stop, and the 8-inch OLED at 2064 x 2752 with 2500 nits is a credible first attempt at the format. Twelve gigabytes of RAM — more than any slab iPhone, a concession foldable multitasking forced — backs it.",
+    "Being last also shows. The camera set is two rear sensors, main and ultrawide, no telephoto — the same minimalism as the Z Fold 8 but at a $100 higher price. The battery is 5000mAh at 60W wired, better than Samsung's 4800mAh at 45W but well behind Motorola's 6000mAh at 80W. Six years of updates beat Samsung's seven by one year short, and Motorola's five by one over. And the record's own sources carry 'estimated' confidence on both display and pricing, so every number here should be read as announcement-day figures, not settled street reality.",
+    "Among the roughly fifty phones we track, the Duo's identity is simple: it is the only foldable running iOS, the only one with a 2nm chip, and the most expensive base-model foldable on the market. Whether that identity is worth $1,999 is the question the next year of sales will answer."
+  ],
+  "display": [
+    "Eight inches of OLED at 2064 x 2752, 120Hz, 2500 nits peak, HDR, Ceramic Shield. That diagonal is between the Z Fold 8's 7.6 and the Razr Fold's 8.09, and the near-square aspect suits the tablet-style apps Apple built the format around. Brightness is the lowest of the three foldables in our data — 100 nits under the Fold 8, 2000 under the Razr Fold — though 2500 nits is comfortably above what most slabs offer."
+  ],
+  "performance": [
+    "The A20 Pro, 2nm, six cores, 7-core GPU, 12GB of LPDDR5X. The 2nm process is the whole story: no other foldable in our records ships anything beyond 3nm silicon, and the Duo's chip is the same one in the $1,299 Pro Max. The 12GB RAM allocation is notable as the most memory Apple has ever shipped, period. Raw performance is, on the numbers, the best of any folding device on the market; the caveat is that foldable software on iOS is unproven at scale, and a fast chip running a first-generation multitasking layer is a genuine unknown."
+  ],
+  "camera": [
+    "A 48MP f/1.6 main with OIS and a 48MP f/2.2 ultrawide, with an 18MP f/1.9 selfie camera. No telephoto. That is a two-sensor array on a $1,999 device, which the Z Fold 8 also ships and the Razr Fold does not — Motorola's triple-50MP set with 3x optical zoom makes both the Duo and the Fold 8 look under-specified.",
+    "Video is where Apple retains its edge: 4K at 60fps with Cinematic Mode, and the 18MP front camera with its f/1.9 aperture is the best selfie setup among foldables, where Samsung ships 10MP and Motorola 32MP. Night Mode is the listed computational feature; the record lists no ProRes for this model, a quiet gap next to the Pro Max.",
+    "For a first-generation product, camera parity with the mid-tier iPhone rather than the Pro line was the predictable cut, and it is the cut that will disappoint most often in practice."
+  ],
+  "battery": [
+    "5000mAh, 60W wired, 25W wireless, reverse wireless supported. The capacity tops the Z Fold 8's 4800mAh and trails the Razr Fold's 6000mAh, and the 60W wired rate is the fastest of the three Apple-influenced figures — 15W over the Fold 8's 45W, 20W under the Razr Fold's 80W. The 25W wireless rate is the best among current foldables, a genuine first for the category. Silicon-carbon is not listed; the record says Li-Po, which at 5000mAh in a 9.5mm body is respectable."
+  ],
+  "software": [
+    "iOS 27 at launch, six years of OS and security updates, eSIM only. Apple Intelligence, Siri AI, and Visual Intelligence are the listed AI features. Satellite connectivity is supported — unique among the three foldables in our data, both of which lack it. Six years sits between Samsung's seven and Motorola's five, and on a first-generation folding form factor, six years is a statement about hinge confidence that the record's IPX8 rating only partially backs."
+  ],
+  "design": [
+    "Titanium frame, glass back, 155 x 75 x 9.5mm, 255g, IPX8, in Black, Silver, or Gold. That 255g is the heaviest weight in our entire fifty-phone dataset, 12g over the Razr Fold and 54g over the Z Fold 8. The IPX8 rating is the standard foldable compromise — submersion rated, but the '6' for dust ingress is absent, which matters more than water does for a hinge. Titanium at the $1,999 tier is expected; gold as a color option is the one flourish."
+  ],
+  "storage": [
+    "512GB at $1,999 or 1TB at $2,199, NVMe, not expandable. Starting at 512GB rather than 256 is the foldable-appropriate choice and quietly good value relative to Apple's slab pricing ladder, where the equivalent jump costs more. There is no 2TB tier as on the Pro Max."
+  ],
+  "limitations": [
+    "255g is the heaviest phone in our dataset, foldable or otherwise.",
+    "No telephoto camera at $1,999, and no ProRes video despite the Pro-class chip.",
+    "IPX8 omits the dust-resistance digit, a real hinge concern where Samsung and Motorola also only offer IP48.",
+    "Pricing and display data are marked 'estimated' in the source record, so figures may move before wide availability."
+  ],
+  "notes": [
+    "It is the only foldable in our records with satellite connectivity and the only one that is eSIM-exclusive — no physical SIM slot at all.",
+    "The 12GB of RAM is the most memory Apple has shipped in any product in our dataset, forced by the foldable form factor's demands."
+  ]
+}

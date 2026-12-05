@@ -1,0 +1,41 @@
+{
+  "lede": "The OnePlus 15 is what happens when a company decides battery and charging outrank everything else: 7300mAh, 120W wired, 50W wireless, and a 165Hz screen, at $810.",
+  "overview": [
+    "Price first, because it frames everything: $810 for 256GB/12GB, $900 for 512GB/16GB. That undercuts the Galaxy S26 Ultra by $410 and the Pixel 11 Pro XL by $389 while beating both on battery, charging, and refresh rate. The trade is update longevity — four years of OS and five of security against seven from Samsung and Google — and a 2025-era Snapdragon 8 Elite rather than the Gen 5.",
+    "The core spec list reads like a checklist of things $1,200 flagships left behind. A 7300mAh silicon-carbon battery, the largest capacity in the roughly fifty phones we track. 120W wired charging that is double anything from Apple or Samsung. A 165Hz AMOLED — 45Hz faster than every rival's 120. 4500 nits peak brightness, the brightest slab in the data. IP69, which is one dust-and-pressure tier beyond the IP68 everyone else carries.",
+    "It is not a perfect phone. The camera is good rather than great, OxygenOS is a matter of taste, and four years of updates is a real discount on the Samsung and Google offers. But as a device you live with daily — screen, battery, speed of refilling — it is arguably the most comfortable flagship of 2026 at any price."
+  ],
+  "display": [
+    "6.78 inches, 1440 x 3168, AMOLED, 165Hz, 4500 nits, HDR, Gorilla Glass Victus 3. The 165Hz refresh is unique in our dataset; the closest rivals run 120. Whether you can perceive the difference between 165 and 120 is debatable for scrolling, less debatable for fast-twitch gaming, which is exactly the audience this spec targets. The 4500-nit peak out-brightens even the Pixel 11 Pro XL's 3600."
+  ],
+  "performance": [
+    "Snapdragon 8 Elite, 3nm, eight cores, Adreno 830, 12GB or 16GB of LPDDR5X depending on tier. This is the previous generation of Qualcomm's flagship, not the Gen 5 in the S26 Ultra and Z Fold 8. In 2026 that distinction is mostly on paper: the 8 Elite handles 8K 30fps video recording and any game on the Play Store, and the 16GB option in the 512GB variant gives memory headroom most rivals reserve for 1TB tiers."
+  ],
+  "camera": [
+    "Three 50MP sensors: main at f/1.6 with OIS, ultrawide at f/2.0, and a 3x telephoto at f/2.6 that claims 120x maximum zoom. The front camera is 32MP at f/2.4. Hasselblad Mode and Pro Mode are the tuning partnerships on the sheet, and video records 8K at 30fps with Dolby Vision.",
+    "Against the flagships it undercuts, the gaps are honest ones: 3x optical zoom versus the 5x periscopes on the S26 Ultra, Pixel 11 Pro XL, and Xiaomi 17 Pro Max, and no variable aperture or 200MP sensor. What it does deliver is consistency — the f/1.6 main with OIS is a wide, stabilized sensor that holds its own in low light.",
+    "The 120x maximum zoom figure should be read as marketing headroom; it is the same number the Pixel claims, and neither is usable beyond a fraction of that range."
+  ],
+  "battery": [
+    "This is the reason to buy the phone. 7300mAh silicon-carbon, 120W wired, 50W wireless, reverse wireless included. The capacity is the largest in our fifty-phone set, some 2300mAh over the S26 Ultra. The 120W rate will, per the hardware numbers, fill the battery faster than any competitor charges its smaller one. Silicon-carbon is the enabling technology — higher density in the same volume — and the 211g weight shows the payoff: the S26 Ultra carries 2300mAh less and weighs 21g more."
+  ],
+  "software": [
+    "Android 15 with OxygenOS 15 at launch, four years of OS updates, five of security. AI Eraser and AI Writer are the listed AI features — a thin set next to Galaxy AI or Gemini. No satellite connectivity. The update window is the single biggest gap between this and the $1,200 phones, and the only one that worsens with time."
+  ],
+  "design": [
+    "Aluminum frame, glass back, 163 x 76.5 x 8.1mm, 211g, IP69, in Black, White, or Green. At 211g it is the lightest big-screen flagship we track, which is remarkable next to a 7300mAh cell. IP69 is also the highest ingress rating on any phone in the data."
+  ],
+  "storage": [
+    "256GB/12GB at $810 or 512GB/16GB at $900, UFS 4.0, no expansion. Two tiers, but both are generous at the price, and the 512GB step costs just $90 while doubling storage and adding RAM."
+  ],
+  "limitations": [
+    "Four years of OS updates is three short of Samsung's and Google's promise.",
+    "3x optical zoom is the shortest telephoto reach among 2026 flagships.",
+    "The Snapdragon 8 Elite is last generation; the Gen 5 powers its main rivals.",
+    "AI features are sparse compared with the competition — two listed tools."
+  ],
+  "notes": [
+    "It is the only phone in our records carrying both IP69 and a 165Hz display; every other device pairs IP68 with 120Hz.",
+    "The 7300mAh cell is over 2000mAh larger than any Apple or Samsung slab in the dataset while still weighing less than all of them."
+  ]
+}

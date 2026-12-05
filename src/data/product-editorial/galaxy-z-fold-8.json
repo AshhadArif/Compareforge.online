@@ -1,0 +1,41 @@
+{
+  "lede": "The Z Fold 8 is Samsung's thinnest book-style foldable yet, and the slimmer body costs it in exactly the places foldables were already weak: 45W charging, IP48, and a camera array its own slab flagship would reject.",
+  "overview": [
+    "Every year Samsung makes the Fold thinner, and every year the same physics applies: less internal volume means less battery, less camera depth, less room for the things that make a $1,899 phone feel like $1,899. The Z Fold 8, released July 2026, is the thinnest book-style device Samsung has shipped, at 12.1mm folded and 201g — and reading the spec sheet, you can see exactly where the millimeters went. A 4800mAh battery. A 45W charging cap. A 12MP ultrawide. No telephoto at all.",
+    "None of that touches the core foldable proposition, which remains the 7.6-inch, 2160 x 1856 inner display at 120Hz with 2600-nit peak brightness. That screen, plus the Snapdragon 8 Elite Gen 5 and 12GB of RAM, is a tablet-class Android computer that folds in half. Seven years of updates on a foldable is also new, and it changes the long-term math on a device category that used to feel disposable.",
+    "At $1,899 for 256GB, it is $100 under the Motorola Razr Fold and $100 under Apple's newly announced iPhone Duo. Against the Razr Fold specifically, the hardware comparison is unflattering to Samsung, and we lay it out below."
+  ],
+  "display": [
+    "The inner screen is the product: 7.6 inches, 2160 x 1856, AMOLED, 120Hz, 2600 nits, HDR, Gorilla Glass Victus 3. Opened, it is a small tablet with a 4:3.1-ish aspect that suits documents, split-screen, and video. The 2600-nit figure matches the S26 Ultra's slab brightness, which is not something earlier Folds could claim. Fold-line crease visibility persists as a category trait; the record gives no figure, so we assert only what it states."
+  ],
+  "performance": [
+    "Snapdragon 8 Elite Gen 5, 3nm, eight cores, Adreno 830, 12GB LPDDR5X (16GB in the 1TB tier). This is the same platform as the S26 Ultra, so the Fold is computationally a flagship without caveat. Running two apps side by side on the inner display is the workload this chip was bought for, and the RAM handles it. Gaming unfolded is excellent; the record's 4K 60fps video ceiling is the only measurable limit."
+  ],
+  "camera": [
+    "A 50MP f/1.7 main with OIS, a 12MP f/2.2 ultrawide, and no telephoto, with a 10MP f/2.2 cover-screen camera. That is the whole array, and it is the weakest camera set of any 2026 flagship we track. The 12MP ultrawide in particular is a part the S26 Ultra left behind years ago, and the absence of any optical zoom on a $1,899 device is Samsung's most defensible-in-internal-meetings, least defensible-in-public choice.",
+    "Video reaches 4K at 60fps with Night Mode Video, and Nightography carries the low-light load. The 10MP front camera is adequate for calls and nothing more.",
+    "Context: the Razr Fold, at $100 less, ships three 50MP sensors including a 3x telephoto. If the camera matters at all in your foldable decision, that comparison decides it, not the screen."
+  ],
+  "battery": [
+    "4800mAh, 45W wired, 15W wireless, reverse wireless supported. The capacity sits below both the iPhone Duo's 5000mAh and, notably, Motorola's Razr Fold at 6000mAh. The 45W rate matches the slow figure Google ships on the Pixel 11 Pro XL, and the 15W wireless rate is half the slab-standard 25W. The thinner body is what you paid for; the charging speed is what you paid with. Reverse wireless, at least, means it can top up earbuds."
+  ],
+  "software": [
+    "Android 16, One UI 8.5, seven years of OS and security updates. Galaxy AI, Gemini, Circle to Search, and Multi-window AI are the fold-specific tools listed, and Multi-window AI is the one that uses the big screen properly — the record lists it as a distinct feature. No satellite connectivity. Seven years on a foldable is the longest support window in the category and the strongest argument for the Z Fold 8 over the Razr Fold's five."
+  ],
+  "design": [
+    "Armor Aluminum frame, glass back, 158.4 x 67.1 x 12.1mm folded, 201g, IP48. Colors: Black, Silver, Blue. The IP48 rating is the honest limit of hinge water resistance: dust-protected, splash-resistant, not submersible like the IP68 slabs. 201g makes it the lightest book-style foldable in our data by a wide margin — the Razr Fold weighs 243g — and at 67.1mm wide it is genuinely pocketable, which is the entire point of the form factor."
+  ],
+  "storage": [
+    "256GB at $1,899, 512GB at $2,019, 1TB at $2,259, all UFS 4.0, not expandable. The 1TB tier adds 16GB of RAM over the others' 12GB. Foldables consume storage fast — big-screen video, split-screen app state — so the 512GB step is where value sits."
+  ],
+  "limitations": [
+    "No telephoto camera on a $1,899 flagship.",
+    "A 12MP ultrawide sensor that a $470 Pixel 10a matches or beats on paper.",
+    "IP48 means no full submersion, unlike every slab flagship's IP68.",
+    "45W wired and 15W wireless charging trail the Razr Fold's 80W and 50W by a wide margin."
+  ],
+  "notes": [
+    "It is the only foldable in our records with a 7-year update commitment; the Razr Fold offers five and the iPhone Duo six.",
+    "At 67.1mm folded width and 201g it is the lightest, narrowest book-style foldable in the fifty-phone dataset — the Razr Fold is 42g heavier and 6mm wider."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "lede": "The iPhone 17e is the cheapest way into a current-generation A-series chip and Apple Intelligence, and the compromises — a 60Hz screen, one camera, 20W charging — are unusually visible ones at $560.",
+  "overview": [
+    "Apple's e-series exists to answer a specific customer: someone who wants an iPhone, has around $500–600 to spend, and does not want a two-year-old model. The 17e serves that customer honestly. You get an A19 chip on 3nm, 8GB of RAM, a 48MP main camera with OIS, IP68 water resistance, and six years of software support — the same update commitment as the Pro Max at less than half the price.",
+    "What you give up is equally easy to list. The 6.1-inch OLED refreshes at 60Hz in a market where even the $470 Pixel 10a runs 120Hz. There is no ultrawide camera, no telephoto. Wired charging is 20W. The battery is 3450mAh. Released in March 2026 at $560, it is the least expensive phone in our comparison set that still carries a current flagship-tier processor.",
+    "Among the roughly fifty phones we track, the 17e's real competition is the Pixel 10a: $90 cheaper, 120Hz, bigger battery, longer zoom-free camera versatility, and seven years of updates. The 17e counterpunches with raw silicon and the iOS ecosystem. That is the whole decision, and it is a clean one."
+  ],
+  "display": [
+    "6.1 inches, 1170 x 2532, OLED, 60Hz, 1200 nits peak, HDR, Ceramic Shield. The 60Hz refresh rate is the single most criticized number on this phone, and it is the correct criticism: every Android rival at this price runs 120Hz, and the difference is visible in every scroll. The 1200-nit peak is respectable for the tier. Small, bright enough, but last-generation in motion."
+  ],
+  "performance": [
+    "The A19 with a 5-core GPU is the argument for this phone. It is a 2026 chip, 3nm, six cores, and it will outlast the phone's own software window — six years of iOS updates is the commitment. 8GB of LPDDR5X RAM is the same as the iPhone 18 Pro Max carries. For a $560 device, that is a lot of processor per dollar, and it is the reason to prefer the 17e over any discounted older iPhone."
+  ],
+  "camera": [
+    "One rear camera: a 48MP f/1.6 sensor with OIS, no ultrawide, no telephoto. That is the entire rear hardware story, and no other phone in our fifty-phone set ships with fewer sensors at this price. The 12MP f/1.9 front camera and 4K 60fps video with Cinematic Mode are respectable carry-overs, and Night Mode and Deep Fusion do real work in low light.",
+    "What saves the 17e's camera case is the sensor quality. A 48MP stabilized main at f/1.6 outshoots the Pixel 10a's 48MP f/1.7 in dim conditions, and it records 4K at 60fps where the Pixel caps at 4K 60 too but from a smaller feature set. The honest framing: one very good camera versus two or three adequate ones elsewhere.",
+    "If you ever shoot wide landscapes or group photos indoors, the missing ultrawide will be the first thing you notice."
+  ],
+  "battery": [
+    "3450mAh, 20W wired, 15W wireless, no reverse wireless. That capacity is the smallest in our dataset for a 2026 phone, and 20W is the slowest charging of anything released this year. Wireless charging at 15W is a small mercy. The battery will get most people through a day, but only just, and refills take patience."
+  ],
+  "software": [
+    "iOS 19 at launch, six years of OS and security updates. Apple Intelligence and Writing Tools are supported, which matters — older budget iPhones lost AI features entirely. No satellite connectivity. Six years from a March 2026 launch means support into 2032, which is the best longevity-per-dollar on the Apple side of the ledger."
+  ],
+  "design": [
+    "Aluminum frame, glass back, 146.7 x 71.5 x 7.8mm, 174g, IP68. Colors: Black, White, Blue, Coral. At 174g and 7.8mm it is the lightest and thinnest phone in our records, and one-handed use is a genuine advantage over the 220g-plus flagships. IP68 at this price is not universal — several budget Androids carry lesser ratings."
+  ],
+  "storage": [
+    "128GB at $560 or 256GB at $660, NVMe, not expandable. The $100 step for double the storage is proportionally steep, and 128GB fills fast with modern video bitrates. Budget for the 256GB if you keep the phone six years."
+  ],
+  "limitations": [
+    "60Hz on the display is behind every comparable 2026 phone, budget or otherwise.",
+    "A single rear camera means no ultrawide and no zoom of any kind.",
+    "20W wired charging is the slowest in its class and half the Pixel 10a's 23W feels generous by comparison only because both are slow.",
+    "3450mAh is the smallest battery we track among current models."
+  ],
+  "notes": [
+    "It is the only phone in our dataset with no second rear sensor at any price — every other model carries at least an ultrawide.",
+    "At 174g and 7.8mm it is simultaneously the lightest and thinnest current phone in the fifty-phone set, a combination no other model holds."
+  ]
+}

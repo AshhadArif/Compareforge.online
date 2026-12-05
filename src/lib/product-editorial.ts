@@ -1,5 +1,6 @@
 import { Smartphone } from "@/data/types";
 import { products } from "@/lib/products";
+import { getEditorialOverride, ProductEditorialOverride } from "@/data/product-editorial";
 
 export interface NearestPhone {
   product: Smartphone;
@@ -20,6 +21,12 @@ export interface ProductEditorial {
   nearest: NearestPhone[];
   priceLadder: string[];
   positionInCategory: string[];
+  /** True when the prose is hand-written rather than generated. */
+  handWritten: boolean;
+  /** Hand-written lede replacing the record summary under the H1. */
+  lede?: string;
+  /** Extra model-specific prose appended after the standard sections. */
+  notes?: string[];
 }
 
 function fmtPrice(n: number): string {
@@ -458,16 +465,23 @@ export function getProductEditorial(product: Smartphone): ProductEditorial {
     );
   }
 
+  const override: ProductEditorialOverride | undefined = getEditorialOverride(product.slug);
+  const pick = (generated: string[], key: keyof ProductEditorialOverride): string[] =>
+    override && Array.isArray(override[key]) ? (override[key] as string[]) : generated;
+
   return {
-    overview,
-    display,
-    performance,
-    camera,
-    battery,
-    software,
-    design,
-    storage,
-    limitations,
+    overview: pick(overview, "overview"),
+    display: pick(display, "display"),
+    performance: pick(performance, "performance"),
+    camera: pick(camera, "camera"),
+    battery: pick(battery, "battery"),
+    software: pick(software, "software"),
+    design: pick(design, "design"),
+    storage: pick(storage, "storage"),
+    limitations: pick(limitations, "limitations"),
+    notes: override?.notes,
+    lede: override?.lede,
+    handWritten: Boolean(override),
     nearest,
     priceLadder,
     positionInCategory,

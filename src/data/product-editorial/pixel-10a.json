@@ -1,0 +1,41 @@
+{
+  "lede": "Seven years of updates, a genuinely good camera, and IP68 at $470 — the Pixel 10a is the budget phone we recommend most, with three asterisks: slow charging, a two-year-old chip, and UFS 3.1 storage.",
+  "overview": [
+    "Most budget phones ask you to accept a downgrade somewhere obvious. The Pixel 10a arranges its compromises so the things you touch every day — screen, camera, water resistance, update policy — feel flagship-grade, and the things you notice occasionally are where the money went missing. The result is a $470 phone with a 120Hz OLED, a 48MP stabilized main camera, IP68, and the same seven-year update promise as Google's $1,199 flagship.",
+    "Released March 2026, it sits $90 under the iPhone 17e and is the cheapest phone in our roughly fifty-device set with a periscope-free but still excellent computational camera. The Tensor G4 inside is the previous-but-one generation, 4nm, and it shows in the 23W charging and UFS 3.1 storage — a tier of storage speed most flagships abandoned two years ago.",
+    "The short version: if your budget is $500 and you want a phone that will still be getting security updates in 2033, there is nothing else on this site that qualifies. If you want fast top-ups and snappy app loads, the asterisks matter more than the price suggests."
+  ],
+  "display": [
+    "6.3 inches, 1080 x 2424, OLED, 120Hz, 1400 nits, HDR, Gorilla Glass 7i. The 120Hz refresh at $470 is the headline spec against the iPhone 17e's 60Hz at $560, and it is the difference you feel within an hour of using both. The resolution is Full HD+ and fine at this size. The 7i glass is Corning's mid tier rather than the Victus series, which is one of the quiet cost cuts."
+  ],
+  "performance": [
+    "Tensor G4, 4nm, eight cores, Mali-G715, 8GB LPDDR5X. This is a 2024 flagship-tier chip doing 2026 budget duty. It runs every app and the AI features Google ships — Gemini Nano, Magic Eraser, Photo Unblur, Call Screen — but it is not fast, and the 4nm process runs warmer under load than the 3nm parts in rivals. UFS 3.1 storage is the other tell: app installs and camera roll loads are slower than any 2026 flagship's UFS 4.x."
+  ],
+  "camera": [
+    "The 48MP f/1.7 main with OIS is the same resolution class as phones costing three times more, and with Google's processing behind it, it produces photos that hold up in side-by-side comparisons. The 13MP f/2.2 ultrawide and 13MP f/2.2 selfie camera are where the budget shows; both are merely adequate, and low-light ultrawide shots are this phone's weakest photographic scenario.",
+    "No telephoto, so zoom is digital from the main sensor. Magic Eraser, Photo Unblur, and Best Take are all present, which means the AI editing tools that sell the Pixel line work here in full. 4K 60fps video with Night Sight Video is genuinely more than $470 usually buys.",
+    "The honest comparison: the iPhone 17e has a brighter main lens (f/1.6 vs f/1.7) and one fewer camera; the 10a has the ultrawide and the better selfie-versatility trade. Most people will prefer the 10a's output for flexibility and the 17e's for consistency in dim light."
+  ],
+  "battery": [
+    "5100mAh — the same class as the flagship Pixels, and bigger than the S26 Ultra's 5000. Charging, however, is 23W wired and 7.5W wireless, both the slowest figures among current phones, and there is no reverse wireless. A large, slow battery is a deliberate trade: overnight charging suits it, midday top-ups do not."
+  ],
+  "software": [
+    "Android 16 with Pixel UI at launch, seven years of OS and security updates. That commitment is the single strongest argument for this phone and unprecedented at $470 — the next-longest budget commitment on our site is four years. No satellite connectivity. Call Screen included, which on a budget phone is a small luxury."
+  ],
+  "design": [
+    "Aluminum frame with a composite back, 152 x 72 x 8.6mm, 186g, IP68. Colors: Obsidian, Porcelain, Aloe, Peony. The composite back is the other quiet cost cut — it is plastic-feeling next to any glass-back rival — but IP68 more than compensates, and it is one of only two budget-tier phones in our data with full IP68. Aloe and Peony are the colors people actually buy; the muted options exist for the corporate crowd."
+  ],
+  "storage": [
+    "128GB at $470 or 256GB at $530, UFS 3.1, no expansion. The $60 doubling is the cheapest storage step-up on the site and worth taking given seven years of photos will land on it. UFS 3.1 is the honest bottleneck: it is the slowest storage tier in the fifty-phone dataset."
+  ],
+  "limitations": [
+    "23W wired and 7.5W wireless charging are the slowest in the current field.",
+    "The Tensor G4 is a 4nm chip two generations behind the G6, with the thermals to match.",
+    "UFS 3.1 storage makes everything from app installs to photo saves feel a beat slower.",
+    "The composite back is plastic where rivals at $500+ use glass."
+  ],
+  "notes": [
+    "It is the only sub-$500 phone in our dataset with both IP68 and a 120Hz OLED — no other budget model carries the pair.",
+    "Seven years of updates on a $470 phone is a $0.55-per-month support cost, the lowest on the site by a wide margin."
+  ]
+}

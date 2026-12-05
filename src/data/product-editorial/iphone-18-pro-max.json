@@ -1,0 +1,42 @@
+{
+  "lede": "The iPhone 18 Pro Max is Apple's most expensive argument that 2026's chip and camera gains still justify $1,299 — and this year the argument leans on a 2nm processor and a variable-aperture main camera rather than a bigger number on the box.",
+  "overview": [
+    "Every September Apple ships a new Pro Max, and every September the same question comes back: is the top model worth $400 more than the standard Pro? In 2026 the answer depends almost entirely on how much you care about two things — the 6.9-inch, 2800-nit display and the 4685mAh battery behind it. Those are the deltas you live with daily. Everything else, including the A20 Pro chip, is shared down the lineup.",
+    "What's genuinely new this year is the silicon. The A20 Pro is fabricated on a 2nm process, a first for a shipping phone, and it arrives with 8GB of LPDDR5X RAM. Apple has also given the main camera a variable aperture that steps between f/1.48 and f/4.0, which is the kind of optical flexibility you normally find on dedicated cameras. Add 4x optical zoom from the 48MP telephoto and 25x maximum zoom, and the camera case for this phone is stronger than it has been in years.",
+    "Against the 50-odd phones we track, the 18 Pro Max sits at the very top of the price bracket alongside Samsung's Galaxy S26 Ultra ($1,220). It is not the value pick. It is the pick if you want the longest software runway Apple offers — six years of OS and security updates — paired to hardware that will still feel fast when that runway ends."
+  ],
+  "display": [
+    "The 6.9-inch OLED runs at 1320 x 2868 with a 120Hz refresh rate and HDR support. Peak brightness is 2800 nits, which puts it above the S26 Ultra's 2600 and below the Pixel 11 Pro XL's 3600. In practice all three are more than readable in direct sun; the differences show up in HDR highlights more than everyday legibility.",
+    "Ceramic Shield covers the front, which remains Apple's pitch against drops rather than scratches."
+  ],
+  "performance": [
+    "The A20 Pro's 2nm fabrication is the headline. Six CPU cores, a 7-core GPU, and 8GB of RAM do not sound like much next to the 12GB and 16GB that Android flagships ship, but iOS never needed the headroom. Where the bigger RAM counts is multitasking in pro apps and holding camera sessions in memory. 4K at 120fps video capture is the most demanding thing this phone will do, and the record says it does it with Cinematic Mode, ProRes, and Action Mode available."
+  ],
+  "camera": [
+    "Three 48MP sensors: a main with variable aperture from f/1.48 to f/4.0 and OIS, an ultrawide at f/2.2, and a 4x optical telephoto at f/2.8 that reaches 25x maximum zoom. The variable aperture is the interesting part. Wide open it gathers light for low-light shots; stopped down it sharpens landscapes in daylight, all without a physical ND filter. Very few phones in our data do this.",
+    "The front camera gets 18MP with autofocus, and the Photonic Engine, Night Mode, and Deep Fusion carry over from previous generations. Video tops out at 4K 120fps.",
+    "It is worth being honest about what is missing: the optical zoom stops at 4x where the S26 Ultra reaches 5x, and the Pixel's telephoto also claims 5x. If long reach matters more than aperture control, Samsung and Google have the edge here."
+  ],
+  "battery": [
+    "4685mAh, 60W wired, 25W wireless, reverse wireless included. That capacity is the largest Apple has shipped in a Pro Max, and 60W is a real change from the 30-40W era — enough to charge meaningfully in a coffee break. The record's capacity number should outlast a heavy day; we cannot claim a specific hour count, only the hardware."
+  ],
+  "software": [
+    "iOS 27 at launch, six years of OS and security updates. Apple Intelligence, Siri AI, Visual Intelligence, Writing Tools, and Clean Up are the AI features on the sheet. Six years matches the S26 Ultra's seven-year commitment only if you round generously; Samsung and Google both promise seven. Satellite connectivity is supported."
+  ],
+  "design": [
+    "227g of titanium frame with textured matte glass on the back, 163 x 77.6 x 8.3mm, IP68. Four colors: Black, Burgundy, Silver, Glacier. The weight is at the heavy end of the current flagship set — the Pixel 11 Pro XL is 225g, the OnePlus 15 is 211g — but the materials explain it."
+  ],
+  "storage": [
+    "256GB starts at $1,299, with 512GB at $1,499, 1TB at $1,699, and a 2TB tier at $1,999. NVMe storage, no expandable option. The 2TB tier is unique in our records — no other phone here offers it — and it exists mainly for ProRes video shooters who fill drives fast."
+  ],
+  "limitations": [
+    "8GB of RAM is thin for a $1,299 phone when $850 Android flagships ship 12GB.",
+    "Optical zoom stops at 4x, behind the 5x periscopes on the S26 Ultra, Pixel 11 Pro XL, and Xiaomi 17 Pro Max.",
+    "No charger bundled at this price is an old complaint, but it remains a fair one at 60W speeds.",
+    "Charging at 60W is respectable for Apple yet half the OnePlus 15's 120W and well under Xiaomi's 90W."
+  ],
+  "notes": [
+    "The 2TB storage tier makes this the only phone in our 50-phone set where the top variant costs as much as an entire mid-range handset more than the base.",
+    "Burgundy is the only dark, non-black color Apple offers here, and it is exclusive to the Pro Max tier this cycle."
+  ]
+}

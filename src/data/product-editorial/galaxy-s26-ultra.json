@@ -1,0 +1,41 @@
+{
+  "lede": "Samsung's S26 Ultra is the spec-sheet maximalist's answer to every rival: 200 megapixels, a 5x periscope, 2600 nits, and seven years of updates, for $1,220 at the 256GB tier.",
+  "overview": [
+    "There is a version of the flagship-phone conversation that is purely about who packed the most hardware into a slab, and the Galaxy S26 Ultra wins that conversation in 2026. A 200MP main sensor. A 5x periscope telephoto. A 6.9-inch, 1440 x 3120 AMOLED. Twelve gigabytes of RAM in the base model. Released in February 2026 at $1,220, it came out months before Apple's September response and held the top of our comparison tables for most of the year.",
+    "The Snapdragon 8 Elite Gen 5 under the glass is the same 3nm, 8-core platform Samsung also put in the Z Fold 8, so performance is flagship-grade without qualification. What separates this phone is the camera hardware and the support window: seven years of OS and security updates, a year longer than Apple promises on the iPhone 18 line.",
+    "At $80 less than the iPhone 18 Pro Max, the pitch is straightforward. You give up iOS and the 2nm A20 Pro, and in exchange you get more RAM in every tier, a longer zoom, a bigger nominal sensor, and a 5000mAh battery. Of the roughly fifty phones we track, this is the one to beat on raw specifications."
+  ],
+  "display": [
+    "6.9 inches, 1440 x 3120, 120Hz, AMOLED, 2600 nits peak, HDR, Gorilla Glass Armor 2. The resolution is the sharpest at this size in our records, and Armor 2 is the anti-glare, anti-scratch tier Samsung reserves for its Ultra. One paragraph is all this screen needs: it is excellent, and only the Pixel 11 Pro XL beats it on peak brightness."
+  ],
+  "performance": [
+    "Snapdragon 8 Elite Gen 5, 3nm, eight cores, Adreno 830. RAM is 12GB in the 256GB and 512GB variants and 16GB in the 1TB. That is double the iPhone 18 Pro Max's 8GB, and while Android needs more memory than iOS, the 16GB tier also future-proofs the phone across its seven-year update span. Gaming and 8K video recording are within its capabilities per the record, which lists 8K at 30fps with Night Mode Video and AI Video Enhancer."
+  ],
+  "camera": [
+    "The 200MP main sensor at f/1.4 with OIS is the number everyone quotes, and it is genuinely the largest resolution in our dataset. In practice the sensor pixels bin down for most shots, but the detail headroom is real when you crop. Beside it: a 50MP ultrawide at f/2.0 and a 50MP 5x periscope telephoto at f/2.4 that reaches 100x maximum zoom, the longest reach we track alongside the Pixel's 120x.",
+    "The 12MP f/2.2 front camera is the unremarkable part. Nightography, AI Photo Enhancer, and Expert RAW round out the stills features, and video caps at 8K 30fps.",
+    "Compared with the iPhone 18 Pro Max, the trade is aperture control for resolution and reach: Apple's variable f/1.48–f/4.0 main lens is more optically flexible, but Samsung goes further and brighter on paper everywhere else."
+  ],
+  "battery": [
+    "5000mAh, 60W wired, 25W wireless, reverse wireless supported. The capacity matches the iPhone Duo's and sits near the Pixel 11 Pro XL's 5115mAh. The charging speeds are identical to Apple's flagship this year, which is to say adequate — the OnePlus 15 and Xiaomi 17 Pro Max both leave it far behind on watts."
+  ],
+  "software": [
+    "Android 16 with One UI 8.5 at launch, seven years of OS and security updates. Galaxy AI, Gemini, Circle to Search, Live Translate, and Generative Edit are the listed AI features. Seven years is the longest commitment in the industry and the single best argument for keeping this phone into the 2030s."
+  ],
+  "design": [
+    "Titanium frame, glass back, 162.8 x 77.6 x 8.2mm, 232g, IP68. Colors are Titanium Black, Blue, Purple, and White. At 232g it is the heaviest non-folding phone in our comparison set, five grams over the iPhone 18 Pro Max. The S Pen slot is the design element no competitor has; the summary record notes it explicitly as a differentiator."
+  ],
+  "storage": [
+    "256GB at $1,220, 512GB at $1,330, 1TB at $1,560, all UFS 4.0, not expandable. The 1TB tier bundles 16GB of RAM, making it the only variant where you get the extra memory — worth knowing if you intend to keep the phone the full seven years."
+  ],
+  "limitations": [
+    "At 232g it is heavy, and pocketing it is a constant negotiation.",
+    "60W charging is mid-pack for 2026 flagships; 120W and 90W rivals exist at lower prices.",
+    "The 12MP selfie camera is dated next to the 18–42MP front sensors on rivals.",
+    "Bloatware on One UI is a recurring complaint we hear from Samsung owners, though the record only speaks to the skin version, 8.5."
+  ],
+  "notes": [
+    "This is the only phone in our records pairing a 200MP main sensor with a 5x periscope — no other model carries both.",
+    "The 1TB/16GB variant is the sole configuration in Samsung's 2026 lineup where RAM steps up, which makes storage choice a memory decision too."
+  ]
+}
